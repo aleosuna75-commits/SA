@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T16:05:47Z",
+ "actualizado": "2026-11-28T19:13:50Z",
  "fases": [
   {
    "fase": "FP1",
@@ -229,6 +229,73 @@
       "acr": "LEC",
       "de": 7,
       "a": 8
+     }
+    ]
+   }
+  },
+  {
+   "fase": "Q",
+   "actualizado": "2026-11-28T19:13:50Z",
+   "qualy": null,
+   "carrera": {
+    "top10": [
+     "RUS",
+     "ANT",
+     "NOR",
+     "PIA",
+     "HAD",
+     "VER",
+     "LEC",
+     "HAM",
+     "LIN",
+     "LAW"
+    ],
+    "ganador": "RUS",
+    "preliminar": false,
+    "parrilla_fuente": "Qualy oficial (OpenF1) + penalizaciones: PER +5 lugares. Pérez cumple 5 lugares por el choque con Câmara en Las Vegas (10 s convertidos al no terminar); clasificó último (P22), así que su lugar no cambia. Al terminar la qualy (19:05 UTC) no había investigaciones de los comisarios reportadas en prensa; RB-5 revisa la parrilla oficial."
+   },
+   "cambios": {
+    "qualy": [],
+    "carrera": [
+     {
+      "acr": "RUS",
+      "de": 2,
+      "a": 1
+     },
+     {
+      "acr": "ANT",
+      "de": 1,
+      "a": 2
+     },
+     {
+      "acr": "PIA",
+      "de": 6,
+      "a": 4
+     },
+     {
+      "acr": "VER",
+      "de": 4,
+      "a": 6
+     },
+     {
+      "acr": "LEC",
+      "de": 8,
+      "a": 7
+     },
+     {
+      "acr": "HAM",
+      "de": 7,
+      "a": 8
+     },
+     {
+      "acr": "LIN",
+      "de": 10,
+      "a": 9
+     },
+     {
+      "acr": "LAW",
+      "de": 9,
+      "a": 10
      }
     ]
    }

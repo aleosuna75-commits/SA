@@ -104,6 +104,32 @@
     "carrera.json",
     "historial.json"
    ]
+  },
+  "post_qualy": {
+   "hecho": "2026-11-28T19:14:16Z",
+   "firma": "e06e89bf2ef0",
+   "fuente_qualy": "último snapshot del colector en vivo (estado terminada; provisional)",
+   "fuente_parrilla": "Qualy oficial (OpenF1) + penalizaciones: PER +5 lugares. Pérez cumple 5 lugares por el choque con Câmara en Las Vegas (10 s convertidos al no terminar); clasificó último (P22), así que su lugar no cambia. Al terminar la qualy (19:05 UTC) no había investigaciones de los comisarios reportadas en prensa; RB-5 revisa la parrilla oficial.",
+   "oficial": false,
+   "corte": "2026-11-29T16:00:00Z",
+   "top10_carrera": [
+    "RUS",
+    "ANT",
+    "NOR",
+    "PIA",
+    "HAD",
+    "VER",
+    "LEC",
+    "HAM",
+    "LIN",
+    "LAW"
+   ],
+   "archivos": [
+    "post_qualy.json",
+    "carrera.json",
+    "historial.json",
+    "vueltas.json"
+   ]
   }
  }
 }
