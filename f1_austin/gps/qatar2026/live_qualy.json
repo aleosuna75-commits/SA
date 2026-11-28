@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T19:01:35.825Z",
+ "actualizado": "2026-11-28T19:02:32.416Z",
  "estado": "terminada",
  "segmento": 3,
  "reloj": "00:00",
@@ -13,7 +13,7 @@
    "q2": "1:22.079",
    "q3": "1:21.695",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": null,
    "neumatico": "SOFT"
@@ -27,7 +27,7 @@
    "q2": "1:22.373",
    "q3": "1:21.823",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 15,
    "dif": "+0.128",
    "neumatico": "SOFT"
@@ -41,7 +41,7 @@
    "q2": "1:22.540",
    "q3": "1:22.175",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 15,
    "dif": "+0.480",
    "neumatico": "SOFT"
@@ -55,7 +55,7 @@
    "q2": "1:22.615",
    "q3": "1:22.245",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 15,
    "dif": "+0.550",
    "neumatico": "SOFT"
@@ -83,7 +83,7 @@
    "q2": "1:22.435",
    "q3": "1:22.332",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+0.637",
    "neumatico": "SOFT"
@@ -97,7 +97,7 @@
    "q2": "1:23.005",
    "q3": "1:22.955",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 18,
    "dif": "+1.260",
    "neumatico": "SOFT"
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-11-28T19:01:34.824Z",
-  "mensajes": 10869,
+  "ultimo_dato": "2026-11-28T19:02:31.414Z",
+  "mensajes": 11027,
   "errores": 0,
   "version": "1.1"
  }

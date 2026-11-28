@@ -1,7 +1,16 @@
 {
  "sustituciones": {},
- "penalizaciones": {},
+ "penalizaciones": {
+  "PER": 5
+ },
  "parrilla": {},
- "notas": [],
- "fuentes": []
+ "notas": [
+  "Pérez cumple 5 lugares por el choque con Câmara en Las Vegas (10 s convertidos al no terminar); clasificó último (P22), así que su lugar no cambia.",
+  "Al terminar la qualy (19:05 UTC) no había investigaciones de los comisarios reportadas en prensa; RB-5 revisa la parrilla oficial."
+ ],
+ "fuentes": [
+  "https://www.formula1.com/en/latest/article/perez-hit-with-five-place-penalty-in-qatar-after-camara-clash-during-las-vegas-grand-prix.30GG7oJuJ1As0MrkavmStN",
+  "https://www.racefans.net/2026/11/22/perez-handed-five-place-grid-penalty-for-qatar-grand-prix-for-camara-collision/",
+  "https://racingnews365.com/f1-driver-handed-significant-qatar-gp-grid-penalty-after-las-vegas-calamity"
+ ]
 }
