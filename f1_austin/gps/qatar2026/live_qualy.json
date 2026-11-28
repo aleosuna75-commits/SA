@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T18:33:28.284Z",
+ "actualizado": "2026-11-28T18:35:47.607Z",
  "estado": "en_vivo",
  "segmento": 2,
- "reloj": "06:32",
+ "reloj": "04:13",
  "pilotos": [
   {
    "acr": "RUS",
@@ -27,7 +27,7 @@
    "q2": "1:22.344",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.265",
    "neumatico": "SOFT"
@@ -69,7 +69,7 @@
    "q2": "1:22.540",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+0.461",
    "neumatico": "SOFT"
@@ -83,7 +83,7 @@
    "q2": "1:22.615",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+0.536",
    "neumatico": "SOFT"
@@ -97,7 +97,7 @@
    "q2": "1:23.005",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+0.926",
    "neumatico": "SOFT"
@@ -111,7 +111,7 @@
    "q2": "1:23.118",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+1.039",
    "neumatico": "SOFT"
@@ -125,7 +125,7 @@
    "q2": "1:23.280",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+1.201",
    "neumatico": "SOFT"
@@ -139,7 +139,7 @@
    "q2": "1:23.352",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+1.273",
    "neumatico": "SOFT"
@@ -153,7 +153,7 @@
    "q2": "1:23.738",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+1.659",
    "neumatico": "SOFT"
@@ -181,7 +181,7 @@
    "q2": "1:24.196",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+2.117",
    "neumatico": "SOFT"
@@ -223,7 +223,7 @@
    "q2": "1:24.511",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+2.432",
    "neumatico": "SOFT"
@@ -330,11 +330,6 @@
  "corte": "1:28.335",
  "mensajes": [
   {
-   "utc": "2026-11-28T18:18:10",
-   "texto": "FIRST CAR TO TAKE THE FLAG - CAR 41 (LIN)",
-   "bandera": null
-  },
-  {
    "utc": "2026-11-28T18:21:05",
    "texto": "FIA STEWARDS: Q1 INCIDENT INVOLVING CARS 10 (GAS) AND 43 (COL) NOTED - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME",
    "bandera": null
@@ -348,13 +343,18 @@
    "utc": "2026-11-28T18:25:00",
    "texto": "GREEN LIGHT - PIT EXIT OPEN",
    "bandera": "GREEN"
+  },
+  {
+   "utc": "2026-11-28T18:34:29",
+   "texto": "TURN 16 INCIDENT INVOLVING CARS 5 (BOR) AND 51 (CAM) NOTED - IMPEDING (21:32:40)",
+   "bandera": null
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-11-28T18:33:28.284Z",
-  "mensajes": 7427,
+  "ultimo_dato": "2026-11-28T18:35:40.594Z",
+  "mensajes": 7598,
   "errores": 0,
   "version": "1.1"
  }
