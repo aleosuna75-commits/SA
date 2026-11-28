@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T18:20:38.592Z",
+ "actualizado": "2026-11-28T18:22:51.758Z",
  "estado": "en_vivo",
  "segmento": 1,
  "reloj": "00:00",
@@ -330,16 +330,6 @@
  "corte": "1:28.335",
  "mensajes": [
   {
-   "utc": "2026-11-28T18:11:32",
-   "texto": "CAR 55 (SAI) TIME 1:24.913 DELETED - TRACK LIMITS AT TURN 16 LAP 6 21:10:37",
-   "bandera": null
-  },
-  {
-   "utc": "2026-11-28T18:12:39",
-   "texto": "CAR 55 (SAI) LAP DELETED - TRACK LIMITS AT TURN 16 (NEXT LAP PIT)",
-   "bandera": null
-  },
-  {
    "utc": "2026-11-28T18:18:00",
    "texto": "CHEQUERED FLAG",
    "bandera": "CHEQUERED"
@@ -348,13 +338,23 @@
    "utc": "2026-11-28T18:18:10",
    "texto": "FIRST CAR TO TAKE THE FLAG - CAR 41 (LIN)",
    "bandera": null
+  },
+  {
+   "utc": "2026-11-28T18:21:05",
+   "texto": "FIA STEWARDS: Q1 INCIDENT INVOLVING CARS 10 (GAS) AND 43 (COL) NOTED - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME",
+   "bandera": null
+  },
+  {
+   "utc": "2026-11-28T18:21:13",
+   "texto": "FIA STEWARDS: Q1 INCIDENT INVOLVING CARS 10 (GAS) AND 43 (COL) WILL BE INVESTIGATED AFTER THE SESSION - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME",
+   "bandera": null
   }
  ],
  "colector": {
   "conectado": true,
-  "reconexiones": 0,
-  "ultimo_dato": "2026-11-28T18:20:38.592Z",
-  "mensajes": 5629,
+  "reconexiones": 1,
+  "ultimo_dato": "2026-11-28T18:22:40.335Z",
+  "mensajes": 5651,
   "errores": 0,
   "version": "1.1"
  }
