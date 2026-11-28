@@ -9797,3 +9797,37 @@
 {"t": 1795892033.0973597, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"Sectors": {"2": {"Segments": {"3": {"Status": 2048}}}}}}}, "2026-11-28T18:53:50.781Z"]}}
 {"t": 1795892033.2085829, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"6": {"Sectors": {"2": {"Segments": {"4": {"Status": 2048}}}}}}}, "2026-11-28T18:53:51.125Z"]}}
 {"t": 1795892033.8972507, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"Sectors": {"1": {"Segments": {"3": {"Status": 2048}}}}}}}, "2026-11-28T18:53:51.608Z"]}}
+{"t": 1795892034.7944558, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"81": {"Sectors": {"1": {"PreviousValue": "31.748"}}}}}, "2026-11-28T18:53:52.051Z"]}}
+{"t": 1795892035.3710923, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"63": {"Sectors": {"1": {"Segments": {"0": {"Status": 2048}}}}}}}, "2026-11-28T18:53:53.277Z"]}}
+{"t": 1795892035.9960883, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"1": {"Sectors": {"1": {"Segments": {"5": {"Status": 2048}}}}}}}, "2026-11-28T18:53:53.717Z"]}}
+{"t": 1795892036.2946885, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T18:53:56.0018866Z", "_kf": true}, "2026-11-28T18:53:54.448Z"]}}
+{"t": 1795892036.4387105, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"6": {"Sectors": {"2": {"Segments": {"5": {"Status": 2048}}}}}}}, "2026-11-28T18:53:54.25Z"]}}
+{"t": 1795892036.4389224, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"2": {"Status": 2048}}}}}}}, "2026-11-28T18:53:54.333Z"]}}
+{"t": 1795892036.8345108, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"81": {"Sectors": {"2": {"Segments": {"0": {"Status": 2048}}}}}}}, "2026-11-28T18:53:54.549Z"]}}
+{"t": 1795892037.3137183, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"6": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-11-28T18:53:55.225Z"]}}
+{"t": 1795892037.6419222, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"3": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-11-28T18:53:55.508Z"]}}
+{"t": 1795892037.6427581, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"3": {"Sectors": {"2": {"Segments": {"7": {"Status": 2064}}}}}}}, "2026-11-28T18:53:55.508Z"]}}
+{"t": 1795892037.8680816, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"3": {"InPit": true, "Status": 80, "NumberOfPitStops": 3}}}, "2026-11-28T18:53:55.608Z"]}}
+{"t": 1795892037.8683484, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"Sectors": {"1": {"Segments": {"4": {"Status": 2048}}}}}}}, "2026-11-28T18:53:55.784Z"]}}
+{"t": 1795892038.6274302, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"63": {"Sectors": {"1": {"Segments": {"1": {"Status": 2048}}}}}}}, "2026-11-28T18:53:56.492Z"]}}
+{"t": 1795892038.631816, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"Sectors": {"2": {"Segments": {"4": {"Status": 2048}}}}}}}, "2026-11-28T18:53:56.504Z"]}}
+{"t": 1795892038.719504, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"1": {"Sectors": {"1": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-11-28T18:53:56.639Z"]}}
+{"t": 1795892039.4435434, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"3": {"Status": 2048}}}}}}}, "2026-11-28T18:53:57.343Z"]}}
+{"t": 1795892040.166073, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"81": {"Sectors": {"2": {"Segments": {"1": {"Status": 2048}}}}}}}, "2026-11-28T18:53:57.779Z"]}}
+{"t": 1795892041.407983, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"Sectors": {"1": {"Segments": {"5": {"Status": 2048}}}}}}}, "2026-11-28T18:53:59.124Z"]}}
+{"t": 1795892041.8191977, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"Sectors": {"2": {"Segments": {"5": {"Status": 2048}}}}}}}, "2026-11-28T18:53:59.711Z"]}}
+{"t": 1795892042.05474, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"1": {"Sectors": {"1": {"Segments": {"7": {"Status": 2048}}}}}}}, "2026-11-28T18:53:59.945Z"]}}
+{"t": 1795892042.1309257, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"3": {"Sectors": {"2": {"Value": "35.259", "PersonalFastest": false}}, "LastLapTime": {"Value": "1:47.985", "PersonalFastest": false}}}}, "2026-11-28T18:54:00.023Z"]}}
+{"t": 1795892042.145979, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"1": {"Sectors": {"1": {"Value": "33.321"}}, "Speeds": {"I2": {"Value": "244"}}}}}, "2026-11-28T18:54:00.023Z"]}}
+{"t": 1795892042.7636378, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-11-28T18:54:00.679Z"]}}
+{"t": 1795892043.2244046, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"6": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-11-28T18:54:00.867Z"]}}
+{"t": 1795892043.2248049, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"6": {"Sectors": {"2": {"Segments": {"7": {"Status": 2064}}}}}}}, "2026-11-28T18:54:00.867Z"]}}
+{"t": 1795892043.239126, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"6": {"InPit": true, "Status": 80, "NumberOfPitStops": 3}}}, "2026-11-28T18:54:00.898Z"]}}
+{"t": 1795892044.1866453, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"Sectors": {"1": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-11-28T18:54:02.101Z"]}}
+{"t": 1795892044.2265482, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"3": {"Sectors": {"2": {"PreviousValue": "35.259"}}}, "1": {"Sectors": {"1": {"PreviousValue": "33.321"}}}}}, "2026-11-28T18:54:02.117Z"]}}
+{"t": 1795892044.5648742, "m": {"type": 1, "target": "feed", "arguments": ["TimingAppData", {"Lines": {"3": {"Stints": {"2": {"TotalLaps": 3}}}}}, "2026-11-28T18:54:02.414Z"]}}
+{"t": 1795892044.5651395, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"63": {"Sectors": {"1": {"Segments": {"2": {"Status": 2048}}}}}}}, "2026-11-28T18:54:02.476Z"]}}
+{"t": 1795892044.6019344, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"81": {"Sectors": {"2": {"Segments": {"2": {"Status": 2048}}}}}}}, "2026-11-28T18:54:02.492Z"]}}
+{"t": 1795892044.8567176, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"4": {"Status": 2048}}}}}}}, "2026-11-28T18:54:02.773Z"]}}
+{"t": 1795892046.5810657, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"1": {"Sectors": {"2": {"Segments": {"0": {"Status": 2048}}}}}}}, "2026-11-28T18:54:04.492Z"]}}
+{"t": 1795892046.7568648, "m": {"type": 6}}
