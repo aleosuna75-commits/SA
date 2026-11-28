@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T18:00:33.581Z",
+ "actualizado": "2026-11-28T18:02:20.158Z",
  "estado": "en_vivo",
  "segmento": 1,
- "reloj": "17:27",
+ "reloj": "15:40",
  "pilotos": [
   {
    "acr": "ANT",
@@ -69,10 +69,10 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 0,
+   "en_pits": false,
+   "vueltas": 1,
    "dif": null,
-   "neumatico": null
+   "neumatico": "SOFT"
   },
   {
    "acr": "NOR",
@@ -125,10 +125,10 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 0,
+   "en_pits": false,
+   "vueltas": 1,
    "dif": null,
-   "neumatico": null
+   "neumatico": "SOFT"
   },
   {
    "acr": "LAW",
@@ -209,10 +209,10 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 0,
+   "en_pits": false,
+   "vueltas": 1,
    "dif": null,
-   "neumatico": null
+   "neumatico": "SOFT"
   },
   {
    "acr": "COL",
@@ -238,9 +238,9 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
-   "neumatico": null
+   "neumatico": "SOFT"
   },
   {
    "acr": "SAI",
@@ -251,10 +251,10 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 0,
+   "en_pits": false,
+   "vueltas": 2,
    "dif": null,
-   "neumatico": null
+   "neumatico": "SOFT"
   },
   {
    "acr": "ALB",
@@ -265,10 +265,10 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 0,
+   "en_pits": false,
+   "vueltas": 1,
    "dif": null,
-   "neumatico": null
+   "neumatico": "SOFT"
   },
   {
    "acr": "STR",
@@ -280,7 +280,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -294,7 +294,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -308,9 +308,9 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
-   "neumatico": "UNKNOWN"
+   "neumatico": "SOFT"
   }
  ],
  "fuente": "F1 Live Timing",
@@ -338,8 +338,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-11-28T18:00:32.580Z",
-  "mensajes": 125,
+  "ultimo_dato": "2026-11-28T18:02:20.158Z",
+  "mensajes": 482,
   "errores": 0,
   "version": "1.1"
  }
