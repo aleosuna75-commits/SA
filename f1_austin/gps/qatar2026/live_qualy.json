@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T18:17:49.178Z",
+ "actualizado": "2026-11-28T18:18:05.218Z",
  "estado": "en_vivo",
  "segmento": 1,
- "reloj": "00:11",
+ "reloj": "00:00",
  "pilotos": [
   {
    "acr": "RUS",
@@ -187,9 +187,23 @@
    "neumatico": "SOFT"
   },
   {
+   "acr": "CAM",
+   "num": 51,
+   "pos": 14,
+   "mejor": "1:24.026",
+   "q1": "1:24.026",
+   "q2": null,
+   "q3": null,
+   "eliminado_en": null,
+   "en_pits": false,
+   "vueltas": 9,
+   "dif": "+1.469",
+   "neumatico": "SOFT"
+  },
+  {
    "acr": "LAW",
    "num": 30,
-   "pos": 14,
+   "pos": 15,
    "mejor": "1:24.100",
    "q1": "1:24.100",
    "q2": null,
@@ -203,7 +217,7 @@
   {
    "acr": "COL",
    "num": 43,
-   "pos": 15,
+   "pos": 16,
    "mejor": "1:24.274",
    "q1": "1:24.274",
    "q2": null,
@@ -212,20 +226,6 @@
    "en_pits": false,
    "vueltas": 6,
    "dif": "+1.717",
-   "neumatico": "SOFT"
-  },
-  {
-   "acr": "CAM",
-   "num": 51,
-   "pos": 16,
-   "mejor": "1:24.503",
-   "q1": "1:24.503",
-   "q2": null,
-   "q3": null,
-   "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 8,
-   "dif": "+1.946",
    "neumatico": "SOFT"
   },
   {
@@ -274,14 +274,14 @@
    "acr": "STR",
    "num": 18,
    "pos": 20,
-   "mejor": "1:25.259",
-   "q1": "1:25.259",
+   "mejor": "1:25.250",
+   "q1": "1:25.250",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 8,
-   "dif": "+2.702",
+   "vueltas": 9,
+   "dif": "+2.693",
    "neumatico": "SOFT"
   },
   {
@@ -314,14 +314,14 @@
   }
  ],
  "fuente": "F1 Live Timing",
- "detalle": "Q1 en curso",
+ "detalle": "Fin de Q1; esperando Q2",
  "sesion": {
   "key": 11424,
   "nombre": "Qualifying",
   "tipo": "Qualifying",
   "gp": "Qatar Grand Prix",
   "meeting_key": 1301,
-  "estado_feed": "Started"
+  "estado_feed": "Finished"
  },
  "pista": {
   "estado": "1",
@@ -329,11 +329,6 @@
  },
  "corte": "1:28.335",
  "mensajes": [
-  {
-   "utc": "2026-11-28T18:00:00",
-   "texto": "GREEN LIGHT - PIT EXIT OPEN",
-   "bandera": "GREEN"
-  },
   {
    "utc": "2026-11-28T18:11:04",
    "texto": "CAR 23 (ALB) TIME 1:27.224 DELETED - TRACK LIMITS AT TURN 4 LAP 6 21:09:52",
@@ -348,13 +343,18 @@
    "utc": "2026-11-28T18:12:39",
    "texto": "CAR 55 (SAI) LAP DELETED - TRACK LIMITS AT TURN 16 (NEXT LAP PIT)",
    "bandera": null
+  },
+  {
+   "utc": "2026-11-28T18:18:00",
+   "texto": "CHEQUERED FLAG",
+   "bandera": "CHEQUERED"
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-11-28T18:17:49.178Z",
-  "mensajes": 4950,
+  "ultimo_dato": "2026-11-28T18:18:05.218Z",
+  "mensajes": 5052,
   "errores": 0,
   "version": "1.1"
  }
