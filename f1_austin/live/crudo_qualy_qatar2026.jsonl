@@ -11053,3 +11053,72 @@
 {"t": 1795892568.260089, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"4": {"Status": 2048}}}}}}}, "2026-11-28T19:02:46.186Z"]}}
 {"t": 1795892568.8933496, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"5": {"Status": 2048}}}}}}}, "2026-11-28T19:02:46.826Z"]}}
 {"t": 1795892570.3347266, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-11-28T19:02:48.052Z"]}}
+{"t": 1795892571.5928996, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"30": {"Sectors": {"2": {"Segments": {"3": {"Status": 2048}}}}}}}, "2026-11-28T19:02:49.508Z"]}}
+{"t": 1795892571.9407454, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"5": {"Status": 2048}}}}}}}, "2026-11-28T19:02:49.852Z"]}}
+{"t": 1795892573.5612693, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-11-28T19:02:51.477Z"]}}
+{"t": 1795892576.3776455, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:02:56.3059007Z", "_kf": true}, "2026-11-28T19:02:56.075Z"]}}
+{"t": 1795892578.4049506, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"30": {"Sectors": {"2": {"Segments": {"4": {"Status": 2048}}}}}}}, "2026-11-28T19:02:56.114Z"]}}
+{"t": 1795892579.7665422, "m": {"type": 6}}
+{"t": 1795892580.438076, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-11-28T19:02:58.353Z"]}}
+{"t": 1795892580.4770887, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"InPit": true, "Status": 1104, "NumberOfPitStops": 6, "Sectors": {"2": {"PersonalFastest": true}}}}}, "2026-11-28T19:02:58.353Z"]}}
+{"t": 1795892580.8425317, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"7": {"Status": 2064}}}}}}}, "2026-11-28T19:02:58.366Z"]}}
+{"t": 1795892582.1848156, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"30": {"Sectors": {"2": {"Segments": {"5": {"Status": 2048}}}}}}}, "2026-11-28T19:02:59.895Z"]}}
+{"t": 1795892583.5148103, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"30": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-11-28T19:03:01.427Z"]}}
+{"t": 1795892587.039101, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-11-28T19:03:04.976Z"]}}
+{"t": 1795892587.323759, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"7": {"Status": 2064}}}}}}}, "2026-11-28T19:03:04.978Z"]}}
+{"t": 1795892587.347201, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"InPit": true, "Status": 1104, "NumberOfPitStops": 5, "Sectors": {"2": {"PersonalFastest": true}}}}}, "2026-11-28T19:03:04.978Z"]}}
+{"t": 1795892591.012053, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"16": {"Utc": "2026-11-28T19:03:09", "Category": "Other", "Message": "FIA STEWARDS: Q1 INCIDENT INVOLVING CARS 10 (GAS) AND 43 (COL) NO FURTHER ACTION - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME"}}}, "2026-11-28T19:03:08.93Z"]}}
+{"t": 1795892591.3726459, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:03:11.3074383Z", "_kf": true}, "2026-11-28T19:03:11.146Z"]}}
+{"t": 1795892593.8233097, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"30": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-11-28T19:03:11.746Z"]}}
+{"t": 1795892593.8392663, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"30": {"Sectors": {"2": {"Segments": {"7": {"Status": 2064}}}}}}}, "2026-11-28T19:03:11.746Z"]}}
+{"t": 1795892593.930458, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"30": {"InPit": true, "Status": 1104, "NumberOfPitStops": 5, "Sectors": {"2": {"PersonalFastest": true}}}}}, "2026-11-28T19:03:11.839Z"]}}
+{"t": 1795892595.7433155, "m": {"type": 6}}
+{"t": 1795892606.3740568, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:03:26.3100936Z", "_kf": true}, "2026-11-28T19:03:26.195Z"]}}
+{"t": 1795892610.7557056, "m": {"type": 6}}
+{"t": 1795892621.3791332, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:03:41.3107193Z", "_kf": true}, "2026-11-28T19:03:41.244Z"]}}
+{"t": 1795892626.75274, "m": {"type": 6}}
+{"t": 1795892636.3780556, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:03:56.3124279Z", "_kf": true}, "2026-11-28T19:03:56.265Z"]}}
+{"t": 1795892641.7549841, "m": {"type": 6}}
+{"t": 1795892651.5956545, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:04:11.3265901Z", "_kf": true}, "2026-11-28T19:04:11.313Z"]}}
+{"t": 1795892657.7581003, "m": {"type": 6}}
+{"t": 1795892665.5354884, "m": {"type": 1, "target": "feed", "arguments": ["SessionStatus", {"Status": "Finalised", "Started": "Finished", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892665.5674505, "m": {"type": 1, "target": "feed", "arguments": ["SessionInfo", {"Meeting": {"Key": 1301, "Name": "Qatar Grand Prix", "OfficialName": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026", "Location": "Lusail", "Number": 22, "Country": {"Key": 149, "Code": "QAT", "Name": "Qatar"}, "Circuit": {"Key": 150, "ShortName": "Lusail"}}, "SessionStatus": "Finalised", "ArchiveStatus": {"Status": "Generating"}, "Key": 11424, "Type": "Qualifying", "Name": "Qualifying", "StartDate": "2026-11-28T21:00:00", "EndDate": "2026-11-28T22:00:00", "GmtOffset": "03:00:00", "Path": "2026/2026-11-29_Qatar_Grand_Prix/2026-11-28_Qualifying/", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892665.5674505, "m": {"type": 1, "target": "feed", "arguments": ["SessionData", {"StatusSeries": {"9": {"Utc": "2026-11-28T19:04:23.463Z", "SessionStatus": "Finalised"}}}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892666.4100108, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:04:26.3400758Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892673.7516758, "m": {"type": 6}}
+{"t": 1795892681.6255834, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:04:41.3537773Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892689.8195891, "m": {"type": 6}}
+{"t": 1795892696.4162705, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:04:56.3544631Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892705.7486396, "m": {"type": 6}}
+{"t": 1795892711.422373, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:05:11.3579393Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892720.7533195, "m": {"type": 6}}
+{"t": 1795892726.430138, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:05:26.366803Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892736.7505524, "m": {"type": 6}}
+{"t": 1795892741.4392538, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:05:41.3775644Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892752.7485492, "m": {"type": 6}}
+{"t": 1795892756.4442537, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:05:56.3836958Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892767.751622, "m": {"type": 6}}
+{"t": 1795892771.464191, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:06:11.3964544Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892783.7481518, "m": {"type": 6}}
+{"t": 1795892786.4670718, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:06:26.3988578Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892798.8954678, "m": {"type": 6}}
+{"t": 1795892801.4649374, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:06:41.4035253Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892814.748117, "m": {"type": 6}}
+{"t": 1795892816.6748662, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:06:56.4073623Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892829.753722, "m": {"type": 6}}
+{"t": 1795892831.4818325, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:07:11.41993Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892845.7554054, "m": {"type": 6}}
+{"t": 1795892846.4954057, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:07:26.4331883Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892861.4969783, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:07:41.4348424Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892861.746197, "m": {"type": 6}}
+{"t": 1795892876.5126178, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:07:56.4499255Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892876.7558937, "m": {"type": 6}}
+{"t": 1795892891.5104945, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:08:11.449806Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892892.7507155, "m": {"type": 6}}
+{"t": 1795892906.5200026, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:08:26.4513175Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892907.7497609, "m": {"type": 6}}
+{"t": 1795892921.5256991, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:08:41.4647538Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892922.7484062, "m": {"type": 6}}
+{"t": 1795892936.52176, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T19:08:56.4654462Z", "_kf": true}, "2026-11-28T19:04:23.463Z"]}}
+{"t": 1795892938.7450898, "m": {"type": 6}}
+{"t": 1795892949.87048, "evento": "desconectado"}

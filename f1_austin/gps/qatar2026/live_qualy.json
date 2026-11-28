@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T19:02:43.456Z",
+ "actualizado": "2026-11-28T19:09:09.876Z",
  "estado": "terminada",
  "segmento": 3,
  "reloj": "00:00",
@@ -111,7 +111,7 @@
    "q2": "1:23.071",
    "q3": "1:23.032",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 15,
    "dif": "+1.337",
    "neumatico": "SOFT"
@@ -125,7 +125,7 @@
    "q2": "1:23.118",
    "q3": "1:23.108",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 18,
    "dif": "+1.413",
    "neumatico": "SOFT"
@@ -139,7 +139,7 @@
    "q2": "1:23.127",
    "q3": "1:23.134",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 15,
    "dif": "+1.439",
    "neumatico": "SOFT"
@@ -314,14 +314,14 @@
   }
  ],
  "fuente": "F1 Live Timing",
- "detalle": "Qualy terminada (provisional)",
+ "detalle": "Qualy terminada",
  "sesion": {
   "key": 11424,
   "nombre": "Qualifying",
   "tipo": "Qualifying",
   "gp": "Qatar Grand Prix",
   "meeting_key": 1301,
-  "estado_feed": "Finished"
+  "estado_feed": "Finalised"
  },
  "pista": {
   "estado": "1",
@@ -329,11 +329,6 @@
  },
  "corte": "1:28.335",
  "mensajes": [
-  {
-   "utc": "2026-11-28T18:40:07",
-   "texto": "FIRST CAR TO TAKE THE FLAG - CAR 87 (BEA)",
-   "bandera": null
-  },
   {
    "utc": "2026-11-28T18:47:00",
    "texto": "GREEN LIGHT - PIT EXIT OPEN",
@@ -348,13 +343,18 @@
    "utc": "2026-11-28T19:00:11",
    "texto": "FIRST CAR TO TAKE THE FLAG - CAR 12 (ANT)",
    "bandera": null
+  },
+  {
+   "utc": "2026-11-28T19:03:09",
+   "texto": "FIA STEWARDS: Q1 INCIDENT INVOLVING CARS 10 (GAS) AND 43 (COL) NO FURTHER ACTION - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME",
+   "bandera": null
   }
  ],
  "colector": {
-  "conectado": true,
+  "conectado": false,
   "reconexiones": 1,
-  "ultimo_dato": "2026-11-28T19:02:42.455Z",
-  "mensajes": 11046,
+  "ultimo_dato": "2026-11-28T19:08:56.521Z",
+  "mensajes": 11120,
   "errores": 0,
   "version": "1.1"
  }
