@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T18:51:21.727Z",
+ "actualizado": "2026-11-28T18:51:29.640Z",
  "estado": "en_vivo",
  "segmento": 3,
- "reloj": "08:39",
+ "reloj": "08:31",
  "pilotos": [
   {
    "acr": "HAD",
@@ -33,9 +33,23 @@
    "neumatico": "SOFT"
   },
   {
+   "acr": "NOR",
+   "num": 1,
+   "pos": 3,
+   "mejor": null,
+   "q1": "1:22.993",
+   "q2": "1:22.540",
+   "q3": null,
+   "eliminado_en": null,
+   "en_pits": false,
+   "vueltas": 11,
+   "dif": null,
+   "neumatico": "SOFT"
+  },
+  {
    "acr": "PIA",
    "num": 81,
-   "pos": 3,
+   "pos": 4,
    "mejor": null,
    "q1": "1:23.165",
    "q2": "1:22.615",
@@ -49,7 +63,7 @@
   {
    "acr": "LEC",
    "num": 16,
-   "pos": 4,
+   "pos": 5,
    "mejor": null,
    "q1": "1:23.369",
    "q2": "1:23.005",
@@ -63,7 +77,7 @@
   {
    "acr": "HAM",
    "num": 44,
-   "pos": 5,
+   "pos": 6,
    "mejor": null,
    "q1": "1:23.550",
    "q2": "1:23.118",
@@ -77,7 +91,7 @@
   {
    "acr": "RUS",
    "num": 63,
-   "pos": 6,
+   "pos": 7,
    "mejor": null,
    "q1": "1:22.557",
    "q2": "1:22.079",
@@ -91,24 +105,10 @@
   {
    "acr": "ANT",
    "num": 12,
-   "pos": 7,
+   "pos": 8,
    "mejor": null,
    "q1": "1:22.708",
    "q2": "1:22.373",
-   "q3": null,
-   "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 10,
-   "dif": null,
-   "neumatico": "SOFT"
-  },
-  {
-   "acr": "NOR",
-   "num": 1,
-   "pos": 8,
-   "mejor": null,
-   "q1": "1:22.993",
-   "q2": "1:22.540",
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-11-28T18:51:21.727Z",
-  "mensajes": 9272,
+  "ultimo_dato": "2026-11-28T18:51:28.639Z",
+  "mensajes": 9303,
   "errores": 0,
   "version": "1.1"
  }
