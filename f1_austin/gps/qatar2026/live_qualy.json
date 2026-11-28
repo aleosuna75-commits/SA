@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T18:18:05.218Z",
+ "actualizado": "2026-11-28T18:20:26.415Z",
  "estado": "en_vivo",
  "segmento": 1,
  "reloj": "00:00",
@@ -69,7 +69,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.436",
    "neumatico": "SOFT"
@@ -83,7 +83,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.608",
    "neumatico": "SOFT"
@@ -111,8 +111,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 5,
+   "en_pits": true,
+   "vueltas": 6,
    "dif": "+0.881",
    "neumatico": "SOFT"
   },
@@ -139,7 +139,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+1.118",
    "neumatico": "SOFT"
@@ -153,7 +153,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+1.262",
    "neumatico": "SOFT"
@@ -167,7 +167,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+1.310",
    "neumatico": "SOFT"
@@ -182,7 +182,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 5,
+   "vueltas": 6,
    "dif": "+1.428",
    "neumatico": "SOFT"
   },
@@ -195,7 +195,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+1.469",
    "neumatico": "SOFT"
@@ -209,8 +209,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 5,
+   "en_pits": true,
+   "vueltas": 6,
    "dif": "+1.543",
    "neumatico": "SOFT"
   },
@@ -223,7 +223,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+1.717",
    "neumatico": "SOFT"
@@ -232,42 +232,42 @@
    "acr": "SAI",
    "num": 55,
    "pos": 17,
-   "mejor": "1:24.621",
-   "q1": "1:24.621",
+   "mejor": "1:24.370",
+   "q1": "1:24.370",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 8,
-   "dif": "+2.064",
+   "vueltas": 9,
+   "dif": "+1.813",
    "neumatico": "SOFT"
   },
   {
    "acr": "ALB",
    "num": 23,
    "pos": 18,
-   "mejor": "1:24.689",
-   "q1": "1:24.689",
+   "mejor": "1:24.552",
+   "q1": "1:24.552",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 8,
-   "dif": "+2.132",
+   "vueltas": 9,
+   "dif": "+1.995",
    "neumatico": "SOFT"
   },
   {
    "acr": "ALO",
    "num": 14,
    "pos": 19,
-   "mejor": "1:24.814",
-   "q1": "1:24.814",
+   "mejor": "1:24.710",
+   "q1": "1:24.710",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 8,
-   "dif": "+2.257",
+   "en_pits": true,
+   "vueltas": 9,
+   "dif": "+2.153",
    "neumatico": "SOFT"
   },
   {
@@ -279,7 +279,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+2.693",
    "neumatico": "SOFT"
@@ -293,7 +293,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+2.806",
    "neumatico": "SOFT"
@@ -307,7 +307,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+3.242",
    "neumatico": "SOFT"
@@ -330,11 +330,6 @@
  "corte": "1:28.335",
  "mensajes": [
   {
-   "utc": "2026-11-28T18:11:04",
-   "texto": "CAR 23 (ALB) TIME 1:27.224 DELETED - TRACK LIMITS AT TURN 4 LAP 6 21:09:52",
-   "bandera": null
-  },
-  {
    "utc": "2026-11-28T18:11:32",
    "texto": "CAR 55 (SAI) TIME 1:24.913 DELETED - TRACK LIMITS AT TURN 16 LAP 6 21:10:37",
    "bandera": null
@@ -348,13 +343,18 @@
    "utc": "2026-11-28T18:18:00",
    "texto": "CHEQUERED FLAG",
    "bandera": "CHEQUERED"
+  },
+  {
+   "utc": "2026-11-28T18:18:10",
+   "texto": "FIRST CAR TO TAKE THE FLAG - CAR 41 (LIN)",
+   "bandera": null
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-11-28T18:18:05.218Z",
-  "mensajes": 5052,
+  "ultimo_dato": "2026-11-28T18:20:26.415Z",
+  "mensajes": 5611,
   "errores": 0,
   "version": "1.1"
  }
