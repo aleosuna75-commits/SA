@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T19:02:32.416Z",
+ "actualizado": "2026-11-28T19:02:43.456Z",
  "estado": "terminada",
  "segmento": 3,
  "reloj": "00:00",
@@ -69,7 +69,7 @@
    "q2": "1:22.344",
    "q3": "1:22.291",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+0.596",
    "neumatico": "SOFT"
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-11-28T19:02:31.414Z",
-  "mensajes": 11027,
+  "ultimo_dato": "2026-11-28T19:02:42.455Z",
+  "mensajes": 11046,
   "errores": 0,
   "version": "1.1"
  }
