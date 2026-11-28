@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-11-28T18:05:54.423Z",
+ "actualizado": "2026-11-28T18:06:04.898Z",
  "estado": "en_vivo",
  "segmento": 1,
- "reloj": "12:06",
+ "reloj": "11:56",
  "pilotos": [
   {
-   "acr": "LEC",
-   "num": 16,
+   "acr": "VER",
+   "num": 3,
    "pos": 1,
-   "mejor": "1:23.468",
-   "q1": "1:23.468",
+   "mejor": "1:22.833",
+   "q1": "1:22.833",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
@@ -19,9 +19,23 @@
    "neumatico": "SOFT"
   },
   {
+   "acr": "LEC",
+   "num": 16,
+   "pos": 2,
+   "mejor": "1:23.468",
+   "q1": "1:23.468",
+   "q2": null,
+   "q3": null,
+   "eliminado_en": null,
+   "en_pits": true,
+   "vueltas": 3,
+   "dif": "+0.635",
+   "neumatico": "SOFT"
+  },
+  {
    "acr": "HAM",
    "num": 44,
-   "pos": 2,
+   "pos": 3,
    "mejor": "1:23.550",
    "q1": "1:23.550",
    "q2": null,
@@ -29,13 +43,13 @@
    "eliminado_en": null,
    "en_pits": false,
    "vueltas": 3,
-   "dif": "+0.082",
+   "dif": "+0.717",
    "neumatico": "SOFT"
   },
   {
    "acr": "SAI",
    "num": 55,
-   "pos": 3,
+   "pos": 4,
    "mejor": "1:24.621",
    "q1": "1:24.621",
    "q2": null,
@@ -43,13 +57,13 @@
    "eliminado_en": null,
    "en_pits": true,
    "vueltas": 3,
-   "dif": "+1.153",
+   "dif": "+1.788",
    "neumatico": "SOFT"
   },
   {
    "acr": "ALB",
    "num": 23,
-   "pos": 4,
+   "pos": 5,
    "mejor": "1:24.689",
    "q1": "1:24.689",
    "q2": null,
@@ -57,13 +71,13 @@
    "eliminado_en": null,
    "en_pits": true,
    "vueltas": 3,
-   "dif": "+1.221",
+   "dif": "+1.856",
    "neumatico": "SOFT"
   },
   {
    "acr": "CAM",
    "num": 51,
-   "pos": 5,
+   "pos": 6,
    "mejor": "1:24.799",
    "q1": "1:24.799",
    "q2": null,
@@ -71,13 +85,13 @@
    "eliminado_en": null,
    "en_pits": true,
    "vueltas": 3,
-   "dif": "+1.331",
+   "dif": "+1.966",
    "neumatico": "SOFT"
   },
   {
    "acr": "ALO",
    "num": 14,
-   "pos": 6,
+   "pos": 7,
    "mejor": "1:24.934",
    "q1": "1:24.934",
    "q2": null,
@@ -85,13 +99,13 @@
    "eliminado_en": null,
    "en_pits": true,
    "vueltas": 3,
-   "dif": "+1.466",
+   "dif": "+2.101",
    "neumatico": "SOFT"
   },
   {
    "acr": "STR",
    "num": 18,
-   "pos": 7,
+   "pos": 8,
    "mejor": "1:25.948",
    "q1": "1:25.948",
    "q2": null,
@@ -99,13 +113,13 @@
    "eliminado_en": null,
    "en_pits": true,
    "vueltas": 3,
-   "dif": "+2.480",
+   "dif": "+3.115",
    "neumatico": "SOFT"
   },
   {
    "acr": "PER",
    "num": 11,
-   "pos": 8,
+   "pos": 9,
    "mejor": "1:26.098",
    "q1": "1:26.098",
    "q2": null,
@@ -113,13 +127,13 @@
    "eliminado_en": null,
    "en_pits": true,
    "vueltas": 3,
-   "dif": "+2.630",
+   "dif": "+3.265",
    "neumatico": "SOFT"
   },
   {
    "acr": "BOT",
    "num": 77,
-   "pos": 9,
+   "pos": 10,
    "mejor": "1:26.160",
    "q1": "1:26.160",
    "q2": null,
@@ -127,13 +141,13 @@
    "eliminado_en": null,
    "en_pits": true,
    "vueltas": 3,
-   "dif": "+2.692",
+   "dif": "+3.327",
    "neumatico": "SOFT"
   },
   {
    "acr": "ANT",
    "num": 12,
-   "pos": 10,
+   "pos": 11,
    "mejor": null,
    "q1": null,
    "q2": null,
@@ -147,20 +161,6 @@
   {
    "acr": "RUS",
    "num": 63,
-   "pos": 11,
-   "mejor": null,
-   "q1": null,
-   "q2": null,
-   "q3": null,
-   "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 1,
-   "dif": null,
-   "neumatico": "SOFT"
-  },
-  {
-   "acr": "VER",
-   "num": 3,
    "pos": 12,
    "mejor": null,
    "q1": null,
@@ -168,7 +168,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 2,
+   "vueltas": 1,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -240,7 +240,7 @@
    "en_pits": false,
    "vueltas": 1,
    "dif": null,
-   "neumatico": "UNKNOWN"
+   "neumatico": "SOFT"
   },
   {
    "acr": "HUL",
@@ -265,10 +265,10 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 0,
+   "en_pits": false,
+   "vueltas": 1,
    "dif": null,
-   "neumatico": null
+   "neumatico": "UNKNOWN"
   },
   {
    "acr": "BEA",
@@ -296,7 +296,7 @@
    "en_pits": false,
    "vueltas": 1,
    "dif": null,
-   "neumatico": "UNKNOWN"
+   "neumatico": "SOFT"
   },
   {
    "acr": "COL",
@@ -307,10 +307,10 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 0,
+   "en_pits": false,
+   "vueltas": 1,
    "dif": null,
-   "neumatico": null
+   "neumatico": "UNKNOWN"
   }
  ],
  "fuente": "F1 Live Timing",
@@ -327,7 +327,7 @@
   "estado": "1",
   "mensaje": "AllClear"
  },
- "corte": "1:29.310",
+ "corte": "1:28.631",
  "mensajes": [
   {
    "utc": "2026-11-28T18:00:00",
@@ -338,8 +338,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-11-28T18:05:54.423Z",
-  "mensajes": 1461,
+  "ultimo_dato": "2026-11-28T18:06:04.898Z",
+  "mensajes": 1521,
   "errores": 0,
   "version": "1.1"
  }
