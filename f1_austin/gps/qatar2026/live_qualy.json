@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T18:41:14.207Z",
+ "actualizado": "2026-11-28T18:43:29.763Z",
  "estado": "en_vivo",
  "segmento": 2,
  "reloj": "00:00",
@@ -97,7 +97,7 @@
    "q2": "1:23.005",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+0.926",
    "neumatico": "SOFT"
@@ -111,7 +111,7 @@
    "q2": "1:23.071",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+0.992",
    "neumatico": "SOFT"
@@ -125,7 +125,7 @@
    "q2": "1:23.118",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+1.039",
    "neumatico": "SOFT"
@@ -139,7 +139,7 @@
    "q2": "1:23.127",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+1.048",
    "neumatico": "SOFT"
@@ -153,7 +153,7 @@
    "q2": "1:23.367",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+1.288",
    "neumatico": "SOFT"
@@ -167,7 +167,7 @@
    "q2": "1:23.568",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+1.489",
    "neumatico": "SOFT"
@@ -181,7 +181,7 @@
    "q2": "1:23.654",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+1.575",
    "neumatico": "SOFT"
@@ -195,7 +195,7 @@
    "q2": "1:23.659",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+1.580",
    "neumatico": "SOFT"
@@ -209,7 +209,7 @@
    "q2": "1:23.863",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 15,
    "dif": "+1.784",
    "neumatico": "SOFT"
@@ -223,7 +223,7 @@
    "q2": "1:23.899",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 12,
    "dif": "+1.820",
    "neumatico": "SOFT"
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-11-28T18:41:14.207Z",
-  "mensajes": 8685,
+  "ultimo_dato": "2026-11-28T18:43:25.788Z",
+  "mensajes": 8882,
   "errores": 0,
   "version": "1.1"
  }
