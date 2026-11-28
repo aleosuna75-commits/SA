@@ -1,13 +1,55 @@
 {
- "actualizado": "2026-11-28T18:28:14.245Z",
+ "actualizado": "2026-11-28T18:28:24.618Z",
  "estado": "en_vivo",
  "segmento": 2,
- "reloj": "11:46",
+ "reloj": "11:36",
  "pilotos": [
+  {
+   "acr": "RUS",
+   "num": 63,
+   "pos": 1,
+   "mejor": null,
+   "q1": "1:22.557",
+   "q2": null,
+   "q3": null,
+   "eliminado_en": null,
+   "en_pits": false,
+   "vueltas": 4,
+   "dif": null,
+   "neumatico": "SOFT"
+  },
+  {
+   "acr": "ANT",
+   "num": 12,
+   "pos": 2,
+   "mejor": null,
+   "q1": "1:22.708",
+   "q2": null,
+   "q3": null,
+   "eliminado_en": null,
+   "en_pits": false,
+   "vueltas": 4,
+   "dif": null,
+   "neumatico": "UNKNOWN"
+  },
+  {
+   "acr": "BEA",
+   "num": 87,
+   "pos": 3,
+   "mejor": null,
+   "q1": "1:23.819",
+   "q2": null,
+   "q3": null,
+   "eliminado_en": null,
+   "en_pits": false,
+   "vueltas": 7,
+   "dif": null,
+   "neumatico": "UNKNOWN"
+  },
   {
    "acr": "HUL",
    "num": 27,
-   "pos": 1,
+   "pos": 4,
    "mejor": null,
    "q1": "1:23.867",
    "q2": null,
@@ -21,7 +63,7 @@
   {
    "acr": "CAM",
    "num": 51,
-   "pos": 2,
+   "pos": 5,
    "mejor": null,
    "q1": "1:24.026",
    "q2": null,
@@ -33,37 +75,9 @@
    "neumatico": "UNKNOWN"
   },
   {
-   "acr": "RUS",
-   "num": 63,
-   "pos": 3,
-   "mejor": null,
-   "q1": "1:22.557",
-   "q2": null,
-   "q3": null,
-   "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
-   "dif": null,
-   "neumatico": "SOFT"
-  },
-  {
-   "acr": "ANT",
-   "num": 12,
-   "pos": 4,
-   "mejor": null,
-   "q1": "1:22.708",
-   "q2": null,
-   "q3": null,
-   "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
-   "dif": null,
-   "neumatico": "SOFT"
-  },
-  {
    "acr": "VER",
    "num": 3,
-   "pos": 5,
+   "pos": 6,
    "mejor": null,
    "q1": "1:22.833",
    "q2": null,
@@ -77,7 +91,7 @@
   {
    "acr": "HAD",
    "num": 6,
-   "pos": 6,
+   "pos": 7,
    "mejor": null,
    "q1": "1:22.858",
    "q2": null,
@@ -91,7 +105,7 @@
   {
    "acr": "NOR",
    "num": 1,
-   "pos": 7,
+   "pos": 8,
    "mejor": null,
    "q1": "1:22.993",
    "q2": null,
@@ -105,7 +119,7 @@
   {
    "acr": "PIA",
    "num": 81,
-   "pos": 8,
+   "pos": 9,
    "mejor": null,
    "q1": "1:23.165",
    "q2": null,
@@ -119,7 +133,7 @@
   {
    "acr": "LEC",
    "num": 16,
-   "pos": 9,
+   "pos": 10,
    "mejor": null,
    "q1": "1:23.369",
    "q2": null,
@@ -133,7 +147,7 @@
   {
    "acr": "LIN",
    "num": 41,
-   "pos": 10,
+   "pos": 11,
    "mejor": null,
    "q1": "1:23.438",
    "q2": null,
@@ -147,7 +161,7 @@
   {
    "acr": "HAM",
    "num": 44,
-   "pos": 11,
+   "pos": 12,
    "mejor": null,
    "q1": "1:23.550",
    "q2": null,
@@ -161,23 +175,9 @@
   {
    "acr": "GAS",
    "num": 10,
-   "pos": 12,
-   "mejor": null,
-   "q1": "1:23.675",
-   "q2": null,
-   "q3": null,
-   "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 6,
-   "dif": null,
-   "neumatico": "SOFT"
-  },
-  {
-   "acr": "BEA",
-   "num": 87,
    "pos": 13,
    "mejor": null,
-   "q1": "1:23.819",
+   "q1": "1:23.675",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-11-28T18:28:14.245Z",
-  "mensajes": 5718,
+  "ultimo_dato": "2026-11-28T18:28:24.618Z",
+  "mensajes": 5740,
   "errores": 0,
   "version": "1.1"
  }
