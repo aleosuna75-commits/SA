@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T18:46:27.875Z",
+ "actualizado": "2026-11-28T18:48:46.155Z",
  "estado": "en_vivo",
  "segmento": 3,
- "reloj": "13:00",
+ "reloj": "11:14",
  "pilotos": [
   {
    "acr": "RUS",
@@ -321,7 +321,7 @@
   "tipo": "Qualifying",
   "gp": "Qatar Grand Prix",
   "meeting_key": 1301,
-  "estado_feed": "Inactive"
+  "estado_feed": "Started"
  },
  "pista": {
   "estado": "1",
@@ -329,11 +329,6 @@
  },
  "corte": "1:28.335",
  "mensajes": [
-  {
-   "utc": "2026-11-28T18:34:29",
-   "texto": "TURN 16 INCIDENT INVOLVING CARS 5 (BOR) AND 51 (CAM) NOTED - IMPEDING (21:32:40)",
-   "bandera": null
-  },
   {
    "utc": "2026-11-28T18:35:59",
    "texto": "FIA STEWARDS: TURN 16 INCIDENT INVOLVING CARS 5 (BOR) AND 51 (CAM) WILL BE INVESTIGATED AFTER THE SESSION - IMPEDING (21:32:40)",
@@ -348,13 +343,18 @@
    "utc": "2026-11-28T18:40:07",
    "texto": "FIRST CAR TO TAKE THE FLAG - CAR 87 (BEA)",
    "bandera": null
+  },
+  {
+   "utc": "2026-11-28T18:47:00",
+   "texto": "GREEN LIGHT - PIT EXIT OPEN",
+   "bandera": "GREEN"
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-11-28T18:46:25.872Z",
-  "mensajes": 8911,
+  "ultimo_dato": "2026-11-28T18:48:41.144Z",
+  "mensajes": 8933,
   "errores": 0,
   "version": "1.1"
  }
