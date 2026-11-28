@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T18:56:14.765Z",
+ "actualizado": "2026-11-28T18:56:34.874Z",
  "estado": "en_vivo",
  "segmento": 3,
- "reloj": "03:46",
+ "reloj": "03:26",
  "pilotos": [
   {
    "acr": "RUS",
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-11-28T18:56:11.158Z",
-  "mensajes": 9921,
+  "ultimo_dato": "2026-11-28T18:56:26.175Z",
+  "mensajes": 9923,
   "errores": 0,
   "version": "1.1"
  }
