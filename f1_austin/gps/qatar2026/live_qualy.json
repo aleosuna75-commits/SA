@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T18:35:47.607Z",
+ "actualizado": "2026-11-28T18:36:02.288Z",
  "estado": "en_vivo",
  "segmento": 2,
- "reloj": "04:13",
+ "reloj": "03:58",
  "pilotos": [
   {
    "acr": "RUS",
@@ -330,11 +330,6 @@
  "corte": "1:28.335",
  "mensajes": [
   {
-   "utc": "2026-11-28T18:21:05",
-   "texto": "FIA STEWARDS: Q1 INCIDENT INVOLVING CARS 10 (GAS) AND 43 (COL) NOTED - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME",
-   "bandera": null
-  },
-  {
    "utc": "2026-11-28T18:21:13",
    "texto": "FIA STEWARDS: Q1 INCIDENT INVOLVING CARS 10 (GAS) AND 43 (COL) WILL BE INVESTIGATED AFTER THE SESSION - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME",
    "bandera": null
@@ -348,13 +343,18 @@
    "utc": "2026-11-28T18:34:29",
    "texto": "TURN 16 INCIDENT INVOLVING CARS 5 (BOR) AND 51 (CAM) NOTED - IMPEDING (21:32:40)",
    "bandera": null
+  },
+  {
+   "utc": "2026-11-28T18:35:59",
+   "texto": "FIA STEWARDS: TURN 16 INCIDENT INVOLVING CARS 5 (BOR) AND 51 (CAM) WILL BE INVESTIGATED AFTER THE SESSION - IMPEDING (21:32:40)",
+   "bandera": null
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-11-28T18:35:40.594Z",
-  "mensajes": 7598,
+  "ultimo_dato": "2026-11-28T18:36:01.286Z",
+  "mensajes": 7601,
   "errores": 0,
   "version": "1.1"
  }

@@ -7600,3 +7600,5 @@
 {"t": 1795890936.7556505, "m": {"type": 6}}
 {"t": 1795890940.5941753, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T18:35:40.5168038Z", "_kf": true}, "2026-11-28T18:35:38.3897488Z"]}}
 {"t": 1795890952.7544868, "m": {"type": 6}}
+{"t": 1795890955.7947989, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T18:35:55.5174334Z", "_kf": true}, "2026-11-28T18:35:53.3304775Z"]}}
+{"t": 1795890961.2864735, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"10": {"Utc": "2026-11-28T18:35:59", "Category": "Other", "Message": "FIA STEWARDS: TURN 16 INCIDENT INVOLVING CARS 5 (BOR) AND 51 (CAM) WILL BE INVESTIGATED AFTER THE SESSION - IMPEDING (21:32:40)"}}}, "2026-11-28T18:35:59.199Z"]}}
