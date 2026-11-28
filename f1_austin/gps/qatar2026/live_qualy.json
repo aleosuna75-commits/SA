@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T18:20:26.415Z",
+ "actualizado": "2026-11-28T18:20:38.592Z",
  "estado": "en_vivo",
  "segmento": 1,
  "reloj": "00:00",
@@ -181,7 +181,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+1.428",
    "neumatico": "SOFT"
@@ -237,7 +237,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+1.813",
    "neumatico": "SOFT"
@@ -251,7 +251,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+1.995",
    "neumatico": "SOFT"
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-11-28T18:20:26.415Z",
-  "mensajes": 5611,
+  "ultimo_dato": "2026-11-28T18:20:38.592Z",
+  "mensajes": 5629,
   "errores": 0,
   "version": "1.1"
  }
