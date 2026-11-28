@@ -3805,3 +3805,12 @@
 {"t": 1795889568.8896248, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"Sectors": {"2": {"Value": "34.837", "PersonalFastest": false}}, "LastLapTime": {"Value": "1:50.030", "PersonalFastest": false}}}}, "2026-11-28T18:12:46.816Z"]}}
 {"t": 1795889569.3223715, "m": {"type": 1, "target": "feed", "arguments": ["TimingAppData", {"Lines": {"16": {"Stints": {"1": {"TotalLaps": 6}}}}}, "2026-11-28T18:12:47.034Z"]}}
 {"t": 1795889570.3831437, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"Sectors": {"2": {"PreviousValue": "34.837"}}}}}, "2026-11-28T18:12:48.3Z"]}}
+{"t": 1795889570.9466953, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-11-28T18:12:48.862Z"]}}
+{"t": 1795889570.9697106, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"7": {"Status": 2064}}}}}}}, "2026-11-28T18:12:48.862Z"]}}
+{"t": 1795889571.172418, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"InPit": true, "Status": 80, "NumberOfPitStops": 2}}}, "2026-11-28T18:12:49.082Z"]}}
+{"t": 1795889574.8213558, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-11-28T18:12:54.7531399Z", "_kf": true}, "2026-11-28T18:12:52.66Z"]}}
+{"t": 1795889575.5566187, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Value": "37.510"}}, "LastLapTime": {"Value": "1:50.204"}}}}, "2026-11-28T18:12:53.456Z"]}}
+{"t": 1795889577.9472277, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"55": {"Sectors": {"2": {"Value": "54.461"}}, "LastLapTime": {"Value": "2:12.472"}}}}, "2026-11-28T18:12:55.847Z"]}}
+{"t": 1795889579.1107595, "m": {"type": 1, "target": "feed", "arguments": ["TimingAppData", {"Lines": {"44": {"Stints": {"1": {"TotalLaps": 6}}}, "55": {"Stints": {"1": {"TotalLaps": 3}}}}}, "2026-11-28T18:12:57.033Z"]}}
+{"t": 1795889579.3143692, "m": {"type": 6}}
+{"t": 1795889580.5390458, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"PreviousValue": "37.510"}}}, "55": {"Sectors": {"2": {"PreviousValue": "54.461"}}}}}, "2026-11-28T18:12:58.442Z"]}}
