@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T18:07:46.657Z",
+ "actualizado": "2026-11-28T18:07:56.470Z",
  "estado": "en_vivo",
  "segmento": 1,
- "reloj": "10:14",
+ "reloj": "10:04",
  "pilotos": [
   {
    "acr": "ANT",
@@ -27,7 +27,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 3,
    "dif": "+0.125",
    "neumatico": "SOFT"
@@ -47,23 +47,37 @@
    "neumatico": "SOFT"
   },
   {
+   "acr": "NOR",
+   "num": 1,
+   "pos": 4,
+   "mejor": "1:23.091",
+   "q1": "1:23.091",
+   "q2": null,
+   "q3": null,
+   "eliminado_en": null,
+   "en_pits": false,
+   "vueltas": 3,
+   "dif": "+0.383",
+   "neumatico": "SOFT"
+  },
+  {
    "acr": "LEC",
    "num": 16,
-   "pos": 4,
+   "pos": 5,
    "mejor": "1:23.468",
    "q1": "1:23.468",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+0.760",
-   "neumatico": "SOFT"
+   "neumatico": "UNKNOWN"
   },
   {
    "acr": "HAM",
    "num": 44,
-   "pos": 5,
+   "pos": 6,
    "mejor": "1:23.550",
    "q1": "1:23.550",
    "q2": null,
@@ -77,7 +91,7 @@
   {
    "acr": "SAI",
    "num": 55,
-   "pos": 6,
+   "pos": 7,
    "mejor": "1:24.621",
    "q1": "1:24.621",
    "q2": null,
@@ -86,12 +100,12 @@
    "en_pits": false,
    "vueltas": 4,
    "dif": "+1.913",
-   "neumatico": "UNKNOWN"
+   "neumatico": "SOFT"
   },
   {
    "acr": "ALB",
    "num": 23,
-   "pos": 7,
+   "pos": 8,
    "mejor": "1:24.689",
    "q1": "1:24.689",
    "q2": null,
@@ -105,7 +119,7 @@
   {
    "acr": "CAM",
    "num": 51,
-   "pos": 8,
+   "pos": 9,
    "mejor": "1:24.799",
    "q1": "1:24.799",
    "q2": null,
@@ -119,7 +133,7 @@
   {
    "acr": "ALO",
    "num": 14,
-   "pos": 9,
+   "pos": 10,
    "mejor": "1:24.934",
    "q1": "1:24.934",
    "q2": null,
@@ -133,7 +147,7 @@
   {
    "acr": "STR",
    "num": 18,
-   "pos": 10,
+   "pos": 11,
    "mejor": "1:25.948",
    "q1": "1:25.948",
    "q2": null,
@@ -147,7 +161,7 @@
   {
    "acr": "PER",
    "num": 11,
-   "pos": 11,
+   "pos": 12,
    "mejor": "1:26.098",
    "q1": "1:26.098",
    "q2": null,
@@ -161,7 +175,7 @@
   {
    "acr": "BOT",
    "num": 77,
-   "pos": 12,
+   "pos": 13,
    "mejor": "1:26.160",
    "q1": "1:26.160",
    "q2": null,
@@ -175,20 +189,6 @@
   {
    "acr": "RUS",
    "num": 63,
-   "pos": 13,
-   "mejor": null,
-   "q1": null,
-   "q2": null,
-   "q3": null,
-   "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 2,
-   "dif": null,
-   "neumatico": "SOFT"
-  },
-  {
-   "acr": "NOR",
-   "num": 1,
    "pos": 14,
    "mejor": null,
    "q1": null,
@@ -252,7 +252,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -338,8 +338,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-11-28T18:07:46.657Z",
-  "mensajes": 2149,
+  "ultimo_dato": "2026-11-28T18:07:56.470Z",
+  "mensajes": 2230,
   "errores": 0,
   "version": "1.1"
  }
