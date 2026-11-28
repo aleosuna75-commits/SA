@@ -69,6 +69,41 @@
     "carrera.json",
     "historial.json"
    ]
+  },
+  "fp3": {
+   "hecho": "2026-11-28T16:05:47Z",
+   "corte": "2026-11-28T18:00:00Z",
+   "fuente": "reconstruida del live timing (crudo_fp3_qatar2026.jsonl; OpenF1 401)",
+   "modelo": "Ensamble total (Ridge+árboles+rankers)",
+   "top10": [
+    "ANT",
+    "RUS",
+    "NOR",
+    "VER",
+    "HAD",
+    "PIA",
+    "HAM",
+    "LEC",
+    "LIN",
+    "LAW"
+   ],
+   "top10_carrera": [
+    "ANT",
+    "RUS",
+    "NOR",
+    "VER",
+    "HAD",
+    "PIA",
+    "HAM",
+    "LEC",
+    "LAW",
+    "LIN"
+   ],
+   "archivos": [
+    "gp.json",
+    "carrera.json",
+    "historial.json"
+   ]
   }
  }
 }
