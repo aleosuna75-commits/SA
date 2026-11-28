@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-28T18:10:16.354Z",
+ "actualizado": "2026-11-28T18:10:27.478Z",
  "estado": "en_vivo",
  "segmento": 1,
- "reloj": "07:44",
+ "reloj": "07:33",
  "pilotos": [
   {
    "acr": "RUS",
@@ -271,9 +271,23 @@
    "neumatico": "SOFT"
   },
   {
+   "acr": "STR",
+   "num": 18,
+   "pos": 20,
+   "mejor": "1:25.259",
+   "q1": "1:25.259",
+   "q2": null,
+   "q3": null,
+   "eliminado_en": null,
+   "en_pits": false,
+   "vueltas": 6,
+   "dif": "+2.702",
+   "neumatico": "SOFT"
+  },
+  {
    "acr": "BOT",
    "num": 77,
-   "pos": 20,
+   "pos": 21,
    "mejor": "1:25.363",
    "q1": "1:25.363",
    "q2": null,
@@ -282,20 +296,6 @@
    "en_pits": false,
    "vueltas": 6,
    "dif": "+2.806",
-   "neumatico": "SOFT"
-  },
-  {
-   "acr": "STR",
-   "num": 18,
-   "pos": 21,
-   "mejor": "1:25.948",
-   "q1": "1:25.948",
-   "q2": null,
-   "q3": null,
-   "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 5,
-   "dif": "+3.391",
    "neumatico": "SOFT"
   },
   {
@@ -338,8 +338,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-11-28T18:10:16.354Z",
-  "mensajes": 3282,
+  "ultimo_dato": "2026-11-28T18:10:27.478Z",
+  "mensajes": 3347,
   "errores": 0,
   "version": "1.1"
  }
