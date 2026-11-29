@@ -130,6 +130,15 @@
     "historial.json",
     "vueltas.json"
    ]
+  },
+  "post_carrera": {
+   "hecho": "2026-11-29T18:50:13Z",
+   "firma": "2f494e62aaf8",
+   "aciertos_top10": 9,
+   "ganador_real": "ANT",
+   "archivos": [
+    "post_carrera.json"
+   ]
   }
  }
 }
