@@ -1,16 +1,20 @@
 {
  "sustituciones": {},
  "penalizaciones": {
-  "PER": 5
+  "PER": 5,
+  "CAM": 3
  },
  "parrilla": {},
  "notas": [
-  "Pérez cumple 5 lugares por el choque con Câmara en Las Vegas (10 s convertidos al no terminar); clasificó último (P22), así que su lugar no cambia.",
-  "Al terminar la qualy (19:05 UTC) no había investigaciones de los comisarios reportadas en prensa; RB-5 revisa la parrilla oficial."
+  "Parrilla: OpenF1 starting_grid (session_key 11424), consultada el 29/11/2026 13:02 UTC; se usa tal cual.",
+  "Câmara (Haas) 3 lugares por estorbar a Bortoleto en la Q2 (vuelta de entrada en la curva 16): P15 → P18; suben HUL, SAI y ALB un lugar.",
+  "Pérez cumple 5 lugares por el choque con Câmara en Las Vegas (10 s convertidos al no terminar); clasificó último (P22), así que su lugar no cambia."
  ],
  "fuentes": [
+  "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz",
+  "https://www.crash.net/f1/news/1111365/1/rafael-camara-hit-f1-grid-drop-qatar-gp-qualifying-incident",
+  "https://grandepremio.com/en/f1/camara-handed-three-place-grid-penalty-for-impeding-bortoleto-in-qatar-gp-qualifying/",
   "https://www.formula1.com/en/latest/article/perez-hit-with-five-place-penalty-in-qatar-after-camara-clash-during-las-vegas-grand-prix.30GG7oJuJ1As0MrkavmStN",
-  "https://www.racefans.net/2026/11/22/perez-handed-five-place-grid-penalty-for-qatar-grand-prix-for-camara-collision/",
-  "https://racingnews365.com/f1-driver-handed-significant-qatar-gp-grid-penalty-after-las-vegas-calamity"
+  "https://www.racefans.net/2026/11/22/perez-handed-five-place-grid-penalty-for-qatar-grand-prix-for-camara-collision/"
  ]
 }
