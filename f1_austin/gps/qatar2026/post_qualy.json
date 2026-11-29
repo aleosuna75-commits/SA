@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T19:11:35Z",
+ "actualizado": "2026-11-29T13:02:08Z",
  "aciertos_top10": 10,
  "top10_pred": [
   "ANT",
@@ -235,5 +235,5 @@
    "dif": 0
   }
  ],
- "resumen": "Provisional (último dato del cronometraje en vivo; falta la clasificación oficial). El modelo (FP3) acertó 10 de los 10 que llegaron a la Q3. La pole fue para George Russell, a quien el modelo veía P2 con 23% de probabilidad. La mayor sorpresa: Nico Hulkenberg (pronóstico P11, real P16). Error medio de 1.09 lugares y correlación de 0.965."
+ "resumen": "El modelo (FP3) acertó 10 de los 10 que llegaron a la Q3. La pole fue para George Russell, a quien el modelo veía P2 con 23% de probabilidad. La mayor sorpresa: Nico Hulkenberg (pronóstico P11, real P16). Error medio de 1.09 lugares y correlación de 0.965."
 }

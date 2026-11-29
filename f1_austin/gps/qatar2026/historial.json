@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T19:13:50Z",
+ "actualizado": "2026-11-29T13:03:51Z",
  "fases": [
   {
    "fase": "FP1",
@@ -235,7 +235,7 @@
   },
   {
    "fase": "Q",
-   "actualizado": "2026-11-28T19:13:50Z",
+   "actualizado": "2026-11-29T13:03:51Z",
    "qualy": null,
    "carrera": {
     "top10": [
@@ -252,7 +252,7 @@
     ],
     "ganador": "RUS",
     "preliminar": false,
-    "parrilla_fuente": "Qualy oficial (OpenF1) + penalizaciones: PER +5 lugares. Pérez cumple 5 lugares por el choque con Câmara en Las Vegas (10 s convertidos al no terminar); clasificó último (P22), así que su lugar no cambia. Al terminar la qualy (19:05 UTC) no había investigaciones de los comisarios reportadas en prensa; RB-5 revisa la parrilla oficial."
+    "parrilla_fuente": "Parrilla oficial (OpenF1 starting_grid) (cambios respecto a la qualy: CAM 15.º → 18.º). Parrilla: OpenF1 starting_grid (session_key 11424), consultada el 29/11/2026 13:02 UTC; se usa tal cual. Câmara (Haas) 3 lugares por estorbar a Bortoleto en la Q2 (vuelta de entrada en la curva 16): P15 → P18; suben HUL, SAI y ALB un lugar. Pérez cumple 5 lugares por el choque con Câmara en Las Vegas (10 s convertidos al no terminar); clasificó último (P22), así que su lugar no cambia."
    },
    "cambios": {
     "qualy": [],
