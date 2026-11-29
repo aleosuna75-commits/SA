@@ -205,3 +205,5 @@
 2026-11-27T05:16:55Z	accion=evaluar	quien=mejora.ciclo	modelo=dc	periodo=prueba	granularidad=dia	partidos=494	parcial=False	pid=3960	argv=pipeline.py auto
 2026-11-27T05:16:57Z	accion=evaluar	quien=mejora.ciclo	modelo=tiros	periodo=prueba	granularidad=dia	partidos=494	parcial=False	pid=3960	argv=pipeline.py auto
 2026-11-27T05:17:00Z	accion=lectura_pareadas	quien=mejora.adoptar	modelo=ensamble	pid=3960	argv=pipeline.py auto
+2026-11-29T05:23:26Z	accion=evaluar	quien=mejora.ciclo	modelo=ensamble	periodo=prueba	granularidad=dia	partidos=496	parcial=False	pid=3300	argv=pipeline.py auto
+2026-11-29T05:23:34Z	accion=evaluar	quien=mejora.ciclo	modelo=ajuste	periodo=prueba	granularidad=dia	partidos=496	parcial=False	pid=3300	argv=pipeline.py auto

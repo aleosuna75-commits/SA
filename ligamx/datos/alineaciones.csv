@@ -306047,3 +306047,87 @@ partido_id,equipo,jugador_id,jugador,titular,posicion,minuto_entra,minuto_sale,f
 401931995,Cruz Azul,115447,Gabriel Fernandez,0,,65,,4-2-3-1
 401931995,Cruz Azul,215785,Alan Mozo,0,,65,,4-2-3-1
 401931995,Cruz Azul,304424,Alán Montes,0,,,,4-2-3-1
+401931997,Atlas,185147,Camilo Vargas,1,G,,,3-5-2
+401931997,Atlas,225440,Manuel Capasso,1,CD,,,3-5-2
+401931997,Atlas,234447,Adonis Frias,1,CD-L,,,3-5-2
+401931997,Atlas,233106,Gaddi Aguirre,1,CD-R,,83,3-5-2
+401931997,Atlas,290593,Kevin Zenón,1,CM-L,,,3-5-2
+401931997,Atlas,178839,Aldo Rocha,1,CM-R,,84,3-5-2
+401931997,Atlas,364455,Elías Montiel,1,AM,,,3-5-2
+401931997,Atlas,312586,Jorge Rodríguez,1,LM,,,3-5-2
+401931997,Atlas,178746,Jorge Sánchez,1,RM,,86,3-5-2
+401931997,Atlas,309574,Florián Monzón,1,CF-L,,,3-5-2
+401931997,Atlas,219646,Ryan Mmaee,1,CF-R,,57,3-5-2
+401931997,Atlas,234867,Edgar Zaldivar,0,,57,,3-5-2
+401931997,Atlas,12425,Alfonso González,0,,86,,3-5-2
+401931997,Atlas,366679,Víctor Ríos,0,,,,3-5-2
+401931997,Atlas,271502,José Lozano,0,,,,3-5-2
+401931997,Atlas,291114,Antonio Sánchez,0,,,,3-5-2
+401931997,Atlas,407291,José Martín,0,,83,,3-5-2
+401931997,Atlas,270210,Adrián Mora,0,,,,3-5-2
+401931997,Atlas,263224,Juanjo Purata,0,,,,3-5-2
+401931997,Atlas,386935,Sergio Hernandez,0,,,,3-5-2
+401931997,Atlas,312549,Luís Esteves,0,,84,,3-5-2
+401931997,Toluca,184845,Luis García,1,G,,,4-2-3-1
+401931997,Toluca,288735,Federico Pereira,1,CD-L,,,4-2-3-1
+401931997,Toluca,269902,Bruno Méndez,1,CD-R,,,4-2-3-1
+401931997,Toluca,338878,Everardo López,1,LB,,27,4-2-3-1
+401931997,Toluca,233104,Diego Zaragoza,1,RB,,45,4-2-3-1
+401931997,Toluca,297057,Santiago Simón,1,AM,,45,4-2-3-1
+401931997,Toluca,132098,Jesús Gallardo,1,LM,,,4-2-3-1
+401931997,Toluca,128422,Franco Romero,1,RM,,,4-2-3-1
+401931997,Toluca,295847,Federico Viñas,1,F,,85,4-2-3-1
+401931997,Toluca,57149,Nicolás Castro,1,AM-L,,84,4-2-3-1
+401931997,Toluca,266679,Helinho,1,AM-R,,,4-2-3-1
+401931997,Toluca,158275,Luan,0,,84,,4-2-3-1
+401931997,Toluca,163150,Hugo González,0,,,,4-2-3-1
+401931997,Toluca,282615,Jesús Angulo,0,,,,4-2-3-1
+401931997,Toluca,189480,Paulinho,0,,45,,4-2-3-1
+401931997,Toluca,275897,Brian García,0,,45,,4-2-3-1
+401931997,Toluca,269177,Jorge Díaz,0,,,,4-2-3-1
+401931997,Toluca,202164,Fernando Arce,0,,85,,4-2-3-1
+401931997,Toluca,324719,Pável Pérez,0,,,,4-2-3-1
+401931997,Toluca,229487,Alexis Vega,0,,27,,4-2-3-1
+401931997,Toluca,219470,Víctor Guzmán,0,,,,4-2-3-1
+401931996,América,103729,Rodolfo Cota,1,G,,,4-2-3-1
+401931996,América,82782,Santiago Ramos,1,CD-L,,,4-2-3-1
+401931996,América,241225,Santiago Bueno,1,CD-R,,,4-2-3-1
+401931996,América,195312,Kevin Álvarez,1,LB,,77,4-2-3-1
+401931996,América,290414,Israel Reyes,1,RB,,,4-2-3-1
+401931996,América,212824,Alejandro Zendejas,1,AM,,77,4-2-3-1
+401931996,América,228351,Alan Cervantes,1,LM,,64,4-2-3-1
+401931996,América,129421,Érick Sánchez,1,RM,,,4-2-3-1
+401931996,América,93184,Henry Martín,1,F,,64,4-2-3-1
+401931996,América,144325,Brian Rodríguez,1,AM-L,,,4-2-3-1
+401931996,América,308956,Isaías Violante,1,AM-R,,54,4-2-3-1
+401931996,América,363021,Dagoberto Espinoza,0,,,,4-2-3-1
+401931996,América,336456,Óscar Perea,0,,54,,4-2-3-1
+401931996,América,292414,Emilio Lara,0,,,,4-2-3-1
+401931996,América,167195,Miguel Borja,0,,64,,4-2-3-1
+401931996,América,265866,Alexis Gutierrez,0,,,,4-2-3-1
+401931996,América,3102567,Alejandro Cárdenas,0,,77,,4-2-3-1
+401931996,América,286198,Edwin Cerrillo,0,,64,,4-2-3-1
+401931996,América,3731,Carlos Álvarez,0,,77,,4-2-3-1
+401931996,América,200101,Ángel Malagón,0,,,,4-2-3-1
+401931996,América,132676,Cristian Borja,0,,,,4-2-3-1
+401931996,Monterrey,190907,Luis Cárdenas,1,G,,,4-2-3-1
+401931996,Monterrey,79608,Jorge Rodríguez,1,CD-L,,,4-2-3-1
+401931996,Monterrey,290348,Víctor Guzmán,1,CD-R,,,4-2-3-1
+401931996,Monterrey,245848,Gerardo Arteaga,1,LB,,,4-2-3-1
+401931996,Monterrey,207011,Orbelín Pineda,1,RB,,19,4-2-3-1
+401931996,Monterrey,276305,Luca Orellano,1,AM,,84,4-2-3-1
+401931996,Monterrey,298860,Fidel Ambríz,1,LM,,84,4-2-3-1
+401931996,Monterrey,173233,Óliver Torres,1,RM,,,4-2-3-1
+401931996,Monterrey,261137,Roberto de la Rosa,1,F,,80,4-2-3-1
+401931996,Monterrey,117977,Jesús Corona,1,AM-L,,,4-2-3-1
+401931996,Monterrey,159263,Lucas Ocampos,1,AM-R,,,4-2-3-1
+401931996,Monterrey,417642,Omar Gálvez,0,,,,4-2-3-1
+401931996,Monterrey,146989,Stefan Medina,0,,19,,4-2-3-1
+401931996,Monterrey,365476,Iker Fimbres,0,,,,4-2-3-1
+401931996,Monterrey,310213,Daniel Aceves,0,,,,4-2-3-1
+401931996,Monterrey,184299,Carlos Salcedo,0,,84,,4-2-3-1
+401931996,Monterrey,3143802,Paxon Levi Ruffin Tamez,0,,,,4-2-3-1
+401931996,Monterrey,375061,Cesar Garza,0,,84,,4-2-3-1
+401931996,Monterrey,236138,César Ramos,0,,,,4-2-3-1
+401931996,Monterrey,215559,Luis Reyes,0,,,,4-2-3-1
+401931996,Monterrey,195220,Uros Djurdjevic,0,,80,,4-2-3-1
