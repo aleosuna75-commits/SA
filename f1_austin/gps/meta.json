@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T13:01:49Z",
+ "actualizado": "2026-11-29T18:16:03Z",
  "actual": "qatar2026",
  "gps": [
   {
@@ -254,7 +254,7 @@
    "circuito": "Circuito Internacional de Lusail",
    "ciudad": "Lusail, Qatar",
    "fecha_texto": "Domingo 29 de noviembre de 2026",
-   "estado": "en_curso",
+   "estado": "terminado",
    "fases": [
     {
      "clave": "fp1",
@@ -304,7 +304,7 @@
      "fin_utc": "2026-11-29T18:00:00Z",
      "fecha_local": "Domingo 29 de noviembre",
      "hora_local": "7:00 PM",
-     "estado": "proximo"
+     "estado": "terminado"
     }
    ],
    "meeting_key": 1301,
