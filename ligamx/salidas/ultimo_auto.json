@@ -1,32 +1,32 @@
 {
- "corrida_utc": "2026-11-29T05:23:10Z",
+ "corrida_utc": "2026-11-29T07:21:03Z",
  "pasos": {
   "datos": {
    "ok": true,
    "codigo": 0,
-   "nuevos_jugados": 2,
+   "nuevos_jugados": 0,
    "reprogramados": 0,
    "nuevos_en_calendario": 0,
    "momios_actualizados": 1,
    "tabla_coincide_con_espn": true,
-   "segundos": 5.6
+   "segundos": 4.8
   },
   "variables": {
    "ok": true,
-   "segundos": 5.4
+   "segundos": 5.3
   },
   "mejora": {
    "ok": true,
-   "adoptado": null,
-   "segundos": 28.6
+   "omitido": "sin partidos nuevos",
+   "segundos": 0.0
   },
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  133 KB  modelo=ensamble  pendientes=2  sellos nuevos=2  50.9 s",
+    "/home/user/SA/ligamx/salidas/actual.json  134 KB  modelo=ensamble  pendientes=2  sellos nuevos=1  38.7 s",
     "campeón: Cruz Azul 0.361, Toluca 0.289, Chivas 0.140, Monterrey 0.125, Pachuca 0.083"
    ],
-   "segundos": 52.3
+   "segundos": 39.8
   },
   "vivo": {
    "ok": true,
@@ -39,43 +39,18 @@
     "visitante": "Pachuca"
    },
    "incrustado": true,
-   "segundos": 15.1
+   "segundos": 17.3
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.39 s"
+    "listo en 0.47 s"
    ],
-   "segundos": 0.4
+   "segundos": 0.5
   }
  },
  "errores": [],
- "nuevos_jugados": [
-  {
-   "id": "401931997",
-   "fecha_local": "2026-11-28",
-   "torneo": "Apertura 2026",
-   "fase": "cuartos",
-   "local": "Atlas",
-   "visitante": "Toluca",
-   "gl": 2,
-   "gv": 2,
-   "tiene_stats": true,
-   "tiene_eventos": true
-  },
-  {
-   "id": "401931996",
-   "fecha_local": "2026-11-28",
-   "torneo": "Apertura 2026",
-   "fase": "cuartos",
-   "local": "América",
-   "visitante": "Monterrey",
-   "gl": 0,
-   "gv": 2,
-   "tiene_stats": true,
-   "tiene_eventos": true
-  }
- ],
+ "nuevos_jugados": [],
  "reprogramados": [],
  "nuevos_en_calendario": [],
  "proximo_partido": {
@@ -100,79 +75,6 @@
    "proveedor": "DraftKings"
   }
  },
- "mejora": {
-  "produccion": "ensamble",
-  "adoptado": null,
-  "tabla": [
-   {
-    "modelo": "ensamble",
-    "rol": "producción",
-    "n": 3477,
-    "logloss": 1.0251,
-    "logv_marcador": -2.8832
-   },
-   {
-    "modelo": "ajuste",
-    "rol": "retador",
-    "n": 3477,
-    "logloss": 1.0232,
-    "logv_marcador": -2.8892,
-    "d_logloss_vs_produccion": -0.0019,
-    "ee": 0.001,
-    "z": -1.9,
-    "d_ultimos_bloques": 0.0154,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "elo",
-    "rol": "retador",
-    "n": 3477,
-    "logloss": 1.0304,
-    "logv_marcador": -2.8918,
-    "d_logloss_vs_produccion": 0.0053,
-    "ee": 0.001,
-    "z": 5.33,
-    "d_ultimos_bloques": -0.0092,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "dc2",
-    "rol": "retador",
-    "n": 3477,
-    "logloss": 1.0285,
-    "logv_marcador": -2.8935,
-    "d_logloss_vs_produccion": 0.0034,
-    "ee": 0.001,
-    "z": 3.28,
-    "d_ultimos_bloques": -0.0037,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "dc",
-    "rol": "retador",
-    "n": 3477,
-    "logloss": 1.0294,
-    "logv_marcador": -2.8941,
-    "d_logloss_vs_produccion": 0.0043,
-    "ee": 0.0009,
-    "z": 4.58,
-    "d_ultimos_bloques": 0.0065,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "tiros",
-    "rol": "retador",
-    "n": 3477,
-    "logloss": 1.0313,
-    "logv_marcador": -2.8926,
-    "d_logloss_vs_produccion": 0.0062,
-    "ee": 0.0013,
-    "z": 4.6,
-    "d_ultimos_bloques": 0.0107,
-    "cumple_regla": false
-   }
-  ]
- },
  "vivo": {
   "estado": "terminado_hoy",
   "partidos": 2,
@@ -185,7 +87,7 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-11-28 23:23",
+ "corte_local": "2026-11-29 01:21",
  "campeon_top": [
   [
    "Cruz Azul",
@@ -252,9 +154,9 @@
    }
   }
  },
- "huella": "9e9c047307efa3a38005745752e19ba1",
+ "huella": "ab32b0202cfa3f0a4bf0b461f499a4c6",
  "publicar": false,
- "huella_publicada": "9e9c047307efa3a38005745752e19ba1",
- "segundos": 107.5,
- "publicado_utc": "2026-11-29T05:34:29Z"
+ "huella_publicada": "ab32b0202cfa3f0a4bf0b461f499a4c6",
+ "segundos": 67.8,
+ "publicado_utc": "2026-11-29T07:22:23Z"
 }

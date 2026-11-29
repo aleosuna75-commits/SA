@@ -329,3 +329,7 @@ en la base quedaron aceptadas.
   7 ganadores, 2 marcadores exactos, log-loss 1.048 (EE 0.085; tercios 1.099), seguras completas 5/16. Cierre manual
   (se borró `trig_01PYC4an7ag1jqxAG1KZ8zVC`): `auto` 107 s (2 jugados nuevos, campeón Cruz Azul 36.1 %, Toluca 29.0 %,
   Chivas 14.0 %, Monterrey 12.5 %, Pachuca 8.3 %), vivo final v175, pruebas 746/746 en Chromium y WebKit, V39.
+- 2026-11-29 07:30 UTC · Corrida diaria: `auto` ok (0 jugados nuevos, 1 sello nuevo; campeón sin cambios: Cruz Azul 36.1 %,
+  Toluca 28.9 %). Publicado V40 y vivo/actual v176. Vivo del domingo ya programado (armar 30-nov 00:47 UTC, vigilar
+  02:07 y 04:00, cierre 05:30). actualidad.json del 27-nov (2 días): no toca. Sin pendiente de mejora hoy: día lleno de
+  tareas en vivo (F1 Qatar RB-5/RB-6/RB-7 y vueltas de cuartos), se guarda presupuesto para los relevos.

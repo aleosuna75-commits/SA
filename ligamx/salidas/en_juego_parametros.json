@@ -140,8 +140,8 @@
   "con_mas": 1.5189
  },
  "meta": {
-  "generado_utc": "2026-11-29T05:24:56Z",
-  "firma": "goles.csv:1404731:b3d0270987dcca27|tarjetas.csv:1342398:b9bb4205bf662cb8|partidos.csv:2898274:75fcacf476347d44|ensamble.parquet:397268:c1adfc6010cdb95d",
+  "generado_utc": "2026-11-29T07:22:10Z",
+  "firma": "goles.csv:1404731:b3d0270987dcca27|tarjetas.csv:1342398:b9bb4205bf662cb8|partidos.csv:2898325:74495356384b4339|ensamble.parquet:397268:c1adfc6010cdb95d",
   "modelo_lambdas": "ensamble",
   "ventana_torneos": 8,
   "efectos": {
