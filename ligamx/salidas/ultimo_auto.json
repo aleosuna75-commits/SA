@@ -1,162 +1,259 @@
 {
- "corrida_utc": "2026-11-28T07:20:55Z",
+ "corrida_utc": "2026-11-29T05:23:10Z",
  "pasos": {
   "datos": {
    "ok": true,
    "codigo": 0,
-   "nuevos_jugados": 0,
+   "nuevos_jugados": 2,
    "reprogramados": 0,
    "nuevos_en_calendario": 0,
-   "momios_actualizados": 3,
+   "momios_actualizados": 1,
    "tabla_coincide_con_espn": true,
-   "segundos": 6.8
+   "segundos": 5.6
   },
   "variables": {
    "ok": true,
-   "segundos": 7.6
+   "segundos": 5.4
   },
   "mejora": {
    "ok": true,
-   "omitido": "sin partidos nuevos",
-   "segundos": 0.0
+   "adoptado": null,
+   "segundos": 28.6
   },
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  172 KB  modelo=ensamble  pendientes=4  sellos nuevos=3  53.5 s",
-    "campeón: Cruz Azul 0.348, América 0.212, Toluca 0.202, Chivas 0.128, Pachuca 0.079"
+    "/home/user/SA/ligamx/salidas/actual.json  133 KB  modelo=ensamble  pendientes=2  sellos nuevos=2  50.9 s",
+    "campeón: Cruz Azul 0.361, Toluca 0.289, Chivas 0.140, Monterrey 0.125, Pachuca 0.083"
    ],
-   "segundos": 56.0
+   "segundos": 52.3
   },
   "vivo": {
    "ok": true,
-   "estado": "sin_partidos",
-   "partidos": 0,
+   "estado": "terminado_hoy",
+   "partidos": 2,
    "siguiente": {
-    "id": 401931997,
-    "inicio_utc": "2026-11-29T01:00:00Z",
-    "local": "Atlas",
-    "visitante": "Toluca"
+    "id": 401931983,
+    "inicio_utc": "2026-11-30T01:07:00Z",
+    "local": "Chivas",
+    "visitante": "Pachuca"
    },
    "incrustado": true,
-   "segundos": 2.9
+   "segundos": 15.1
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.07 s"
+    "listo en 0.39 s"
    ],
-   "segundos": 0.1
+   "segundos": 0.4
   }
  },
  "errores": [],
- "nuevos_jugados": [],
+ "nuevos_jugados": [
+  {
+   "id": "401931997",
+   "fecha_local": "2026-11-28",
+   "torneo": "Apertura 2026",
+   "fase": "cuartos",
+   "local": "Atlas",
+   "visitante": "Toluca",
+   "gl": 2,
+   "gv": 2,
+   "tiene_stats": true,
+   "tiene_eventos": true
+  },
+  {
+   "id": "401931996",
+   "fecha_local": "2026-11-28",
+   "torneo": "Apertura 2026",
+   "fase": "cuartos",
+   "local": "América",
+   "visitante": "Monterrey",
+   "gl": 0,
+   "gv": 2,
+   "tiene_stats": true,
+   "tiene_eventos": true
+  }
+ ],
  "reprogramados": [],
  "nuevos_en_calendario": [],
  "proximo_partido": {
-  "id": "401931997",
-  "fecha_utc": "2026-11-29T01:00Z",
-  "fecha_local": "2026-11-28",
-  "hora_local": "19:00",
+  "id": "401931983",
+  "fecha_utc": "2026-11-30T01:07Z",
+  "fecha_local": "2026-11-29",
+  "hora_local": "19:07",
   "fase": "cuartos",
   "pierna": "2",
   "estado": "programado",
-  "local": "Atlas",
-  "visitante": "Toluca",
-  "estadio": "Estadio Jalisco",
+  "local": "Chivas",
+  "visitante": "Pachuca",
+  "estadio": "Estadio Akron",
   "ciudad": "Guadalajara",
   "momios": {
-   "ml_l": 2.9,
-   "ml_e": 3.8,
-   "ml_v": 2.25,
-   "total_linea": 3.5,
-   "over": 2.15,
-   "under": 1.645,
+   "ml_l": 1.645,
+   "ml_e": 4.0,
+   "ml_v": 5.0,
+   "total_linea": 2.5,
+   "over": 1.714,
+   "under": 2.05,
    "proveedor": "DraftKings"
   }
  },
+ "mejora": {
+  "produccion": "ensamble",
+  "adoptado": null,
+  "tabla": [
+   {
+    "modelo": "ensamble",
+    "rol": "producción",
+    "n": 3477,
+    "logloss": 1.0251,
+    "logv_marcador": -2.8832
+   },
+   {
+    "modelo": "ajuste",
+    "rol": "retador",
+    "n": 3477,
+    "logloss": 1.0232,
+    "logv_marcador": -2.8892,
+    "d_logloss_vs_produccion": -0.0019,
+    "ee": 0.001,
+    "z": -1.9,
+    "d_ultimos_bloques": 0.0154,
+    "cumple_regla": false
+   },
+   {
+    "modelo": "elo",
+    "rol": "retador",
+    "n": 3477,
+    "logloss": 1.0304,
+    "logv_marcador": -2.8918,
+    "d_logloss_vs_produccion": 0.0053,
+    "ee": 0.001,
+    "z": 5.33,
+    "d_ultimos_bloques": -0.0092,
+    "cumple_regla": false
+   },
+   {
+    "modelo": "dc2",
+    "rol": "retador",
+    "n": 3477,
+    "logloss": 1.0285,
+    "logv_marcador": -2.8935,
+    "d_logloss_vs_produccion": 0.0034,
+    "ee": 0.001,
+    "z": 3.28,
+    "d_ultimos_bloques": -0.0037,
+    "cumple_regla": false
+   },
+   {
+    "modelo": "dc",
+    "rol": "retador",
+    "n": 3477,
+    "logloss": 1.0294,
+    "logv_marcador": -2.8941,
+    "d_logloss_vs_produccion": 0.0043,
+    "ee": 0.0009,
+    "z": 4.58,
+    "d_ultimos_bloques": 0.0065,
+    "cumple_regla": false
+   },
+   {
+    "modelo": "tiros",
+    "rol": "retador",
+    "n": 3477,
+    "logloss": 1.0313,
+    "logv_marcador": -2.8926,
+    "d_logloss_vs_produccion": 0.0062,
+    "ee": 0.0013,
+    "z": 4.6,
+    "d_ultimos_bloques": 0.0107,
+    "cumple_regla": false
+   }
+  ]
+ },
  "vivo": {
-  "estado": "sin_partidos",
-  "partidos": 0,
+  "estado": "terminado_hoy",
+  "partidos": 2,
   "siguiente": {
-   "id": 401931997,
-   "inicio_utc": "2026-11-29T01:00:00Z",
-   "local": "Atlas",
-   "visitante": "Toluca"
+   "id": 401931983,
+   "inicio_utc": "2026-11-30T01:07:00Z",
+   "local": "Chivas",
+   "visitante": "Pachuca"
   },
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-11-28 01:21",
+ "corte_local": "2026-11-28 23:23",
  "campeon_top": [
   [
    "Cruz Azul",
-   0.348
-  ],
-  [
-   "América",
-   0.212
+   0.3615
   ],
   [
    "Toluca",
-   0.2018
+   0.2895
   ],
   [
    "Chivas",
-   0.1283
+   0.1402
+  ],
+  [
+   "Monterrey",
+   0.1254
   ],
   [
    "Pachuca",
-   0.0786
+   0.0833
   ]
  ],
  "liguilla_en_curso": true,
- "pendientes": 4,
+ "pendientes": 2,
  "desempeno": {
-  "n_calificados": 14,
+  "n_calificados": 16,
   "acumulado": {
-   "n": 14,
+   "n": 16,
    "aciertos_1x2": 7,
-   "acierto_1x2": 0.5,
+   "acierto_1x2": 0.4375,
    "marcadores_exactos": 2,
-   "marcador_exacto": 0.1429,
-   "logloss": 0.9829,
-   "ee_logloss": 0.0827,
-   "brier": 0.5824,
-   "rps": 0.1912,
-   "prob_media_del_pick": 0.4446,
+   "marcador_exacto": 0.125,
+   "logloss": 1.0476,
+   "ee_logloss": 0.085,
+   "brier": 0.6273,
+   "rps": 0.2066,
+   "prob_media_del_pick": 0.4544,
    "logloss_referencia_tercios": 1.0986,
    "combinadas": {
     "segura": {
-     "n": 14,
+     "n": 16,
      "completas": 5,
-     "frecuencia": 0.3571,
-     "prob_anunciada": 0.4803,
-     "picks_acertados_media": 3.2143,
+     "frecuencia": 0.3125,
+     "prob_anunciada": 0.485,
+     "picks_acertados_media": 3.1875,
      "picks_por_combinada": 4
     },
     "equilibrada": {
-     "n": 14,
-     "completas": 6,
-     "frecuencia": 0.4286,
-     "prob_anunciada": 0.3128,
-     "picks_acertados_media": 2.5714,
+     "n": 16,
+     "completas": 7,
+     "frecuencia": 0.4375,
+     "prob_anunciada": 0.3196,
+     "picks_acertados_media": 2.5,
      "picks_por_combinada": 4
     },
     "atrevida": {
-     "n": 14,
-     "completas": 3,
-     "frecuencia": 0.2143,
-     "prob_anunciada": 0.2353,
-     "picks_acertados_media": 1.9286,
+     "n": 16,
+     "completas": 5,
+     "frecuencia": 0.3125,
+     "prob_anunciada": 0.2308,
+     "picks_acertados_media": 2.1875,
      "picks_por_combinada": 4
     }
    }
   }
  },
- "huella": "ce7c94669146d8f8e4aa8924cef8f7d4",
- "publicar": false,
+ "huella": "9e9c047307efa3a38005745752e19ba1",
+ "publicar": true,
  "huella_publicada": "ce7c94669146d8f8e4aa8924cef8f7d4",
- "segundos": 73.4,
- "publicado_utc": "2026-11-28T07:22:18Z"
+ "segundos": 107.5
 }
