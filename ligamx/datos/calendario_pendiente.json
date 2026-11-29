@@ -1,6 +1,6 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-11-29T05:23:14Z",
+ "generado_utc": "2026-11-29T07:21:07Z",
  "fuente": "ESPN scoreboard mex.1",
  "partidos": [
   {
@@ -37,7 +37,15 @@
    "visitante": "León",
    "estadio": "Estadio Banorte",
    "ciudad": "Mexico City",
-   "momios": null
+   "momios": {
+    "ml_l": 1.69,
+    "ml_e": 4.1,
+    "ml_v": 4.4,
+    "total_linea": 2.5,
+    "over": 1.556,
+    "under": 2.35,
+    "proveedor": "DraftKings"
+   }
   }
  ]
 }
