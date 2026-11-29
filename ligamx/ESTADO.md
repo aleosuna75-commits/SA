@@ -318,3 +318,14 @@ en la base quedaron aceptadas.
 - 2026-11-27 07:25 UTC · Corrida diaria: sin partidos nuevos (1 momio, 1 sello nuevo); V36 publicada; `vivo/actual` en versión 154. Lanzado el workflow 13 (bajas para las vueltas).
 - 2026-11-27 08:00 UTC · **Bajas para las vueltas** con el workflow 13 (`wf_fd0287d7-438`, 2 investigadores + 2 verificadores, 0.61 M de tokens). Suspendidos para la vuelta (los deduce el sistema; van en la nota, no en `lesionados`): Ricardo Chávez (Monterrey) e Idrissi (Pachuca, que intentaría apelar). Monterrey además sin Andrada (artroscopia de menisco) ni Djurdjevic, con Cuypers, Rossi, Aguirre y Medina en duda; Atlas con Valenzuela en duda (salió lesionado de la ida); Pachuca suma a Micolta (cruzado) y Domínguez (fractura); Cruz Azul con Amaury García en duda; Toluca recupera a Hugo González, Pereira y Gutiérrez; América a Henry Martín. Duk (Atlas) se conservó con la fuente del 25-nov (el verificador lo había quitado sólo por fecha). Sin reporte de la Disciplinaria. Página 746 revisiones en Chromium y 746 en WebKit; **V37 publicada**; `vivo/actual` en versión 155.
 - 2026-11-28 07:25 UTC · Corrida diaria: sin partidos nuevos (3 momios, 3 sellos nuevos); las 4 idas ya están en `liguilla.torneo` (comprobado para las vueltas de hoy y mañana); V38 publicada; `vivo/actual` en versión 156. El vivo de las vueltas (sáb y dom) ya estaba programado.
+- 2026-11-29 05:35 UTC · Vueltas de cuartos del sábado en vivo (vivo/actual v157 a v175). A las 01:25 UTC se reinició el
+  contenedor a media primera parte de Atlas–Toluca: los archivos sobrevivieron, se relanzó `observar` (evento 39
+  `refresco`) y el relevo; no se perdió ningún evento. **C4: Atlas 2-2 Toluca, avanza Toluca (global 4-2)**: Atlas
+  igualó el global 2-2 al descanso (Rocha de penal 17', Zenón 45+1') y Toluca lo remontó (Vega de penal 77', Helinho
+  90+5'). **C3: América 0-2 Monterrey, avanza Monterrey (global 2-0)**: penales de Orellano 70' y Djurdjevic 82'.
+  Antes de las vueltas: Toluca 88.6 % de avanzar (acierto), América 79.8 % (falló: avanzó Monterrey con 20.2 %).
+  Sellos (28-nov 07:21): Atlas–Toluca pick Toluca 48.5 % y 1-1 (salió 2-2; segura 3/4, falló «no hay empate»);
+  América–Monterrey pick América 56.1 % y 1-1 (salió 0-2; segura falló «América anota»). Acumulado (16 sellados):
+  7 ganadores, 2 marcadores exactos, log-loss 1.048 (EE 0.085; tercios 1.099), seguras completas 5/16. Cierre manual
+  (se borró `trig_01PYC4an7ag1jqxAG1KZ8zVC`): `auto` 107 s (2 jugados nuevos, campeón Cruz Azul 36.1 %, Toluca 29.0 %,
+  Chivas 14.0 %, Monterrey 12.5 %, Pachuca 8.3 %), vivo final v175, pruebas 746/746 en Chromium y WebKit, V39.
