@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T20:41:59Z",
+ "actualizado": "2026-11-29T23:03:30Z",
  "ventana_reciente": 8,
  "regla": "Se adopta un retador sólo si su diferencia media pareada por GP en la métrica principal (qualy: aciertos en el Top 10; carrera: NDCG@10) supera 1 error estándar pareado sobre todos los GP del walk-forward y no es negativa en los últimos 8 GP.",
  "tareas": {
@@ -17,7 +17,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:52Z",
+      "fecha": "2026-11-29T23:03:12Z",
       "modelo_hoy": "selección automática (hoy elige Ridge)",
       "top10_hits": 8.1159,
       "n_gp": 69,
@@ -38,7 +38,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:52Z",
+      "fecha": "2026-11-29T23:03:12Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.1159,
       "n_gp": 69,
@@ -78,7 +78,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:52Z",
+      "fecha": "2026-11-29T23:03:13Z",
       "modelo_hoy": "Ensamble árboles (RF+ET+GB+XGB+LGB)",
       "top10_hits": 8.1014,
       "n_gp": 69,
@@ -125,7 +125,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:52Z",
+      "fecha": "2026-11-29T23:03:13Z",
       "modelo_hoy": "Ensamble RF+ET+Ridge",
       "top10_hits": 8.1159,
       "n_gp": 69,
@@ -173,7 +173,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:52Z",
+      "fecha": "2026-11-29T23:03:13Z",
       "modelo_hoy": "Ensamble RF+ET+rankers",
       "top10_hits": 8.058,
       "n_gp": 69,
@@ -219,7 +219,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:52Z",
+      "fecha": "2026-11-29T23:03:13Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.087,
       "n_gp": 69,
@@ -264,7 +264,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:53Z",
+      "fecha": "2026-11-29T23:03:13Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.1304,
       "n_gp": 69,
@@ -309,7 +309,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:53Z",
+      "fecha": "2026-11-29T23:03:13Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.1014,
       "n_gp": 69,
@@ -352,7 +352,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:53Z",
+      "fecha": "2026-11-29T23:03:13Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.1159,
       "n_gp": 69,
@@ -400,7 +400,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:53Z",
+      "fecha": "2026-11-29T23:03:14Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.087,
       "n_gp": 69,
@@ -441,7 +441,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:53Z",
+      "fecha": "2026-11-29T23:03:14Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.0725,
       "n_gp": 69,
@@ -488,7 +488,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:53Z",
+      "fecha": "2026-11-29T23:03:14Z",
       "modelo_hoy": "selección automática (hoy elige Random Forest)",
       "top10_hits": 8.1714,
       "n_gp": 70,
@@ -509,7 +509,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:54Z",
+      "fecha": "2026-11-29T23:03:14Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.2,
       "n_gp": 70,
@@ -528,7 +528,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": 1.42,
-       "z_critico": 2.24,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -549,7 +549,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:54Z",
+      "fecha": "2026-11-29T23:03:14Z",
       "modelo_hoy": "Ensamble árboles (RF+ET+GB+XGB+LGB)",
       "top10_hits": 8.1571,
       "n_gp": 70,
@@ -568,7 +568,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": -0.28,
-       "z_critico": 2.24,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -596,7 +596,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:54Z",
+      "fecha": "2026-11-29T23:03:14Z",
       "modelo_hoy": "Ensamble RF+ET+Ridge",
       "top10_hits": 8.2,
       "n_gp": 70,
@@ -615,7 +615,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": 0.7,
-       "z_critico": 2.24,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -644,7 +644,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:54Z",
+      "fecha": "2026-11-29T23:03:14Z",
       "modelo_hoy": "Ensamble RF+ET+rankers",
       "top10_hits": 8.1571,
       "n_gp": 70,
@@ -663,7 +663,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": -0.28,
-       "z_critico": 2.24,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -690,7 +690,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:54Z",
+      "fecha": "2026-11-29T23:03:14Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.1571,
       "n_gp": 70,
@@ -709,7 +709,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": -0.44,
-       "z_critico": 2.24,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -735,7 +735,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:54Z",
+      "fecha": "2026-11-29T23:03:15Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.1571,
       "n_gp": 70,
@@ -754,7 +754,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": -0.57,
-       "z_critico": 2.24,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -780,7 +780,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:55Z",
+      "fecha": "2026-11-29T23:03:15Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.1429,
       "n_gp": 70,
@@ -799,7 +799,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": -1.0,
-       "z_critico": 2.24,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -823,30 +823,30 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-22T08:08:50Z",
+      "fecha": "2026-11-29T23:03:15Z",
       "modelo_hoy": "Random Forest",
-      "top10_hits": 8.1594,
-      "n_gp": 69,
-      "top10_hits_reciente": 8.25,
-      "pole": 0.391,
-      "mae": 2.868,
-      "spearman": 0.7756,
-      "top3_hits": 1.754,
+      "top10_hits": 8.1857,
+      "n_gp": 70,
+      "top10_hits_reciente": 8.375,
+      "pole": 0.371,
+      "mae": 2.853,
+      "spearman": 0.7774,
+      "top3_hits": 1.729,
       "vs_campeon": {
        "metrica": "top10_hits",
-       "antes": 8.2029,
-       "despues": 8.1594,
-       "diferencia": -0.0435,
-       "ee": 0.0383,
-       "ee_pareado": 0.0383,
+       "antes": 8.1714,
+       "despues": 8.1857,
+       "diferencia": 0.0143,
+       "ee": 0.038,
+       "ee_pareado": 0.038,
        "ee_semilla": 0.0,
-       "n_gp": 69,
-       "z": -1.14,
+       "n_gp": 70,
+       "z": 0.38,
        "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
-        "antes": 8.25,
-        "despues": 8.25,
+        "antes": 8.375,
+        "despues": 8.375,
         "diferencia": 0.0
        },
        "pasa_regla": false
@@ -871,30 +871,30 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-22T08:08:50Z",
+      "fecha": "2026-11-29T23:03:15Z",
       "modelo_hoy": "Random Forest",
-      "top10_hits": 8.1739,
-      "n_gp": 69,
-      "top10_hits_reciente": 8.25,
-      "pole": 0.333,
-      "mae": 2.862,
-      "spearman": 0.7774,
-      "top3_hits": 1.768,
+      "top10_hits": 8.1857,
+      "n_gp": 70,
+      "top10_hits_reciente": 8.375,
+      "pole": 0.343,
+      "mae": 2.825,
+      "spearman": 0.7811,
+      "top3_hits": 1.814,
       "vs_campeon": {
        "metrica": "top10_hits",
-       "antes": 8.2029,
-       "despues": 8.1739,
-       "diferencia": -0.029,
-       "ee": 0.0356,
-       "ee_pareado": 0.0356,
+       "antes": 8.1714,
+       "despues": 8.1857,
+       "diferencia": 0.0143,
+       "ee": 0.0249,
+       "ee_pareado": 0.0249,
        "ee_semilla": 0.0,
-       "n_gp": 69,
-       "z": -0.81,
+       "n_gp": 70,
+       "z": 0.57,
        "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
-        "antes": 8.25,
-        "despues": 8.25,
+        "antes": 8.375,
+        "despues": 8.375,
         "diferencia": 0.0
        },
        "pasa_regla": false
@@ -912,7 +912,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:55Z",
+      "fecha": "2026-11-29T23:03:15Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.1571,
       "n_gp": 70,
@@ -931,7 +931,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": -0.44,
-       "z_critico": 2.24,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -959,7 +959,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:55Z",
+      "fecha": "2026-11-29T23:03:15Z",
       "modelo_hoy": "selección automática (hoy elige Ensamble total (Ridge+árboles+rankers))",
       "top10_hits": 8.1857,
       "n_gp": 70,
@@ -980,7 +980,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:55Z",
+      "fecha": "2026-11-29T23:03:15Z",
       "modelo_hoy": "Random Forest",
       "top10_hits": 8.2286,
       "n_gp": 70,
@@ -999,7 +999,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": 1.0,
-       "z_critico": 2.0,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -1020,7 +1020,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:55Z",
+      "fecha": "2026-11-29T23:03:15Z",
       "modelo_hoy": "Ensamble árboles (RF+ET+GB+XGB+LGB)",
       "top10_hits": 8.2286,
       "n_gp": 70,
@@ -1039,7 +1039,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": 1.14,
-       "z_critico": 2.0,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -1067,7 +1067,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:56Z",
+      "fecha": "2026-11-29T23:03:16Z",
       "modelo_hoy": "Ensamble RF+ET+Ridge",
       "top10_hits": 8.2143,
       "n_gp": 70,
@@ -1086,7 +1086,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": 0.63,
-       "z_critico": 2.0,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -1115,7 +1115,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:56Z",
+      "fecha": "2026-11-29T23:03:16Z",
       "modelo_hoy": "Ensamble RF+ET+rankers",
       "top10_hits": 8.2,
       "n_gp": 70,
@@ -1134,7 +1134,7 @@
        "ee_semilla": 0.0,
        "n_gp": 70,
        "z": 0.44,
-       "z_critico": 2.0,
+       "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
@@ -1161,31 +1161,31 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-22T08:08:51Z",
+      "fecha": "2026-11-29T23:03:16Z",
       "modelo_hoy": "Random Forest",
-      "top10_hits": 8.1739,
-      "n_gp": 69,
-      "top10_hits_reciente": 8.375,
-      "pole": 0.42,
-      "mae": 2.759,
-      "spearman": 0.7917,
-      "top3_hits": 1.768,
+      "top10_hits": 8.1714,
+      "n_gp": 70,
+      "top10_hits_reciente": 8.5,
+      "pole": 0.371,
+      "mae": 2.747,
+      "spearman": 0.7926,
+      "top3_hits": 1.771,
       "vs_campeon": {
        "metrica": "top10_hits",
-       "antes": 8.1739,
-       "despues": 8.1739,
-       "diferencia": 0.0,
-       "ee": 0.0462,
-       "ee_pareado": 0.0462,
+       "antes": 8.1857,
+       "despues": 8.1714,
+       "diferencia": -0.0143,
+       "ee": 0.0519,
+       "ee_pareado": 0.0519,
        "ee_semilla": 0.0,
-       "n_gp": 69,
-       "z": 0.0,
+       "n_gp": 70,
+       "z": -0.28,
        "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
-        "despues": 8.375,
-        "diferencia": 0.0
+        "despues": 8.5,
+        "diferencia": 0.125
        },
        "pasa_regla": false
       }
@@ -1206,24 +1206,24 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-22T08:08:52Z",
+      "fecha": "2026-11-29T23:03:16Z",
       "modelo_hoy": "Random Forest",
-      "top10_hits": 8.1739,
-      "n_gp": 69,
+      "top10_hits": 8.1857,
+      "n_gp": 70,
       "top10_hits_reciente": 8.375,
-      "pole": 0.377,
-      "mae": 2.755,
-      "spearman": 0.7923,
-      "top3_hits": 1.739,
+      "pole": 0.386,
+      "mae": 2.732,
+      "spearman": 0.7949,
+      "top3_hits": 1.757,
       "vs_campeon": {
        "metrica": "top10_hits",
-       "antes": 8.1739,
-       "despues": 8.1739,
+       "antes": 8.1857,
+       "despues": 8.1857,
        "diferencia": 0.0,
-       "ee": 0.0413,
-       "ee_pareado": 0.0413,
+       "ee": 0.0498,
+       "ee_pareado": 0.0498,
        "ee_semilla": 0.0,
-       "n_gp": 69,
+       "n_gp": 70,
        "z": 0.0,
        "z_critico": 2.33,
        "ventana_reciente": {
@@ -1251,31 +1251,31 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-22T08:08:52Z",
+      "fecha": "2026-11-29T23:03:16Z",
       "modelo_hoy": "Random Forest",
-      "top10_hits": 8.2029,
-      "n_gp": 69,
-      "top10_hits_reciente": 8.375,
-      "pole": 0.377,
-      "mae": 2.756,
-      "spearman": 0.7906,
-      "top3_hits": 1.797,
+      "top10_hits": 8.1857,
+      "n_gp": 70,
+      "top10_hits_reciente": 8.5,
+      "pole": 0.4,
+      "mae": 2.731,
+      "spearman": 0.7942,
+      "top3_hits": 1.786,
       "vs_campeon": {
        "metrica": "top10_hits",
-       "antes": 8.1739,
-       "despues": 8.2029,
-       "diferencia": 0.029,
-       "ee": 0.0356,
-       "ee_pareado": 0.0356,
+       "antes": 8.1857,
+       "despues": 8.1857,
+       "diferencia": 0.0,
+       "ee": 0.0455,
+       "ee_pareado": 0.0455,
        "ee_semilla": 0.0,
-       "n_gp": 69,
-       "z": 0.81,
+       "n_gp": 70,
+       "z": 0.0,
        "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
-        "despues": 8.375,
-        "diferencia": 0.0
+        "despues": 8.5,
+        "diferencia": 0.125
        },
        "pasa_regla": false
       }
@@ -1294,31 +1294,31 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-22T08:08:52Z",
+      "fecha": "2026-11-29T23:03:16Z",
       "modelo_hoy": "Random Forest",
-      "top10_hits": 8.1884,
-      "n_gp": 69,
-      "top10_hits_reciente": 8.25,
-      "pole": 0.406,
-      "mae": 2.76,
-      "spearman": 0.7903,
-      "top3_hits": 1.754,
+      "top10_hits": 8.2429,
+      "n_gp": 70,
+      "top10_hits_reciente": 8.375,
+      "pole": 0.386,
+      "mae": 2.713,
+      "spearman": 0.7942,
+      "top3_hits": 1.771,
       "vs_campeon": {
        "metrica": "top10_hits",
-       "antes": 8.1739,
-       "despues": 8.1884,
-       "diferencia": 0.0145,
-       "ee": 0.0484,
-       "ee_pareado": 0.0484,
+       "antes": 8.1857,
+       "despues": 8.2429,
+       "diferencia": 0.0571,
+       "ee": 0.0494,
+       "ee_pareado": 0.0494,
        "ee_semilla": 0.0,
-       "n_gp": 69,
-       "z": 0.3,
+       "n_gp": 70,
+       "z": 1.16,
        "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
-        "despues": 8.25,
-        "diferencia": -0.125
+        "despues": 8.375,
+        "diferencia": 0.0
        },
        "pasa_regla": false
       }
@@ -1342,31 +1342,31 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-22T08:08:52Z",
+      "fecha": "2026-11-29T23:03:16Z",
       "modelo_hoy": "Random Forest",
-      "top10_hits": 8.2174,
-      "n_gp": 69,
-      "top10_hits_reciente": 8.375,
-      "pole": 0.362,
-      "mae": 2.738,
-      "spearman": 0.7905,
-      "top3_hits": 1.826,
+      "top10_hits": 8.2286,
+      "n_gp": 70,
+      "top10_hits_reciente": 8.5,
+      "pole": 0.371,
+      "mae": 2.704,
+      "spearman": 0.7941,
+      "top3_hits": 1.843,
       "vs_campeon": {
        "metrica": "top10_hits",
-       "antes": 8.1739,
-       "despues": 8.2174,
-       "diferencia": 0.0435,
-       "ee": 0.0524,
-       "ee_pareado": 0.0524,
+       "antes": 8.1857,
+       "despues": 8.2286,
+       "diferencia": 0.0429,
+       "ee": 0.0474,
+       "ee_pareado": 0.0474,
        "ee_semilla": 0.0,
-       "n_gp": 69,
-       "z": 0.83,
+       "n_gp": 70,
+       "z": 0.9,
        "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
         "antes": 8.375,
-        "despues": 8.375,
-        "diferencia": 0.0
+        "despues": 8.5,
+        "diferencia": 0.125
        },
        "pasa_regla": false
       }
@@ -1383,25 +1383,25 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-22T08:08:53Z",
+      "fecha": "2026-11-29T23:03:17Z",
       "modelo_hoy": "Random Forest",
-      "top10_hits": 8.1594,
-      "n_gp": 69,
+      "top10_hits": 8.1714,
+      "n_gp": 70,
       "top10_hits_reciente": 8.375,
-      "pole": 0.391,
-      "mae": 2.75,
-      "spearman": 0.7925,
-      "top3_hits": 1.768,
+      "pole": 0.4,
+      "mae": 2.735,
+      "spearman": 0.7934,
+      "top3_hits": 1.771,
       "vs_campeon": {
        "metrica": "top10_hits",
-       "antes": 8.1739,
-       "despues": 8.1594,
-       "diferencia": -0.0145,
-       "ee": 0.0438,
-       "ee_pareado": 0.0438,
+       "antes": 8.1857,
+       "despues": 8.1714,
+       "diferencia": -0.0143,
+       "ee": 0.0519,
+       "ee_pareado": 0.0519,
        "ee_semilla": 0.0,
-       "n_gp": 69,
-       "z": -0.33,
+       "n_gp": 70,
+       "z": -0.28,
        "z_critico": 2.33,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1433,7 +1433,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:56Z",
+      "fecha": "2026-11-29T23:03:17Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8888,
       "n_gp": 70,
@@ -1458,7 +1458,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:56Z",
+      "fecha": "2026-11-29T23:03:27Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8848,
       "n_gp": 70,
@@ -1473,11 +1473,11 @@
        "antes": 0.8888,
        "despues": 0.8848,
        "diferencia": -0.004,
-       "ee": 0.0019,
+       "ee": 0.0021,
        "ee_pareado": 0.0019,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -2.05,
+       "z": -1.85,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1485,8 +1485,7 @@
         "despues": 0.885,
         "diferencia": -0.0092
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1504,7 +1503,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:56Z",
+      "fecha": "2026-11-29T23:03:28Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8883,
       "n_gp": 70,
@@ -1519,11 +1518,11 @@
        "antes": 0.8888,
        "despues": 0.8883,
        "diferencia": -0.0004,
-       "ee": 0.0003,
+       "ee": 0.0009,
        "ee_pareado": 0.0003,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -1.52,
+       "z": -0.45,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1531,8 +1530,7 @@
         "despues": 0.8932,
         "diferencia": -0.001
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1549,7 +1547,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:57Z",
+      "fecha": "2026-11-29T23:03:28Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8889,
       "n_gp": 70,
@@ -1564,11 +1562,11 @@
        "antes": 0.8888,
        "despues": 0.8889,
        "diferencia": 0.0001,
-       "ee": 0.0002,
+       "ee": 0.0009,
        "ee_pareado": 0.0002,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": 0.95,
+       "z": 0.16,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1576,8 +1574,7 @@
         "despues": 0.8942,
         "diferencia": 0.0
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1594,7 +1591,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:57Z",
+      "fecha": "2026-11-29T23:03:28Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8852,
       "n_gp": 70,
@@ -1609,11 +1606,11 @@
        "antes": 0.8888,
        "despues": 0.8852,
        "diferencia": -0.0036,
-       "ee": 0.0019,
+       "ee": 0.0021,
        "ee_pareado": 0.0019,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -1.9,
+       "z": -1.71,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1621,8 +1618,7 @@
         "despues": 0.9007,
         "diferencia": 0.0065
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1639,7 +1635,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:57Z",
+      "fecha": "2026-11-29T23:03:28Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.887,
       "n_gp": 70,
@@ -1654,11 +1650,11 @@
        "antes": 0.8888,
        "despues": 0.887,
        "diferencia": -0.0017,
-       "ee": 0.0011,
+       "ee": 0.0014,
        "ee_pareado": 0.0011,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -1.55,
+       "z": -1.21,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1666,8 +1662,7 @@
         "despues": 0.8999,
         "diferencia": 0.0057
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1684,7 +1679,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:57Z",
+      "fecha": "2026-11-29T23:03:28Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8885,
       "n_gp": 70,
@@ -1699,11 +1694,11 @@
        "antes": 0.8888,
        "despues": 0.8885,
        "diferencia": -0.0002,
-       "ee": 0.002,
+       "ee": 0.0022,
        "ee_pareado": 0.002,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -0.1,
+       "z": -0.09,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1711,8 +1706,7 @@
         "despues": 0.8942,
         "diferencia": 0.0
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1729,7 +1723,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:57Z",
+      "fecha": "2026-11-29T23:03:28Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8869,
       "n_gp": 70,
@@ -1744,11 +1738,11 @@
        "antes": 0.8888,
        "despues": 0.8869,
        "diferencia": -0.0019,
-       "ee": 0.002,
+       "ee": 0.0022,
        "ee_pareado": 0.002,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -0.92,
+       "z": -0.84,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1756,8 +1750,7 @@
         "despues": 0.8938,
         "diferencia": -0.0004
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1774,7 +1767,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:58Z",
+      "fecha": "2026-11-29T23:03:29Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8899,
       "n_gp": 70,
@@ -1789,11 +1782,11 @@
        "antes": 0.8888,
        "despues": 0.8899,
        "diferencia": 0.0011,
-       "ee": 0.0016,
+       "ee": 0.0018,
        "ee_pareado": 0.0016,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": 0.71,
+       "z": 0.62,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1801,8 +1794,7 @@
         "despues": 0.8995,
         "diferencia": 0.0053
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1819,7 +1811,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:58Z",
+      "fecha": "2026-11-29T23:03:29Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8886,
       "n_gp": 70,
@@ -1834,11 +1826,11 @@
        "antes": 0.8888,
        "despues": 0.8886,
        "diferencia": -0.0001,
-       "ee": 0.0002,
+       "ee": 0.0009,
        "ee_pareado": 0.0002,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -0.7,
+       "z": -0.13,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1846,8 +1838,7 @@
         "despues": 0.893,
         "diferencia": -0.0012
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1863,7 +1854,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:58Z",
+      "fecha": "2026-11-29T23:03:29Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8848,
       "n_gp": 70,
@@ -1878,11 +1869,11 @@
        "antes": 0.8888,
        "despues": 0.8848,
        "diferencia": -0.0039,
-       "ee": 0.0027,
+       "ee": 0.0029,
        "ee_pareado": 0.0027,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -1.44,
+       "z": -1.37,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1890,8 +1881,7 @@
         "despues": 0.8902,
         "diferencia": -0.004
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1908,7 +1898,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:58Z",
+      "fecha": "2026-11-29T23:03:29Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8887,
       "n_gp": 70,
@@ -1923,11 +1913,11 @@
        "antes": 0.8888,
        "despues": 0.8887,
        "diferencia": -0.0,
-       "ee": 0.0002,
+       "ee": 0.0009,
        "ee_pareado": 0.0002,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -0.11,
+       "z": -0.02,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1935,8 +1925,7 @@
         "despues": 0.8938,
         "diferencia": -0.0004
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1953,7 +1942,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:58Z",
+      "fecha": "2026-11-29T23:03:29Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8882,
       "n_gp": 70,
@@ -1968,11 +1957,11 @@
        "antes": 0.8888,
        "despues": 0.8882,
        "diferencia": -0.0005,
-       "ee": 0.0003,
+       "ee": 0.001,
        "ee_pareado": 0.0003,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -1.64,
+       "z": -0.55,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -1980,8 +1969,7 @@
         "despues": 0.8934,
         "diferencia": -0.0008
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -1998,7 +1986,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:59Z",
+      "fecha": "2026-11-29T23:03:29Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8888,
       "n_gp": 70,
@@ -2013,11 +2001,11 @@
        "antes": 0.8888,
        "despues": 0.8888,
        "diferencia": 0.0,
-       "ee": 0.0,
+       "ee": 0.0009,
        "ee_pareado": 0.0,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": null,
+       "z": 0.0,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -2025,8 +2013,7 @@
         "despues": 0.8942,
         "diferencia": 0.0
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -2043,7 +2030,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:59Z",
+      "fecha": "2026-11-29T23:03:30Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8897,
       "n_gp": 70,
@@ -2058,11 +2045,11 @@
        "antes": 0.8888,
        "despues": 0.8897,
        "diferencia": 0.0009,
-       "ee": 0.0011,
+       "ee": 0.0014,
        "ee_pareado": 0.0011,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": 0.85,
+       "z": 0.65,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -2070,8 +2057,7 @@
         "despues": 0.894,
         "diferencia": -0.0002
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },
@@ -2088,7 +2074,7 @@
      "origen": "predefinido",
      "agregado": "2026-11-09T03:27:13Z",
      "evaluacion": {
-      "fecha": "2026-11-29T20:41:59Z",
+      "fecha": "2026-11-29T23:03:30Z",
       "modelo_hoy": "Simulador Monte Carlo",
       "ndcg10": 0.8886,
       "n_gp": 70,
@@ -2103,11 +2089,11 @@
        "antes": 0.8888,
        "despues": 0.8886,
        "diferencia": -0.0002,
-       "ee": 0.0002,
+       "ee": 0.0009,
        "ee_pareado": 0.0002,
-       "ee_semilla": 0.0,
+       "ee_semilla": 0.0009,
        "n_gp": 70,
-       "z": -1.19,
+       "z": -0.22,
        "z_critico": 2.47,
        "ventana_reciente": {
         "n_gp": 8,
@@ -2115,8 +2101,7 @@
         "despues": 0.8931,
         "diferencia": -0.0011
        },
-       "pasa_regla": false,
-       "nota": "sin tiempo para medir el ruido de semilla del campeón: no se decide"
+       "pasa_regla": false
       }
      }
     },

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T20:41:59Z",
+ "actualizado": "2026-11-29T23:03:30Z",
  "campeones": {
   "qualy_fp1": {
    "modelo": "selección automática (hoy elige Ridge)",
@@ -149,7 +149,7 @@
     "valor": 8.1159,
     "reciente": 8.375,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:52Z"
+    "fecha": "2026-11-29T23:03:12Z"
    }
   },
   {
@@ -163,7 +163,7 @@
     "valor": 8.1159,
     "reciente": 8.25,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:52Z",
+    "fecha": "2026-11-29T23:03:12Z",
     "diferencia_vs_campeon": 0.0,
     "ee": 0.0358,
     "diferencia_reciente": -0.125,
@@ -181,7 +181,7 @@
     "valor": 8.1014,
     "reciente": 8.375,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:52Z",
+    "fecha": "2026-11-29T23:03:13Z",
     "diferencia_vs_campeon": -0.0145,
     "ee": 0.0526,
     "diferencia_reciente": 0.0,
@@ -199,7 +199,7 @@
     "valor": 8.1159,
     "reciente": 8.25,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:52Z",
+    "fecha": "2026-11-29T23:03:13Z",
     "diferencia_vs_campeon": 0.0,
     "ee": 0.0413,
     "diferencia_reciente": -0.125,
@@ -217,7 +217,7 @@
     "valor": 8.058,
     "reciente": 8.25,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:52Z",
+    "fecha": "2026-11-29T23:03:13Z",
     "diferencia_vs_campeon": -0.058,
     "ee": 0.0542,
     "diferencia_reciente": -0.125,
@@ -235,7 +235,7 @@
     "valor": 8.087,
     "reciente": 8.25,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:52Z",
+    "fecha": "2026-11-29T23:03:13Z",
     "diferencia_vs_campeon": -0.029,
     "ee": 0.046,
     "diferencia_reciente": -0.125,
@@ -253,7 +253,7 @@
     "valor": 8.1304,
     "reciente": 8.25,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:53Z",
+    "fecha": "2026-11-29T23:03:13Z",
     "diferencia_vs_campeon": 0.0145,
     "ee": 0.0386,
     "diferencia_reciente": -0.125,
@@ -271,7 +271,7 @@
     "valor": 8.1014,
     "reciente": 8.375,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:53Z",
+    "fecha": "2026-11-29T23:03:13Z",
     "diferencia_vs_campeon": -0.0145,
     "ee": 0.0438,
     "diferencia_reciente": 0.0,
@@ -289,7 +289,7 @@
     "valor": 8.1159,
     "reciente": 8.25,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:53Z",
+    "fecha": "2026-11-29T23:03:13Z",
     "diferencia_vs_campeon": 0.0,
     "ee": 0.0506,
     "diferencia_reciente": -0.125,
@@ -307,7 +307,7 @@
     "valor": 8.087,
     "reciente": 8.25,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:53Z",
+    "fecha": "2026-11-29T23:03:14Z",
     "diferencia_vs_campeon": -0.029,
     "ee": 0.0356,
     "diferencia_reciente": -0.125,
@@ -325,7 +325,7 @@
     "valor": 8.0725,
     "reciente": 8.25,
     "n_gp": 69,
-    "fecha": "2026-11-29T20:41:53Z",
+    "fecha": "2026-11-29T23:03:14Z",
     "diferencia_vs_campeon": -0.0435,
     "ee": 0.0383,
     "diferencia_reciente": -0.125,
@@ -343,7 +343,7 @@
     "valor": 8.1714,
     "reciente": 8.375,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:53Z"
+    "fecha": "2026-11-29T23:03:14Z"
    }
   },
   {
@@ -357,7 +357,7 @@
     "valor": 8.2,
     "reciente": 8.375,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:54Z",
+    "fecha": "2026-11-29T23:03:14Z",
     "diferencia_vs_campeon": 0.0286,
     "ee": 0.0201,
     "diferencia_reciente": 0.0,
@@ -375,7 +375,7 @@
     "valor": 8.1571,
     "reciente": 8.25,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:54Z",
+    "fecha": "2026-11-29T23:03:14Z",
     "diferencia_vs_campeon": -0.0143,
     "ee": 0.0519,
     "diferencia_reciente": -0.125,
@@ -393,7 +393,7 @@
     "valor": 8.2,
     "reciente": 8.375,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:54Z",
+    "fecha": "2026-11-29T23:03:14Z",
     "diferencia_vs_campeon": 0.0286,
     "ee": 0.0406,
     "diferencia_reciente": 0.0,
@@ -411,7 +411,7 @@
     "valor": 8.1571,
     "reciente": 8.25,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:54Z",
+    "fecha": "2026-11-29T23:03:14Z",
     "diferencia_vs_campeon": -0.0143,
     "ee": 0.0519,
     "diferencia_reciente": -0.125,
@@ -429,7 +429,7 @@
     "valor": 8.1571,
     "reciente": 8.25,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:54Z",
+    "fecha": "2026-11-29T23:03:14Z",
     "diferencia_vs_campeon": -0.0143,
     "ee": 0.0321,
     "diferencia_reciente": -0.125,
@@ -447,7 +447,7 @@
     "valor": 8.1571,
     "reciente": 8.375,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:54Z",
+    "fecha": "2026-11-29T23:03:15Z",
     "diferencia_vs_campeon": -0.0143,
     "ee": 0.0249,
     "diferencia_reciente": 0.0,
@@ -465,7 +465,7 @@
     "valor": 8.1429,
     "reciente": 8.375,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:55Z",
+    "fecha": "2026-11-29T23:03:15Z",
     "diferencia_vs_campeon": -0.0286,
     "ee": 0.0286,
     "diferencia_reciente": 0.0,
@@ -480,12 +480,12 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1594,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-22T08:08:50Z",
-    "diferencia_vs_campeon": -0.0435,
-    "ee": 0.0383,
+    "valor": 8.1857,
+    "reciente": 8.375,
+    "n_gp": 70,
+    "fecha": "2026-11-29T23:03:15Z",
+    "diferencia_vs_campeon": 0.0143,
+    "ee": 0.038,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -498,12 +498,12 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1739,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-22T08:08:50Z",
-    "diferencia_vs_campeon": -0.029,
-    "ee": 0.0356,
+    "valor": 8.1857,
+    "reciente": 8.375,
+    "n_gp": 70,
+    "fecha": "2026-11-29T23:03:15Z",
+    "diferencia_vs_campeon": 0.0143,
+    "ee": 0.0249,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -519,7 +519,7 @@
     "valor": 8.1571,
     "reciente": 8.375,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:55Z",
+    "fecha": "2026-11-29T23:03:15Z",
     "diferencia_vs_campeon": -0.0143,
     "ee": 0.0321,
     "diferencia_reciente": 0.0,
@@ -537,7 +537,7 @@
     "valor": 8.1857,
     "reciente": 8.375,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:55Z"
+    "fecha": "2026-11-29T23:03:15Z"
    }
   },
   {
@@ -551,7 +551,7 @@
     "valor": 8.2286,
     "reciente": 8.5,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:55Z",
+    "fecha": "2026-11-29T23:03:15Z",
     "diferencia_vs_campeon": 0.0429,
     "ee": 0.0429,
     "diferencia_reciente": 0.125,
@@ -569,7 +569,7 @@
     "valor": 8.2286,
     "reciente": 8.5,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:55Z",
+    "fecha": "2026-11-29T23:03:15Z",
     "diferencia_vs_campeon": 0.0429,
     "ee": 0.0377,
     "diferencia_reciente": 0.125,
@@ -587,7 +587,7 @@
     "valor": 8.2143,
     "reciente": 8.5,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:56Z",
+    "fecha": "2026-11-29T23:03:16Z",
     "diferencia_vs_campeon": 0.0286,
     "ee": 0.0454,
     "diferencia_reciente": 0.125,
@@ -605,7 +605,7 @@
     "valor": 8.2,
     "reciente": 8.5,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:56Z",
+    "fecha": "2026-11-29T23:03:16Z",
     "diferencia_vs_campeon": 0.0143,
     "ee": 0.0321,
     "diferencia_reciente": 0.125,
@@ -620,13 +620,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1739,
-    "reciente": 8.375,
-    "n_gp": 69,
-    "fecha": "2026-11-22T08:08:51Z",
-    "diferencia_vs_campeon": 0.0,
-    "ee": 0.0462,
-    "diferencia_reciente": 0.0,
+    "valor": 8.1714,
+    "reciente": 8.5,
+    "n_gp": 70,
+    "fecha": "2026-11-29T23:03:16Z",
+    "diferencia_vs_campeon": -0.0143,
+    "ee": 0.0519,
+    "diferencia_reciente": 0.125,
     "pasa_regla": false
    }
   },
@@ -638,12 +638,12 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1739,
+    "valor": 8.1857,
     "reciente": 8.375,
-    "n_gp": 69,
-    "fecha": "2026-11-22T08:08:52Z",
+    "n_gp": 70,
+    "fecha": "2026-11-29T23:03:16Z",
     "diferencia_vs_campeon": 0.0,
-    "ee": 0.0413,
+    "ee": 0.0498,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -656,13 +656,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.2029,
-    "reciente": 8.375,
-    "n_gp": 69,
-    "fecha": "2026-11-22T08:08:52Z",
-    "diferencia_vs_campeon": 0.029,
-    "ee": 0.0356,
-    "diferencia_reciente": 0.0,
+    "valor": 8.1857,
+    "reciente": 8.5,
+    "n_gp": 70,
+    "fecha": "2026-11-29T23:03:16Z",
+    "diferencia_vs_campeon": 0.0,
+    "ee": 0.0455,
+    "diferencia_reciente": 0.125,
     "pasa_regla": false
    }
   },
@@ -674,13 +674,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1884,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-22T08:08:52Z",
-    "diferencia_vs_campeon": 0.0145,
-    "ee": 0.0484,
-    "diferencia_reciente": -0.125,
+    "valor": 8.2429,
+    "reciente": 8.375,
+    "n_gp": 70,
+    "fecha": "2026-11-29T23:03:16Z",
+    "diferencia_vs_campeon": 0.0571,
+    "ee": 0.0494,
+    "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
   },
@@ -692,13 +692,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.2174,
-    "reciente": 8.375,
-    "n_gp": 69,
-    "fecha": "2026-11-22T08:08:52Z",
-    "diferencia_vs_campeon": 0.0435,
-    "ee": 0.0524,
-    "diferencia_reciente": 0.0,
+    "valor": 8.2286,
+    "reciente": 8.5,
+    "n_gp": 70,
+    "fecha": "2026-11-29T23:03:16Z",
+    "diferencia_vs_campeon": 0.0429,
+    "ee": 0.0474,
+    "diferencia_reciente": 0.125,
     "pasa_regla": false
    }
   },
@@ -710,12 +710,12 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1594,
+    "valor": 8.1714,
     "reciente": 8.375,
-    "n_gp": 69,
-    "fecha": "2026-11-22T08:08:53Z",
-    "diferencia_vs_campeon": -0.0145,
-    "ee": 0.0438,
+    "n_gp": 70,
+    "fecha": "2026-11-29T23:03:17Z",
+    "diferencia_vs_campeon": -0.0143,
+    "ee": 0.0519,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -731,7 +731,7 @@
     "valor": 0.8888,
     "reciente": 0.8942,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:56Z"
+    "fecha": "2026-11-29T23:03:17Z"
    }
   },
   {
@@ -745,9 +745,9 @@
     "valor": 0.8848,
     "reciente": 0.885,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:56Z",
+    "fecha": "2026-11-29T23:03:27Z",
     "diferencia_vs_campeon": -0.004,
-    "ee": 0.0019,
+    "ee": 0.0021,
     "diferencia_reciente": -0.0092,
     "pasa_regla": false
    }
@@ -763,9 +763,9 @@
     "valor": 0.8883,
     "reciente": 0.8932,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:56Z",
+    "fecha": "2026-11-29T23:03:28Z",
     "diferencia_vs_campeon": -0.0004,
-    "ee": 0.0003,
+    "ee": 0.0009,
     "diferencia_reciente": -0.001,
     "pasa_regla": false
    }
@@ -781,9 +781,9 @@
     "valor": 0.8889,
     "reciente": 0.8942,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:57Z",
+    "fecha": "2026-11-29T23:03:28Z",
     "diferencia_vs_campeon": 0.0001,
-    "ee": 0.0002,
+    "ee": 0.0009,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -799,9 +799,9 @@
     "valor": 0.8852,
     "reciente": 0.9007,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:57Z",
+    "fecha": "2026-11-29T23:03:28Z",
     "diferencia_vs_campeon": -0.0036,
-    "ee": 0.0019,
+    "ee": 0.0021,
     "diferencia_reciente": 0.0065,
     "pasa_regla": false
    }
@@ -817,9 +817,9 @@
     "valor": 0.887,
     "reciente": 0.8999,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:57Z",
+    "fecha": "2026-11-29T23:03:28Z",
     "diferencia_vs_campeon": -0.0017,
-    "ee": 0.0011,
+    "ee": 0.0014,
     "diferencia_reciente": 0.0057,
     "pasa_regla": false
    }
@@ -835,9 +835,9 @@
     "valor": 0.8885,
     "reciente": 0.8942,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:57Z",
+    "fecha": "2026-11-29T23:03:28Z",
     "diferencia_vs_campeon": -0.0002,
-    "ee": 0.002,
+    "ee": 0.0022,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -853,9 +853,9 @@
     "valor": 0.8869,
     "reciente": 0.8938,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:57Z",
+    "fecha": "2026-11-29T23:03:28Z",
     "diferencia_vs_campeon": -0.0019,
-    "ee": 0.002,
+    "ee": 0.0022,
     "diferencia_reciente": -0.0004,
     "pasa_regla": false
    }
@@ -871,9 +871,9 @@
     "valor": 0.8899,
     "reciente": 0.8995,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:58Z",
+    "fecha": "2026-11-29T23:03:29Z",
     "diferencia_vs_campeon": 0.0011,
-    "ee": 0.0016,
+    "ee": 0.0018,
     "diferencia_reciente": 0.0053,
     "pasa_regla": false
    }
@@ -889,9 +889,9 @@
     "valor": 0.8886,
     "reciente": 0.893,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:58Z",
+    "fecha": "2026-11-29T23:03:29Z",
     "diferencia_vs_campeon": -0.0001,
-    "ee": 0.0002,
+    "ee": 0.0009,
     "diferencia_reciente": -0.0012,
     "pasa_regla": false
    }
@@ -907,9 +907,9 @@
     "valor": 0.8848,
     "reciente": 0.8902,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:58Z",
+    "fecha": "2026-11-29T23:03:29Z",
     "diferencia_vs_campeon": -0.0039,
-    "ee": 0.0027,
+    "ee": 0.0029,
     "diferencia_reciente": -0.004,
     "pasa_regla": false
    }
@@ -925,9 +925,9 @@
     "valor": 0.8887,
     "reciente": 0.8938,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:58Z",
+    "fecha": "2026-11-29T23:03:29Z",
     "diferencia_vs_campeon": -0.0,
-    "ee": 0.0002,
+    "ee": 0.0009,
     "diferencia_reciente": -0.0004,
     "pasa_regla": false
    }
@@ -943,9 +943,9 @@
     "valor": 0.8882,
     "reciente": 0.8934,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:58Z",
+    "fecha": "2026-11-29T23:03:29Z",
     "diferencia_vs_campeon": -0.0005,
-    "ee": 0.0003,
+    "ee": 0.001,
     "diferencia_reciente": -0.0008,
     "pasa_regla": false
    }
@@ -961,9 +961,9 @@
     "valor": 0.8888,
     "reciente": 0.8942,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:59Z",
+    "fecha": "2026-11-29T23:03:29Z",
     "diferencia_vs_campeon": 0.0,
-    "ee": 0.0,
+    "ee": 0.0009,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -979,9 +979,9 @@
     "valor": 0.8897,
     "reciente": 0.894,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:59Z",
+    "fecha": "2026-11-29T23:03:30Z",
     "diferencia_vs_campeon": 0.0009,
-    "ee": 0.0011,
+    "ee": 0.0014,
     "diferencia_reciente": -0.0002,
     "pasa_regla": false
    }
@@ -997,9 +997,9 @@
     "valor": 0.8886,
     "reciente": 0.8931,
     "n_gp": 70,
-    "fecha": "2026-11-29T20:41:59Z",
+    "fecha": "2026-11-29T23:03:30Z",
     "diferencia_vs_campeon": -0.0002,
-    "ee": 0.0002,
+    "ee": 0.0009,
     "diferencia_reciente": -0.0011,
     "pasa_regla": false
    }
@@ -1026,9 +1026,9 @@
  "proxima_revision": "2026-12-06T15:15:00Z",
  "regla": "Se adopta un retador sólo si su mejora media por GP en la métrica principal (qualy: aciertos en el Top 10; carrera: NDCG@10) supera 2 errores estándar sobre todos los GP del walk-forward (más si se prueban muchos retadores a la vez: 2,3 con 10), no empeora en los últimos 8 GP y sigue ganando al repetir la evaluación con otras 2 semillas aleatorias. Así un retador que sólo tuvo suerte (p. ej. el mismo modelo con otra semilla) no se adopta.",
  "ultimo_ciclo": {
-  "inicio": "2026-11-29T20:01:50Z",
-  "fin": "2026-11-29T20:41:59Z",
-  "segundos": 2409,
+  "inicio": "2026-11-29T22:46:49Z",
+  "fin": "2026-11-29T23:03:30Z",
+  "segundos": 1001,
   "presupuesto_min": 40.0,
   "adoptados": {
    "qualy_fp1": null,
@@ -1036,20 +1036,7 @@
    "qualy_fp3": null,
    "carrera": null
   },
-  "sin_tiempo": {
-   "qualy_fp2": [
-    "rf_sin_circuito",
-    "rf_sin_sectores"
-   ],
-   "qualy_fp3": [
-    "rf_hojas2",
-    "rf_recencia_fuerte",
-    "rf_pesos_planos",
-    "rf_sin_circuito",
-    "rf_sin_sectores",
-    "rf_debutantes_equipo"
-   ]
-  },
+  "sin_tiempo": {},
   "recalibracion": {
    "sim_vueltas_hist": "al día",
    "wf_sim_carrera_actual": "70 GP (variante base)",
