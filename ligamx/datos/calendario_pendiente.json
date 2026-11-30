@@ -1,6 +1,79 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-11-30T05:05:14Z",
+ "generado_utc": "2026-11-30T23:00:50Z",
  "fuente": "ESPN scoreboard mex.1",
- "partidos": []
+ "partidos": [
+  {
+   "id": "401931984",
+   "fecha_utc": "2026-12-03T02:00Z",
+   "fecha_local": "2026-12-02",
+   "hora_local": "20:00",
+   "fase": "semifinal",
+   "pierna": "1",
+   "estado": "programado",
+   "local": "Toluca",
+   "visitante": "Cruz Azul",
+   "estadio": "Estadio Nemesio Díez Riega",
+   "ciudad": "Toluca",
+   "momios": {
+    "ml_l": 2.0,
+    "ml_e": 3.7,
+    "ml_v": 3.3,
+    "total_linea": 3.5,
+    "over": 2.3,
+    "under": 1.556,
+    "proveedor": "DraftKings"
+   }
+  },
+  {
+   "id": "401931999",
+   "fecha_utc": "2026-12-04T03:00Z",
+   "fecha_local": "2026-12-03",
+   "hora_local": "21:00",
+   "fase": "semifinal",
+   "pierna": "1",
+   "estado": "programado",
+   "local": "Monterrey",
+   "visitante": "Chivas",
+   "estadio": "Estadio BBVA",
+   "ciudad": "Guadalupe",
+   "momios": {
+    "ml_l": 2.4,
+    "ml_e": 3.2,
+    "ml_v": 3.0,
+    "total_linea": 2.5,
+    "over": 1.909,
+    "under": 1.8,
+    "proveedor": "DraftKings"
+   }
+  },
+  {
+   "id": "401931985",
+   "fecha_utc": "2026-12-06T03:00Z",
+   "fecha_local": "2026-12-05",
+   "hora_local": "21:00",
+   "fase": "semifinal",
+   "pierna": "2",
+   "estado": "programado",
+   "local": "Cruz Azul",
+   "visitante": "Toluca",
+   "estadio": "Estadio Banorte",
+   "ciudad": "Mexico City",
+   "momios": null
+  },
+  {
+   "id": "401931987",
+   "fecha_utc": "2026-12-07T02:07Z",
+   "fecha_local": "2026-12-06",
+   "hora_local": "20:07",
+   "fase": "semifinal",
+   "pierna": "2",
+   "estado": "programado",
+   "local": "Chivas",
+   "visitante": "Monterrey",
+   "estadio": "Estadio Akron",
+   "ciudad": "Guadalajara",
+   "momios": null
+  }
+ ]
 }
