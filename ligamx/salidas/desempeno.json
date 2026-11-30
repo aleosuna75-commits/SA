@@ -1,7 +1,7 @@
 {
- "generado_utc": "2026-11-30T07:21:36.782761+00:00",
- "n_sellos": 126,
- "n_partidos_sellados": 18,
+ "generado_utc": "2026-11-30T23:01:09.518880+00:00",
+ "n_sellos": 130,
+ "n_partidos_sellados": 22,
  "n_calificados": 18,
  "primer_sello_utc": "2026-11-10T09:57:18.747707+00:00",
  "acumulado": {
@@ -128,7 +128,7 @@
  "contra_mercado": {
   "n": 17,
   "n_sin_mercado": 1,
-  "n_sellados_con_mercado": 17,
+  "n_sellados_con_mercado": 19,
   "primer_sello_con_mercado_utc": "2026-11-16T07:45:52.665105+00:00",
   "desde_local": "2026-11-16",
   "metodo": "shin",
