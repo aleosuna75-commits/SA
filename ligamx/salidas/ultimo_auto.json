@@ -1,32 +1,32 @@
 {
- "corrida_utc": "2026-11-30T05:05:10Z",
+ "corrida_utc": "2026-11-30T07:21:12Z",
  "pasos": {
   "datos": {
    "ok": true,
    "codigo": 0,
-   "nuevos_jugados": 2,
+   "nuevos_jugados": 0,
    "reprogramados": 0,
    "nuevos_en_calendario": 0,
    "momios_actualizados": 0,
    "tabla_coincide_con_espn": true,
-   "segundos": 5.0
+   "segundos": 4.9
   },
   "variables": {
    "ok": true,
-   "segundos": 4.4
+   "segundos": 9.1
   },
   "mejora": {
    "ok": true,
-   "adoptado": null,
-   "segundos": 28.9
+   "omitido": "sin partidos nuevos",
+   "segundos": 0.0
   },
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  93 KB  modelo=ensamble  pendientes=0  sellos nuevos=0  43.8 s",
+    "/home/user/SA/ligamx/salidas/actual.json  94 KB  modelo=ensamble  pendientes=0  sellos nuevos=0  38.8 s",
     "campeón: Cruz Azul 0.347, Chivas 0.304, Toluca 0.223, Monterrey 0.126, América 0.000"
    ],
-   "segundos": 45.3
+   "segundos": 43.0
   },
   "vivo": {
    "ok": true,
@@ -34,119 +34,21 @@
    "partidos": 2,
    "siguiente": null,
    "incrustado": true,
-   "segundos": 15.7
+   "segundos": 16.9
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.19 s"
+    "listo en 0.25 s"
    ],
-   "segundos": 0.2
+   "segundos": 0.3
   }
  },
  "errores": [],
- "nuevos_jugados": [
-  {
-   "id": "401931983",
-   "fecha_local": "2026-11-29",
-   "torneo": "Apertura 2026",
-   "fase": "cuartos",
-   "local": "Chivas",
-   "visitante": "Pachuca",
-   "gl": 4,
-   "gv": 1,
-   "tiene_stats": true,
-   "tiene_eventos": true
-  },
-  {
-   "id": "401932000",
-   "fecha_local": "2026-11-29",
-   "torneo": "Apertura 2026",
-   "fase": "cuartos",
-   "local": "Cruz Azul",
-   "visitante": "León",
-   "gl": 2,
-   "gv": 2,
-   "tiene_stats": true,
-   "tiene_eventos": true
-  }
- ],
+ "nuevos_jugados": [],
  "reprogramados": [],
  "nuevos_en_calendario": [],
  "proximo_partido": null,
- "mejora": {
-  "produccion": "ensamble",
-  "adoptado": null,
-  "tabla": [
-   {
-    "modelo": "ensamble",
-    "rol": "producción",
-    "n": 3479,
-    "logloss": 1.0252,
-    "logv_marcador": -2.8837
-   },
-   {
-    "modelo": "ajuste",
-    "rol": "retador",
-    "n": 3479,
-    "logloss": 1.0234,
-    "logv_marcador": -2.8896,
-    "d_logloss_vs_produccion": -0.0019,
-    "ee": 0.001,
-    "z": -1.89,
-    "d_ultimos_bloques": 0.0157,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "elo",
-    "rol": "retador",
-    "n": 3479,
-    "logloss": 1.0305,
-    "logv_marcador": -2.8922,
-    "d_logloss_vs_produccion": 0.0053,
-    "ee": 0.001,
-    "z": 5.31,
-    "d_ultimos_bloques": -0.0098,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "dc2",
-    "rol": "retador",
-    "n": 3479,
-    "logloss": 1.0286,
-    "logv_marcador": -2.8939,
-    "d_logloss_vs_produccion": 0.0034,
-    "ee": 0.001,
-    "z": 3.26,
-    "d_ultimos_bloques": -0.0052,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "dc",
-    "rol": "retador",
-    "n": 3479,
-    "logloss": 1.0295,
-    "logv_marcador": -2.8945,
-    "d_logloss_vs_produccion": 0.0043,
-    "ee": 0.0009,
-    "z": 4.56,
-    "d_ultimos_bloques": 0.0052,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "tiros",
-    "rol": "retador",
-    "n": 3479,
-    "logloss": 1.0314,
-    "logv_marcador": -2.893,
-    "d_logloss_vs_produccion": 0.0062,
-    "ee": 0.0013,
-    "z": 4.58,
-    "d_ultimos_bloques": 0.0086,
-    "cumple_regla": false
-   }
-  ]
- },
  "vivo": {
   "estado": "terminado_hoy",
   "partidos": 2,
@@ -154,7 +56,7 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-11-29 23:05",
+ "corte_local": "2026-11-30 01:21",
  "campeon_top": [
   [
    "Cruz Azul",
@@ -221,9 +123,9 @@
    }
   }
  },
- "huella": "66627d335d7f7bb2b0031ea9ace5efde",
+ "huella": "93502f6215f948af1356a3db0dbefa15",
  "publicar": false,
- "huella_publicada": "66627d335d7f7bb2b0031ea9ace5efde",
- "segundos": 99.5,
- "publicado_utc": "2026-11-30T05:16:44Z"
+ "huella_publicada": "93502f6215f948af1356a3db0dbefa15",
+ "segundos": 74.2,
+ "publicado_utc": "2026-11-30T07:22:41Z"
 }

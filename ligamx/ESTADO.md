@@ -345,3 +345,8 @@ en la base quedaron aceptadas.
   pendientes 0: ESPN aún no lista semis), vivo final v197, pruebas 757/757 en Chromium y WebKit, V41. Revisión del
   calendario de semifinales programada 30-nov 23:00 UTC (`trig_01EFppD3VBHptz3tU1GzEQ9N`; prensa: idas mié 2 y jue 3,
   vueltas sáb 5 y dom 6; si Toluca llega a la final se jugaría 24 y 27-dic por la Copa Intercontinental).
+- 2026-11-30 07:30 UTC · Corrida diaria: `auto` ok (sin jugados ni calendario nuevo; ESPN aún no lista las semifinales;
+  campeón igual). Publicado V42 y vivo/actual v198. Sin despertares nuevos (no hay partidos en 48 h con horario). Pendiente
+  elegido para la corrida del 1-dic: bajas de los 4 semifinalistas (Chivas, Monterrey, Cruz Azul, Toluca) con el guion
+  del workflow 12/13 (investigador + verificador por grupo), para que estén frescas antes de las idas del 2 y 3-dic; el
+  rango de campeón entre modelos queda para después (exige simular cada modelo en `exportar`, ~1 min por modelo).
