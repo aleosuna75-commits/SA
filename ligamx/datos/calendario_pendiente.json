@@ -1,51 +1,6 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-11-29T07:21:07Z",
+ "generado_utc": "2026-11-30T05:05:14Z",
  "fuente": "ESPN scoreboard mex.1",
- "partidos": [
-  {
-   "id": "401931983",
-   "fecha_utc": "2026-11-30T01:07Z",
-   "fecha_local": "2026-11-29",
-   "hora_local": "19:07",
-   "fase": "cuartos",
-   "pierna": "2",
-   "estado": "programado",
-   "local": "Chivas",
-   "visitante": "Pachuca",
-   "estadio": "Estadio Akron",
-   "ciudad": "Guadalajara",
-   "momios": {
-    "ml_l": 1.645,
-    "ml_e": 4.0,
-    "ml_v": 5.0,
-    "total_linea": 2.5,
-    "over": 1.714,
-    "under": 2.05,
-    "proveedor": "DraftKings"
-   }
-  },
-  {
-   "id": "401932000",
-   "fecha_utc": "2026-11-30T03:00Z",
-   "fecha_local": "2026-11-29",
-   "hora_local": "21:00",
-   "fase": "cuartos",
-   "pierna": "2",
-   "estado": "programado",
-   "local": "Cruz Azul",
-   "visitante": "León",
-   "estadio": "Estadio Banorte",
-   "ciudad": "Mexico City",
-   "momios": {
-    "ml_l": 1.69,
-    "ml_e": 4.1,
-    "ml_v": 4.4,
-    "total_linea": 2.5,
-    "over": 1.556,
-    "under": 2.35,
-    "proveedor": "DraftKings"
-   }
-  }
- ]
+ "partidos": []
 }

@@ -3,9 +3,9 @@
 Generado automáticamente por `espn_descarga.py` el 2026-11-29 (no editar a mano: se reescribe en cada `tablas` / `actualizar`; los veredictos de la conciliación viven en `conciliacion_veredictos.json`).
 
 - Fuente: API pública de ESPN, liga `mex.1` (scoreboard por año + summary por partido).
-- Partidos en `partidos.csv`: **8775** (8700 jugados) de 2001-07-21 a 2026-11-29; 51 torneos.
+- Partidos en `partidos.csv`: **8775** (8702 jugados) de 2001-07-21 a 2026-11-29; 51 torneos.
 - ESPN no tiene eventos de Liga MX anteriores al Invierno 2001 (probado 1996-2000: vacío).
-- Partidos jugados con algún bloque de detalle (stats, eventos o alineaciones): 8684 (100%).
+- Partidos jugados con algún bloque de detalle (stats, eventos o alineaciones): 8686 (100%).
 
 ## 1. Cobertura por torneo
 
@@ -63,7 +63,7 @@ Porcentajes sobre partidos **jugados**. `stats` = boxscore real; `eventos` = gol
 | Clausura 2025 | 170 | 170 | 153 | 17 | 98% | 100% | 96% | 100% | 100% | 100% | 98% | 100% | 100% |
 | Apertura 2025 | 170 | 170 | 153 | 17 | 100% | 100% | 99% | 100% | 98% | 100% | 100% | 99% | 100% |
 | Clausura 2026 | 167 | 167 | 153 | 14 | 100% | 100% | 99% | 100% | 100% | 100% | 100% | 92% | 100% |
-| Apertura 2026 | 161 | 159 | 153 | 6 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 1% | 54% |
+| Apertura 2026 | 161 | 161 | 153 | 8 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 1% | 53% |
 
 ## 2. Desde qué torneo es confiable cada bloque
 
@@ -71,13 +71,13 @@ Regla: primer torneo a partir del cual TODOS los torneos siguientes (con partido
 
 | Bloque | ≥ 95% desde | ≥ 80% desde | Cobertura en ese tramo (≥95%) |
 |---|---|---|---|
-| Estadísticas (tiros, córners, faltas, tarjetas...) | Clausura 2025 | Clausura 2020 | 663 de 666 (100%) |
-| Posesión | Clausura 2025 | Clausura 2020 | 662 de 666 (99%) |
-| Goles con minuto | Apertura 2001 | Apertura 2001 | 8675 de 8700 (100%) |
-| Marcador de medio tiempo | Apertura 2001 | Apertura 2001 | 8680 de 8700 (100%) |
-| Tarjetas con minuto | Clausura 2025 | Clausura 2020 | 658 de 666 (99%) |
-| Alineaciones (11 titulares) | Apertura 2012 | Apertura 2012 | 4796 de 4815 (100%) |
-| Momios 1X2 | Clausura 2025 | Clausura 2021 | 662 de 666 (99%) |
+| Estadísticas (tiros, córners, faltas, tarjetas...) | Clausura 2025 | Clausura 2020 | 665 de 668 (100%) |
+| Posesión | Clausura 2025 | Clausura 2020 | 664 de 668 (99%) |
+| Goles con minuto | Apertura 2001 | Apertura 2001 | 8677 de 8702 (100%) |
+| Marcador de medio tiempo | Apertura 2001 | Apertura 2001 | 8682 de 8702 (100%) |
+| Tarjetas con minuto | Clausura 2025 | Clausura 2020 | 660 de 668 (99%) |
+| Alineaciones (11 titulares) | Apertura 2012 | Apertura 2012 | 4798 de 4817 (100%) |
+| Momios 1X2 | Clausura 2025 | Clausura 2021 | 664 de 668 (99%) |
 | Asistencia | nunca | nunca |  |
 | Árbitro | nunca | nunca |  |
 
