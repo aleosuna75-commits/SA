@@ -333,3 +333,15 @@ en la base quedaron aceptadas.
   Toluca 28.9 %). Publicado V40 y vivo/actual v176. Vivo del domingo ya programado (armar 30-nov 00:47 UTC, vigilar
   02:07 y 04:00, cierre 05:30). actualidad.json del 27-nov (2 días): no toca. Sin pendiente de mejora hoy: día lleno de
   tareas en vivo (F1 Qatar RB-5/RB-6/RB-7 y vueltas de cuartos), se guarda presupuesto para los relevos.
+- 2026-11-30 05:15 UTC · Vueltas de cuartos del domingo en vivo (vivo/actual v177 a v197, sin incidentes). **C1: Chivas 4-1
+  Pachuca, avanza Chivas (global 5-3)** (Romo 28', Marín 39', Rondón de penal 70' para Pachuca, Sepúlveda 71', Jesús
+  Hernández 90+8'); antes de la vuelta Chivas tenía 46.2 % (falló: el modelo veía favorito a Pachuca). **C2: Cruz Azul
+  2-2 León, avanza Cruz Azul (global 6-2)** (León se fue 0-2 con diez desde el 48'; 99.97 %, acierto). Sellos: Chivas–
+  Pachuca pick Chivas 46.2 % (acierto; 1-1 falló; segura COMPLETA), Cruz Azul–León pick Cruz Azul 68.6 % (empate; 2-0
+  falló; segura falló «no hay empate»). Series de cuartos: 2/4 del favorito previo (Toluca y Cruz Azul). Acumulado (18
+  sellados): 8 ganadores, 2 exactos, log-loss 1.067, seguras 6/18. **Semifinales (resiembra): S1 Chivas (1) – Monterrey
+  (6), Chivas 66.5 %; S2 Cruz Azul (2) – Toluca (5), Cruz Azul 60.5 %.** Campeón: Cruz Azul 34.7 %, Chivas 30.4 %, Toluca
+  22.3 %, Monterrey 12.6 %. Cierre manual (se borró `trig_01QDPVn8SjDjykn4iYmSU5VD`): `auto` ok (2 jugados nuevos,
+  pendientes 0: ESPN aún no lista semis), vivo final v197, pruebas 757/757 en Chromium y WebKit, V41. Revisión del
+  calendario de semifinales programada 30-nov 23:00 UTC (`trig_01EFppD3VBHptz3tU1GzEQ9N`; prensa: idas mié 2 y jue 3,
+  vueltas sáb 5 y dom 6; si Toluca llega a la final se jugaría 24 y 27-dic por la Copa Intercontinental).
