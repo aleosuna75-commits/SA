@@ -350,3 +350,16 @@ en la base quedaron aceptadas.
   elegido para la corrida del 1-dic: bajas de los 4 semifinalistas (Chivas, Monterrey, Cruz Azul, Toluca) con el guion
   del workflow 12/13 (investigador + verificador por grupo), para que estén frescas antes de las idas del 2 y 3-dic; el
   rango de campeón entre modelos queda para después (exige simular cada modelo en `exportar`, ~1 min por modelo).
+- 2026-11-30 23:10 UTC · Calendario de semifinales (`trig_01EFppD3VBHptz3tU1GzEQ9N`): la Liga MX publicó los horarios el
+  30-nov (SI México, SinEmbargo, ClaroSports; verificados por un agente que leyó las tres notas) y se cargaron en
+  `config/torneo.json → liguilla.horarios_semifinal`; en la misma corrida ESPN ya listaba las cuatro piernas con las
+  mismas horas (manda ESPN: `horario_origen` = calendario). `auto`: 4 en calendario, 4 sellos nuevos. Ida S2 Toluca–Cruz
+  Azul mié 2-dic 20:00 (03-dic 02:00 UTC), ida S1 Monterrey–Chivas jue 3-dic 21:00 (04-dic 03:00), vuelta S2 Cruz
+  Azul–Toluca sáb 5-dic 21:00 (06-dic 03:00), vuelta S1 Chivas–Monterrey dom 6-dic 20:07 (07-dic 02:07). Pruebas 746/746
+  en Chromium y WebKit; V43; vivo/actual v199. Despertares en vivo programados: mié armar `trig_01BYRYtjB75dVyo95Ummzmk3`
+  (03-dic 01:40), vigilar `trig_01UbdJtW2JUqTUBC1d8HfU8z` (03:00), cierre `trig_01CJRkzK3DEBLC419g7zbEGZ` (04:30); jue armar
+  `trig_019tjQcqvmsJxse5GGCS9kka` (04-dic 02:40), vigilar `trig_012Js177tvqAYPq795iY4VUU` (04:00), cierre
+  `trig_01CZyeNFczsdoW8nhb7Bfb6n` (05:30); sáb armar `trig_01LTZi5ttS82rvHvhia59DFk` (06-dic 02:40), vigilar
+  `trig_01PxwGsiaVce6JDK4cqqBNfs` (04:00), cierre `trig_019So6SaQqC5cGqmBkkfYXhR` (05:30, avisa S2); dom armar
+  `trig_01ETFAdT4tGVxXKqKwJhkUBK` (07-dic 01:47), vigilar `trig_01LVBHd2oRffyyKg2de2W3dC` (03:07), cierre
+  `trig_01TrT51oEJWRgSCe487kFFpv` (04:37, avisa S1, la final y deja la revisión del calendario de la final).
