@@ -1,19 +1,19 @@
 {
- "corrida_utc": "2026-11-30T07:21:12Z",
+ "corrida_utc": "2026-11-30T23:00:44Z",
  "pasos": {
   "datos": {
    "ok": true,
    "codigo": 0,
    "nuevos_jugados": 0,
    "reprogramados": 0,
-   "nuevos_en_calendario": 0,
+   "nuevos_en_calendario": 4,
    "momios_actualizados": 0,
    "tabla_coincide_con_espn": true,
-   "segundos": 4.9
+   "segundos": 6.3
   },
   "variables": {
    "ok": true,
-   "segundos": 9.1
+   "segundos": 5.1
   },
   "mejora": {
    "ok": true,
@@ -23,40 +23,112 @@
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  94 KB  modelo=ensamble  pendientes=0  sellos nuevos=0  38.8 s",
+    "/home/user/SA/ligamx/salidas/actual.json  167 KB  modelo=ensamble  pendientes=4  sellos nuevos=4  46.4 s",
     "campeón: Cruz Azul 0.347, Chivas 0.304, Toluca 0.223, Monterrey 0.126, América 0.000"
    ],
-   "segundos": 43.0
+   "segundos": 47.9
   },
   "vivo": {
    "ok": true,
-   "estado": "terminado_hoy",
-   "partidos": 2,
-   "siguiente": null,
+   "estado": "sin_partidos",
+   "partidos": 0,
+   "siguiente": {
+    "id": 401931984,
+    "inicio_utc": "2026-12-03T02:00:00Z",
+    "local": "Toluca",
+    "visitante": "Cruz Azul"
+   },
    "incrustado": true,
-   "segundos": 16.9
+   "segundos": 3.3
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.25 s"
+    "listo en 0.52 s"
    ],
-   "segundos": 0.3
+   "segundos": 0.6
   }
  },
  "errores": [],
  "nuevos_jugados": [],
  "reprogramados": [],
- "nuevos_en_calendario": [],
- "proximo_partido": null,
+ "nuevos_en_calendario": [
+  {
+   "id": "401931984",
+   "fecha_local": "2026-12-02",
+   "torneo": "Apertura 2026",
+   "fase": "semifinal",
+   "local": "Toluca",
+   "visitante": "Cruz Azul",
+   "estado": "programado",
+   "fecha_utc": "2026-12-03T02:00Z"
+  },
+  {
+   "id": "401931999",
+   "fecha_local": "2026-12-03",
+   "torneo": "Apertura 2026",
+   "fase": "semifinal",
+   "local": "Monterrey",
+   "visitante": "Chivas",
+   "estado": "programado",
+   "fecha_utc": "2026-12-04T03:00Z"
+  },
+  {
+   "id": "401931985",
+   "fecha_local": "2026-12-05",
+   "torneo": "Apertura 2026",
+   "fase": "semifinal",
+   "local": "Cruz Azul",
+   "visitante": "Toluca",
+   "estado": "programado",
+   "fecha_utc": "2026-12-06T03:00Z"
+  },
+  {
+   "id": "401931987",
+   "fecha_local": "2026-12-06",
+   "torneo": "Apertura 2026",
+   "fase": "semifinal",
+   "local": "Chivas",
+   "visitante": "Monterrey",
+   "estado": "programado",
+   "fecha_utc": "2026-12-07T02:07Z"
+  }
+ ],
+ "proximo_partido": {
+  "id": "401931984",
+  "fecha_utc": "2026-12-03T02:00Z",
+  "fecha_local": "2026-12-02",
+  "hora_local": "20:00",
+  "fase": "semifinal",
+  "pierna": "1",
+  "estado": "programado",
+  "local": "Toluca",
+  "visitante": "Cruz Azul",
+  "estadio": "Estadio Nemesio Díez Riega",
+  "ciudad": "Toluca",
+  "momios": {
+   "ml_l": 2.0,
+   "ml_e": 3.7,
+   "ml_v": 3.3,
+   "total_linea": 3.5,
+   "over": 2.3,
+   "under": 1.556,
+   "proveedor": "DraftKings"
+  }
+ },
  "vivo": {
-  "estado": "terminado_hoy",
-  "partidos": 2,
-  "siguiente": null,
+  "estado": "sin_partidos",
+  "partidos": 0,
+  "siguiente": {
+   "id": 401931984,
+   "inicio_utc": "2026-12-03T02:00:00Z",
+   "local": "Toluca",
+   "visitante": "Cruz Azul"
+  },
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-11-30 01:21",
+ "corte_local": "2026-11-30 17:00",
  "campeon_top": [
   [
    "Cruz Azul",
@@ -64,11 +136,11 @@
   ],
   [
    "Chivas",
-   0.3042
+   0.3043
   ],
   [
    "Toluca",
-   0.2234
+   0.2233
   ],
   [
    "Monterrey",
@@ -80,7 +152,7 @@
   ]
  ],
  "liguilla_en_curso": true,
- "pendientes": 0,
+ "pendientes": 4,
  "desempeno": {
   "n_calificados": 18,
   "acumulado": {
@@ -123,9 +195,8 @@
    }
   }
  },
- "huella": "93502f6215f948af1356a3db0dbefa15",
- "publicar": false,
+ "huella": "a911413b6f3b061cf813f5568f9e3101",
+ "publicar": true,
  "huella_publicada": "93502f6215f948af1356a3db0dbefa15",
- "segundos": 74.2,
- "publicado_utc": "2026-11-30T07:22:41Z"
+ "segundos": 63.2
 }
