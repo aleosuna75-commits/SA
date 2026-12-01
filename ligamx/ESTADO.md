@@ -50,7 +50,7 @@
 ## En curso
 **1-dic-2026 07:25 UTC: bajas de los 4 semifinalistas** (continuidad `trig_011daxVc81g1dWPVNtuVKMCi` ACTIVADA).
   1. [x] Corrida diaria `auto` ok (0 jugados, 3 sellos nuevos por momios; `publicar: true`): se publica junto con el paso 3.
-  2. [ ] Workflow `notas/workflows/14_bajas_semifinales.js` (args: resumen actual de los 4 equipos en
+  2. [x] Workflow `notas/workflows/14_bajas_semifinales.js` (wf_f0297fbc-9c5, 4 agentes, 0.47 M) (args: resumen actual de los 4 equipos en
      scratchpad/args_bajas_semis.json; si se perdió, rehacerlo desde config/actualidad.json).
   3. [ ] Unir el resultado en `config/actualidad.json` (suspendidos que el sistema ya deduce van en la nota, no en
      `lesionados`), `python3 -m produccion.exportar`, `python3 web/construir.py`, pruebas Chromium/WebKit, publicar, commit.

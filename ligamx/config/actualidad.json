@@ -1,16 +1,16 @@
 {
- "actualizado_utc": "2026-11-27T07:43:13Z",
- "alcance": "Vuelta de cuartos de final del Apertura 2026 (28 y 29-nov-2026): los 8 clasificados, revisados el 27-nov con verificación de cada fuente (workflow 13). Los 10 eliminados conservan, marcada como tal, la actualización del 18-nov para la Jornada 17.",
+ "actualizado_utc": "2026-12-01T07:32:03Z",
+ "alcance": "Semifinales del Apertura 2026 (2 al 6-dic-2026): los 4 semifinalistas, revisados el 1-dic con verificación de cada fuente (workflow 14). Los 4 eliminados en cuartos conservan la revisión del 27-nov y los 10 eliminados en la fase regular la del 18-nov para la Jornada 17.",
  "equipos": {
   "Chivas": {
    "tecnico": "Gabriel Milito",
    "lesionados": [
     {
-     "jugador": "Luis Romo",
-     "motivo": "Sobrecarga muscular (Fox: molestias que arrastra desde la semana pasada). No viajó a Hidalgo ni estuvo en la ida. El cuerpo técnico espera recuperarlo para la vuelta, pero no está confirmado.",
+     "jugador": "Bryan González",
+     "motivo": "Sobrecarga muscular en la parte posterior de la pierna. Salió al 46' de la vuelta ante Pachuca (entró Miguel Gómez). Milito: \"No creemos que tenga lesión, esperemos que sea solo una contractura\". Es duda para la ida y lo decidirá una evaluación médica",
      "tipo": "duda",
-     "fuente": "https://www.foxdeportes.com/liga-mx/nota/chivas-iniciara-incompleto-el-camino-por-el-titulo",
-     "fecha_fuente": "2026-11-26"
+     "fuente": "https://www.informador.mx/deportes/bryan-gonzalez-es-duda-en-chivas-para-semifinal-ante-monterrey-20261130-0076.html",
+     "fecha_fuente": "2026-11-30"
     },
     {
      "jugador": "Miguel Tapias",
@@ -20,41 +20,41 @@
      "fecha_fuente": "2026-11-26"
     }
    ],
-   "nota": "Información razonable de los días 25 y 26 de noviembre: convocatoria oficial de la ida, crónicas de ClaroSports y TUDN. No hay suspendidos (Excélsior 23-nov) y nadie de Chivas fue expulsado en la ida. TUDN sólo reporta a Romo como lesionado. No hay parte médico ni convocatoria del 27-nov, así que Romo sigue en duda. Milito vio amarilla por reclamar a la cuarta árbitra; Nación Fútbol habla sólo de una multa sin suspensión, aunque aclara que no es oficial. Amonestados de Chivas en la ida: Ledezma, Govea, Castillo y Bryan González. Ya disponibles: Miguel Gómez (SI (25-nov) y NNC (26-nov) lo daban fuera por una recaída muscular, pero estuvo en la banca de la ida y entró al 71' por Omar Govea. Al 82' lo atendió el cuerpo médico; según ClaroSports, «las cosas no pasaron a algo peor»; 2026-11-26); José Castillo (SI (25-nov) lo puso en duda por cansancio y calambres tras salir ante Cruz Azul. Estuvo entre los 22 convocados, fue titular en la ida y vio amarilla al 45+3' (ClaroSports); 2026-11-26)."
+   "nota": "Información del 30-nov (Informador, Récord, TUDN, Rebaño Pasión, En Juego). Milito dijo que llegan con el plantel completo, y TUDN reporta que entrenaron prácticamente completos; Bryan González es la única duda. Ninguna fuente reciente menciona a Miguel Tapias. Miguel Tapias se conserva con la fuente del 26-nov (rehabilitación larga; ninguna fuente reciente lo menciona). Ya disponibles: Luis Romo (Era duda por sobrecarga muscular. Fue titular en la vuelta ante Pachuca, anotó al 28' y salió al 77' por José Castillo; 2026-11-29)."
   },
   "Cruz Azul": {
    "tecnico": "Joel Huiqui",
    "lesionados": [
     {
-     "jugador": "Amaury Morales",
-     "motivo": "Lesión de la rodilla derecha, rotura del ligamento cruzado anterior según Nación Fútbol y 365Scores; fuera el resto del torneo",
+     "jugador": "Amaury García",
+     "motivo": "Se pierde la ida y su regreso para la vuelta es dudoso. Adrián Esparza (Vamos Azul, 30-nov 23:25) habla de una «molestia muscular»: en la primera evaluación el servicio médico dio tres semanas fuera y «pinta difícil» para las semis. Otra nota de Vamos Azul, que recoge Nación Fútbol (30-nov), habla de un golpe en el tobillo; ya se perdió dos partidos seguidos.",
      "tipo": "lesion",
-     "fuente": "https://www.si.com/es-us/lesionados-y-suspendidos-de-cruz-azul-para-enfrentarse-a-leon-26-11-2026",
-     "fecha_fuente": "2026-11-25"
+     "fuente": "https://vamoscruzazul.bolavip.com/noticias/revelan-la-misteriosa-lesion-que-marginaria-a-amaury-garcia-de-las-semifinales-ante-toluca-acRFq7s89MH7",
+     "fecha_fuente": "2026-11-30"
+    },
+    {
+     "jugador": "Amaury Morales",
+     "motivo": "Rotura del ligamento cruzado anterior de la rodilla derecha; fuera de la Liguilla.",
+     "tipo": "lesion",
+     "fuente": "https://juanfutbol.com/liga-mx/cruz-azul-llega-con-tres-bajas-ante-leon-y-una-duda-en-la-zaga-que-pasa-con-chiquete-orozco",
+     "fecha_fuente": "2026-11-29"
     },
     {
      "jugador": "Mateo Levy",
-     "motivo": "Operado del menisco de la rodilla derecha a inicios de septiembre; no estará en esta Liguilla",
+     "motivo": "Sigue recuperándose de una operación de menisco de principios de septiembre.",
      "tipo": "lesion",
-     "fuente": "https://www.nacionfutbol.com.mx/liga-mx/cruz-azul/cruz-azul-va-a-leon-sin-suspendidos-y-la-deuda-pendiente-que-tiene-en-liga-mx-20261126.html",
-     "fecha_fuente": "2026-11-25"
+     "fuente": "https://juanfutbol.com/liga-mx/cruz-azul-llega-con-tres-bajas-ante-leon-y-una-duda-en-la-zaga-que-pasa-con-chiquete-orozco",
+     "fecha_fuente": "2026-11-29"
     },
     {
      "jugador": "Cristian Jiménez",
-     "motivo": "Se recupera de una cirugía de ligamento cruzado; no estará en esta Liguilla",
+     "motivo": "Sigue en rehabilitación tras una cirugía de ligamento cruzado.",
      "tipo": "lesion",
-     "fuente": "https://www.nacionfutbol.com.mx/liga-mx/cruz-azul/cruz-azul-va-a-leon-sin-suspendidos-y-la-deuda-pendiente-que-tiene-en-liga-mx-20261126.html",
-     "fecha_fuente": "2026-11-25"
-    },
-    {
-     "jugador": "Amaury García",
-     "motivo": "Molestias musculares. Lo descartaron para el XI de la ida, según el periodista Gerardo González, y no aparece en los cambios. Vamos Azul dice que falta ver cómo se recupera para la vuelta.",
-     "tipo": "duda",
-     "fuente": "https://vamoscruzazul.bolavip.com/noticias/dura-baja-en-cruz-azul-amaury-garcia-se-pierde-el-juego-de-ida-vs.-leon-por-molestias-musculares-a2aoX7G3LuMS",
-     "fecha_fuente": "2026-11-26"
+     "fuente": "https://juanfutbol.com/liga-mx/cruz-azul-llega-con-tres-bajas-ante-leon-y-una-duda-en-la-zaga-que-pasa-con-chiquete-orozco",
+     "fecha_fuente": "2026-11-29"
     }
    ],
-   "nota": "Información buena, del 25 y 26 de noviembre. No hay suspendidos; en la ida vieron amarilla Jeremy Márquez (36') y Piovi (44'). Al minuto 63, el portero Andrés Gudiño «presenta molestias y queda tendido sobre el césped» (ClaroSports), pero siguió jugando; Récord no lo menciona y no hay parte médico. Montaño entró al 68-69' por Erik Lira."
+   "nota": "Información buena y reciente (29 y 30 de noviembre). Esparza dice que Amaury García es «la única baja de Cruz Azul de momento», sin contar a los tres lesionados de larga duración que confirma Juanfutbol (29-nov). En la vuelta ante León (2-2, 29-nov), ClaroSports pone como titulares a Gudiño, Orozco y Lira. Lira salió al 60' y en ese minuto entraron Rotondi, Palavecino, Paradela y Gabriel Fernández. La nota no menciona lesiones de Cruz Azul. La única roja fue para Paul Bellón (León, 47'). ClaroSports no informa de amarillas, así que no se puede descartar del todo una suspensión por acumulación. No hay suspendidos conocidos. Ya disponibles: Jesús Orozco (Chiquete) (Era duda para la vuelta ante León: pidió el cambio al 78' de la ida por molestias musculares (Juanfutbol, 29-nov). Fue titular en la vuelta del 29-nov y ClaroSports no reporta su salida.; 2026-11-29)."
   },
   "América": {
    "tecnico": "Guillermo Almada",
@@ -107,69 +107,76 @@
    "tecnico": "Antonio Mohamed",
    "lesionados": [
     {
-     "jugador": "Marcel Ruiz",
-     "motivo": "La previa de la ida dice que «mantiene problemas físicos». No da más detalle.",
-     "tipo": "lesion",
-     "fuente": "https://latingoles.com/ultimo-desafio-el-argentino-mohamed-inicia-su-despedida-del-toluca-ante-atlas/",
-     "fecha_fuente": "2026-11-25"
-    },
-    {
-     "jugador": "Iván López",
-     "motivo": "La previa de la ida dice que «mantiene problemas físicos». No da más detalle.",
+     "jugador": "Everardo López",
+     "motivo": "Salió por lesión muscular en la vuelta ante Atlas (28-nov). El juego se detuvo hacia el 25' y entró Alexis Vega por él: al 26' según Excélsior, al 27' según ClaroSports e Informador. No hay diagnóstico ni plazo publicados.",
      "tipo": "duda",
-     "fuente": "https://latingoles.com/ultimo-desafio-el-argentino-mohamed-inicia-su-despedida-del-toluca-ante-atlas/",
-     "fecha_fuente": "2026-11-25"
+     "fuente": "https://www.excelsior.com.mx/deportes/atlas-vs-toluca-resumen-vuelta-cuartos-final-apertura-liga-mx",
+     "fecha_fuente": "2026-11-28"
     }
    ],
-   "nota": "Información moderada. No hay parte médico ni convocatoria para la vuelta. Lo de Marcel Ruiz e Iván López sale solo de una previa del 25-nov (Latingoles). Lo de Pereira y Gutiérrez es lo que dijo Mohamed tras la ida (Récord), no una convocatoria. El portero Luis García recibió un golpe al 90+1 de la ida y no hay seguimiento. Ya disponibles: Hugo González (Portero. Tenía un partido de suspensión por la roja de la J17 ante Pachuca y lo cumplió en la ida, donde jugó Luis García. Está habilitado para la vuelta en el Estadio Jalisco; 2026-11-25); Helinho (Se perdió la última jornada y era duda. Fue titular en la ida y anotó los dos goles (14' y 53' de penal). Salió ovacionado hacia el 78' para que entrara Jorge Díaz, sin lesión reportada; 2026-11-25); Franco Romero (Se perdió la última jornada (Latingoles, 25-nov). Fue titular en la ida y Claro Sports lo pone en el once probable de la vuelta; 2026-11-26); Federico Pereira (No jugó la ida por lesión. Mohamed dijo tras el partido: «Ya tendremos a Fede Pereira recuperado» para la vuelta. Es un anuncio del técnico, no una convocatoria; 2026-11-25); Erick Gutiérrez (No jugó la ida por lesión. Mohamed dijo tras el partido: «…a Guti también» lo tendrá recuperado para la vuelta. Es un anuncio del técnico, no una convocatoria; 2026-11-25). Disciplinaria: al 27-nov no hay reporte oficial de la J17 ni de las idas (fmf.mx llega a la J13); lo de las suspensiones sale de la prensa."
+   "nota": "Información parcial. No hay parte médico ni convocatoria para la semifinal. Lo más importante es la Copa Intercontinental. Mohamed dijo en conferencia tras eliminar a Atlas: «seguramente se irá un grupo de jugadores, pero todavía no hemos decidido quién» (nnc.mx, 30-nov). El club ya reservó vuelos para el jueves 3-dic; el partido ante Palmeiras es el 9-dic en Doha (Nación Fútbol y nnc.mx, 30-nov). El plan publicado por Récord (30-nov, horarios por confirmar) es este: el plantel entrena lunes y martes en Metepec para la ida, un grupo viaja a Catar el jueves y el resto va el viernes a la Ciudad de México para la vuelta del sábado y vuela a Catar esa madrugada. Por lo tanto, la ida del 2-dic sería el único partido de la serie con todo el plantel. No hay lista oficial de viajeros; las que circulan están en «no_confirmado». En la vuelta ante Atlas el portero titular fue Luis García (ClaroSports y Excélsior). Hugo González ya cumplió en la ida de cuartos su partido de suspensión (Juanfutbol, 25-nov). Ni Excélsior ni Informador ni ClaroSports reportan tarjetas de Toluca en la vuelta. Excélsior anota a Milton Valenzuela como baja con lesión muscular, pero es jugador del Atlas, no de Toluca. No encontré fuentes del 28-nov en adelante sobre Marcel Ruiz ni Iván López. Marcel Ruiz e Iván López salen de la lista: lo único que había era una previa del 25-nov («problemas físicos») y no hay fuentes del 28-nov en adelante. Ya disponibles: Franco Romero (Titular en la vuelta ante Atlas (28-nov), según el once de ClaroSports.; 2026-11-28); Helinho (Titular en la vuelta ante Atlas (28-nov); en el once de ClaroSports figura como «Helio Nunes». Anotó el 2-2 al 95' según ClaroSports (90+4 según Excélsior).; 2026-11-28)."
   },
   "Monterrey": {
    "tecnico": "Matías Almeyda",
    "lesionados": [
     {
      "jugador": "Esteban Andrada",
-     "motivo": "Portero. Le hicieron una artroscopia para reparar una lesión de menisco en la rodilla derecha (Excélsior, citando a Rayados). TV Azteca lo da fuera de lo que queda del Apertura. Luis Cárdenas seguirá en la portería.",
+     "motivo": "Artroscopia por lesión de menisco en la rodilla derecha. Descartado para la semifinal: Bolavip dice que se pierde el resto de 2026 y Vanguardia y Excélsior hablan de varios meses fuera",
      "tipo": "lesion",
-     "fuente": "https://www.nacionfutbol.com.mx/liga-mx/rayados-recupera-a-salcedo-para-el-banorte-pero-almeyda-tendria-3-bajas-20261127.html",
-     "fecha_fuente": "2026-11-26"
+     "fuente": "https://bolavip.com/mx/rayados-monterrey/matias-almeyda-sufrira-cinco-bajas-en-rayados-para-enfrentar-a-chivas-en-la-ida-de-las-semifinales",
+     "fecha_fuente": "2026-11-30"
     },
     {
-     "jugador": "Uros Djurdjevic",
-     "motivo": "Molestia en el tobillo derecho desde un amistoso ante Toluca. No juega desde inicios de octubre. TV Azteca lo pone entre los dudosos y otras previas lo dan como baja.",
+     "jugador": "Víctor Guzmán",
+     "motivo": "Desgarro muscular (leve según Bolavip) sufrido en la vuelta de cuartos ante América. Mediotiempo, Vanguardia y Excélsior lo descartan para la ida y la vuelta; El Porvenir lo deja en duda para la vuelta. Podría volver si Monterrey llega a la final",
      "tipo": "lesion",
-     "fuente": "https://www.nacionfutbol.com.mx/liga-mx/rayados-recupera-a-salcedo-para-el-banorte-pero-almeyda-tendria-3-bajas-20261127.html",
-     "fecha_fuente": "2026-11-26"
+     "fuente": "https://www.mediotiempo.com/futbol/liga-mx/rayados-y-sus-lesionados-quienes-se-pierden-la-ida-de-semifinal-ante-chivas",
+     "fecha_fuente": "2026-11-30"
     },
     {
-     "jugador": "Hugo Cuypers",
-     "motivo": "Molestia en el muslo derecho, según Milenio. Lo atendieron en la cancha, salió al 81-82' de la ida y no entrenó con el grupo en El Barrial. Almeyda iba a definir el once y la convocatoria el viernes 27, antes de viajar.",
-     "tipo": "duda",
-     "fuente": "https://www.nacionfutbol.com.mx/liga-mx/rayados-recupera-a-salcedo-para-el-banorte-pero-almeyda-tendria-3-bajas-20261127.html",
-     "fecha_fuente": "2026-11-26"
-    },
-    {
-     "jugador": "Diego Rossi",
-     "motivo": "Se perdió la ida por no estar recuperado de una molestia muscular. Milenio habla de un problema en la espalda baja y TV Azteca de una molestia en el muslo derecho. No entrenó con el grupo y El Norte ve pocas posibilidades de que juegue.",
-     "tipo": "duda",
-     "fuente": "https://www.nacionfutbol.com.mx/liga-mx/rayados-recupera-a-salcedo-para-el-banorte-pero-almeyda-tendria-3-bajas-20261127.html",
-     "fecha_fuente": "2026-11-26"
+     "jugador": "Orbelín Pineda",
+     "motivo": "Salió lesionado al 19' de la vuelta ante América (molestia muscular; el club no ha dado diagnóstico). Descartado para la ida. Excélsior, Mediotiempo y La Razón lo ven con opciones para la vuelta; Bolavip, citando a El Norte (29-nov), habló de desgarro y baja para toda la Liguilla",
+     "tipo": "lesion",
+     "fuente": "https://www.excelsior.com.mx/deportes/rayados-es-hospital-tendra-5-bajas-para-ida-semifinales-chivas",
+     "fecha_fuente": "2026-11-30"
     },
     {
      "jugador": "Érick Aguirre",
-     "motivo": "No entrenó con el grupo junto con Cuypers y Rossi (El Porvenir). No se publicó la lesión. El Norte ve pocas posibilidades de que juegue.",
-     "tipo": "duda",
-     "fuente": "https://www.nacionfutbol.com.mx/liga-mx/rayados-recupera-a-salcedo-para-el-banorte-pero-almeyda-tendria-3-bajas-20261127.html",
-     "fecha_fuente": "2026-11-26"
+     "motivo": "Sigue resentido de la lesión que sufrió ante Pumas el 21-nov (Bolavip); no jugó la vuelta ante América. Según El Porvenir, no jugará ninguno de los dos partidos de la semifinal",
+     "tipo": "lesion",
+     "fuente": "https://elporvenir.mx/deportes/entrena-rayados-rumbo-a-semifinales-plagado-de-lesiones/1049266",
+     "fecha_fuente": "2026-11-30"
     },
     {
-     "jugador": "Stefan Medina",
-     "motivo": "Problemas físicos sin diagnóstico publicado. Ya se había perdido la ida por eso. TV Azteca lo da en duda para la vuelta.",
+     "jugador": "Hugo Cuypers",
+     "motivo": "Lesión muscular en la pierna en la ida de cuartos; se perdió la vuelta. Para la ida, Mediotiempo, El Porvenir y 88.9 dicen que podría estar disponible y Soy Referee duda que sea titular; La Razón, Excélsior y Bolavip lo descartan para la ida, con posible regreso en la vuelta",
      "tipo": "duda",
-     "fuente": "https://www.tvazteca.com/aztecadeportes/liga-mx/quienes-no-jugaran-la-vuelta-de-club-america-vs-rayados-de-monterrey-por-lesion-o-expulsion/",
-     "fecha_fuente": "2026-11-26"
+     "fuente": "https://www.mediotiempo.com/futbol/liga-mx/rayados-y-sus-lesionados-quienes-se-pierden-la-ida-de-semifinal-ante-chivas",
+     "fecha_fuente": "2026-11-30"
+    },
+    {
+     "jugador": "Diego Rossi",
+     "motivo": "Molestias musculares; no jugó la vuelta de cuartos. El Porvenir le da pocas opciones para la ida y lo ve volviendo en la vuelta. Mediotiempo le da pocas posibilidades incluso para la vuelta, y Bolavip dice que no está descartado",
+     "tipo": "duda",
+     "fuente": "https://elporvenir.mx/deportes/entrena-rayados-rumbo-a-semifinales-plagado-de-lesiones/1049266",
+     "fecha_fuente": "2026-11-30"
+    },
+    {
+     "jugador": "Luca Orellano",
+     "motivo": "Molestia muscular (leve sobrecarga, según Bolavip), en evaluación para la ida. En la vuelta ante América anotó de penal al 70', recibió atención médica al 74' y salió al 84'. Un tuit citado por Soy Referee lo da como aparentemente listo para la ida",
+     "tipo": "duda",
+     "fuente": "https://vanguardia.com.mx/deportes/los-rayados-de-almeyda-podria-enfrentar-a-chivas-hasta-con-ocho-bajas-NP25197965",
+     "fecha_fuente": "2026-11-30"
+    },
+    {
+     "jugador": "Lucas Ocampos",
+     "motivo": "Molestias musculares, en evaluación para la ida. Fue titular en la vuelta ante América. Un tuit citado por Soy Referee lo da como aparentemente listo para la ida",
+     "tipo": "duda",
+     "fuente": "https://vanguardia.com.mx/deportes/los-rayados-de-almeyda-podria-enfrentar-a-chivas-hasta-con-ocho-bajas-NP25197965",
+     "fecha_fuente": "2026-11-30"
     }
    ],
-   "nota": "Información completa y reciente. Las fuentes son Nación Fútbol (26-nov, 21:46, citando a El Norte, Milenio y El Porvenir), TV Azteca y Consulta Monterrey (26-nov). No encontré la convocatoria que Almeyda iba a definir el viernes 27, así que Cuypers, Rossi y Aguirre siguen pendientes. No hay noticias de Fidel Ambriz después del choque de cabeza del final de la ida. Ya disponibles: Carlos Salcedo (Lo expulsaron por doble amarilla (58') ante Pumas en la J17. Cumplió el partido de suspensión en la ida y vuelve para la vuelta; 2026-11-26). Disciplinaria: al 27-nov no hay reporte oficial de la J17 ni de las idas (fmf.mx llega a la J13); lo de las suspensiones sale de la prensa. Suspendido para la vuelta: Ricardo Chávez (Expulsado en la ida: amarilla al 9' que pasó a roja directa al 10-11' tras revisión del VAR, por juego brusco grave (entrada con los tacos a la rodilla de Óscar Perea). Se pierde la vuelta salvo que prospere una apelación, que la fuente ve con pocas posibilidades; https://www.nacionfutbol.com.mx/liga-mx/almeyda-pierde-a-ricardo-chavez-para-la-vuelta-y-analistas-arbitrales-respaldan-la-decision-de-caceres-20261126.html, 2026-11-26); el sistema ya lo deduce de las tarjetas y la página lo muestra en «Suspendidos», por eso no va en esta lista."
+   "nota": "Información abundante y del 30-nov (Mediotiempo, Excélsior, Vanguardia, El Porvenir, Bolavip, Soy Referee, 88.9, Nación Fútbol). No hay parte médico oficial del club. Hay de 5 bajas seguras a 8 posibles para la ida, y las fuentes no coinciden sobre Cuypers, Pineda y Rossi. Carlos Salcedo entró al 84' de la vuelta, así que está disponible. Sergio Canales ya no está en el club. Ya disponibles: Ricardo Chávez (Roja directa al 11' de la ida de cuartos y un partido de suspensión (Récord, 28-nov). La cumplió en la vuelta y está disponible para la semifinal; 2026-11-30); Uros Djurdjevic (Figuraba como duda. Entró al 80' por Roberto de la Rosa y anotó de penal al 82' en la vuelta ante América (0-2); 2026-11-28); Stefan Medina (Era duda el 26-nov. Entró al 19' por Orbelín Pineda en la vuelta ante América y jugó el resto del partido; 2026-11-28)."
   },
   "León": {
    "tecnico": "Javier Gandolfi",
@@ -468,12 +475,16 @@
   }
  },
  "cotejo_suspendidos": [
+  "Semifinales: no hay suspendidos conocidos de Toluca, Cruz Azul, Monterrey ni Chivas. Ricardo Chávez (Monterrey) cumplió en la vuelta de cuartos el partido por su roja de la ida (Récord, 28-nov); Hugo González (Toluca) y Carlos Salcedo (Monterrey) cumplieron el suyo en la ida de cuartos. El ciclo de cinco amarillas sigue en la Liguilla (VAVEL, 30-nov); el sistema lo deduce de tarjetas.csv.",
   "Suspendidos para la ida de cuartos: Hugo González (Toluca, roja en la J17) y Carlos Salcedo (Monterrey, doble amarilla en la J17). Los dos los deduce el sistema de tarjetas.csv y los confirman la prensa (Toluca: TV Azteca, Excélsior, El Futbolero y Récord, 21-nov; Monterrey: Excélsior y Récord, 22-nov) y FutMercado (23-nov). No se agregan a mano en «lesionados» para no duplicarlos en la página.",
   "Quinta amarilla en la J17: ninguno de los 8 clasificados. De los 12 jugadores con 4 amarillas antes de la J17 (Excélsior, 20-nov), los de equipos clasificados (Paradela, Kevin Álvarez, Franco Romero, Capasso, Sebastián Vegas, Idrissi) no vieron tarjeta según ESPN.",
   "Cumplieron suspensión en la J17 y regresan para la ida: Érick Sánchez (América), Ricardo Chávez (Monterrey), José Iván Rodríguez y Juan José Guevara (León), Adonis Frías (Atlas) y Helinho (Toluca).",
   "El sistema muestra todavía «a una amarilla de la suspensión» para la ida (Carlos Rodríguez, Paradela, Ángel Márquez, Kevin Álvarez, Capasso, Franco Romero, Óliver Torres, Vegas, Jesús Lara, Pizarro, Idrissi), pero el Reglamento de Sanciones (art. 15) cancela las amarillas al terminar la fase de calificación: en la ida nadie está apercibido."
  ],
  "no_confirmado": [
+  "Comisión Disciplinaria: No encontré el reporte oficial de la Comisión Disciplinaria de cuartos (fmf.mx / ligamx.net). Según Récord (28-nov, https://www.record.com.mx/historia/comision-disciplinaria-toma-decision-sobre-oussama-idrissi-2026112815594815660), la Comisión sancionó con un partido a Oussama Idrissi (Pachuca), por doble amarilla en la ida ante Chivas, y con otro a Ricardo Chávez (Monterrey), por roja directa ante América. También multó a Walter Erviti, director deportivo de Rayados (no técnico de Pachuca, como decía la versión anterior), y al club por cuestionar el arbitraje. Ninguna sanción afecta a Toluca ni a Cruz Azul. Hugo González (Toluca) vio la roja en la última jornada de la fase regular ante Pachuca y cumplió su partido de suspensión en la ida de cuartos ante Atlas (Juanfutbol, 25-nov: https://juanfutbol.com/liga-mx/por-que-no-juega-hugo-gonzalez-en-toluca-vs-atlas-por-los-cuartos-de-final-del-apertura-2026). En la vuelta de cuartos, Excélsior, Informador y ClaroSports (28-nov) no reportan tarjetas de Toluca; la única amarilla anotada es la de Manuel Capasso, de Atlas. En la vuelta de Cruz Azul (29-nov), ClaroSports solo reporta la roja de Paul Bellón (León) y no da amarillas. VAVEL (30-nov, https://www.vavel.com/mx/futbol-mexicano/2026/11/30/liga-mx/1279867-tarjetas-amarillas-liga-mx-cuantas-dan-suspension-limpian-liguilla.html) confirma que el ciclo de cinco amarillas sigue vigente en la Liguilla, pero no nombra a jugadores de estos equipos. Conclusión: no hay suspendidos conocidos de Toluca ni de Cruz Azul para la semifinal.",
+  "Monterrey y Chivas (verificador): Volví a cargar todas las fuentes citadas; todas cargaron. Correcciones: (1) Andrada: cambié la fuente de Vanguardia a Bolavip (30-nov). Vanguardia sólo dice \"operado de la rodilla\" y \"descartado para la ida\"; lo del menisco de la rodilla derecha está en Bolavip y en La Razón (este último cita un tuit que lo descarta para el resto de la Liguilla). (2) Pineda: cambié la fuente de La Razón a Excélsior (30-nov, 15:38) porque la fecha de La Razón es ambigua (URL del 30-nov, firma del 01-dic a las 02:13). Agregué que salió lesionado al 19' de la vuelta ante América (Claro Sports). (3) Aguirre: quité «desde la J17», que no pude confirmar. Bolavip (30-nov) dice que se lesionó ante Pumas el 21-nov. (4) Guzmán: aclaré que El Porvenir lo deja en duda para la vuelta, mientras Mediotiempo, Vanguardia y Excélsior lo descartan para ambos partidos. (5) Orellano y Ocampos: añadí que Soy Referee cita un tuit que los da como «aparentemente listos para la ida» y que Bolavip dice que Orellano no está descartado. Siguen como duda. (6) Bryan González: no salió «al medio tiempo» sino al 46' (Claro Sports). (7) Añadí a Stefan Medina en «ya_no_son_baja»: entró al 19' de la vuelta ante América. Carlos Salcedo entró al 84', así que también está disponible. (8) Djurdjevic: confirmé que entró al 80' y anotó de penal al 82'; no pude verificar el reporte previo sobre su tobillo, pero ya no importa. (9) Ricardo Chávez: Récord (28-nov) confirma que su suspensión fue de un partido y ya la cumplió. Lo que sigue sin confirmar: no hay parte médico oficial de Monterrey ni resultados de los estudios del 30-nov. Las fuentes no coinciden sobre Cuypers (ida), Pineda (vuelta o toda la Liguilla) y Rossi (vuelta). Telediario, ABC Noticias y Soy Fútbol devolvieron 403 y no pude leerlas. No encontré el boletín de la Comisión Disciplinaria posterior a las vueltas de cuartos; que ninguna amarilla cause suspensión es mi deducción a partir de la regla que describe VAVEL. Chivas: ninguna fuente desde el 28-nov menciona a Miguel Tapias. El último dato que encontré lo ubica en rehabilitación hacia la J11 y como transferible, y no es titular, así que no lo incluí. No hay bajas por Copa Intercontinental ni por selección para ninguno de los dos equipos. No encontré ninguna otra baja importante que faltara.",
+  "Toluca y Cruz Azul (verificador): QUÉ DESCARTÉ O CORREGÍ Y POR QUÉ. a) ESPN (Mohamed, plantel incompleto) se cargó vacía y no pude leerla. La quité y la sustituí por nnc.mx (30-nov), que cita a Mohamed: «seguramente se irá un grupo de jugadores, pero todavía no hemos decidido quién», y por Récord (30-nov), que publica el plan de viaje. b) Corregí la Disciplinaria: Walter Erviti es director deportivo de Rayados y lo multaron junto con el club; no es técnico de Pachuca. Añadí la sanción de un partido a Ricardo Chávez (Monterrey), que también viene en Récord. c) Lo de Hugo González ahora tiene fuente: roja en la última jornada ante Pachuca, cumplida en la ida de cuartos (Juanfutbol, 25-nov). La fuente es anterior al 28-nov, así que no lo pongo en «ya_no_son_baja»; solo lo menciono. d) Quité La Razón: no la volví a leer y no aporta bajas. Lo de la sede (Azteca o Banorte, que es el mismo estadio) lo confirman Récord y ClaroSports. e) La nota de Nación Fútbol dice «Publicado: 30 nov 2026, 09:43 p.m.», aunque la URL lleva 20261201. Lo del golpe en el tobillo de Amaury García no es información propia de Nación Fútbol: lo toma de Vamos Azul. f) Excélsior pone a Milton Valenzuela como baja por lesión en el muslo, pero es jugador del Atlas (lo fichó en junio de 2026), así que no cuenta para Toluca. g) Franco Romero y Helinho: ClaroSports confirma que jugaron el 28-nov. No pude confirmar con una fuente que antes figuraran como baja o duda; los dejo en «ya_no_son_baja» porque así venían. SIGUE SIN CONFIRMAR. 1) Quiénes viajan a Qatar (Toluca). No hay lista oficial y Mohamed dice que no ha decidido. Circulan tres versiones del 30-nov. (i) Debate y Soy Fútbol, con páginas bloqueadas (403) que solo vi en el resumen del buscador, hablan de una lista filtrada en redes de 12 viajeros: Luis García, Federico Pereira, Bruno Méndez, Brian García, Jesús Gallardo, Santiago Simón, Franco Romero, Nicolás Castro, Helinho, Alexis Vega, Federico Viñas y Paulinho. (ii) La Lista, en condicional y sin citar fuente, da los 12 que se quedarían en México: Hugo González, Antonio Briseño, Luan, Everardo López, Diego Barbosa, Fernando Arce, Erick Gutiérrez, Víctor Guzmán, Jesús Angulo, Pável Pérez, Oswaldo Virgen y Jorge Díaz Price. (iii) Récord dice que Vega, Paulinho, Helinho, Franco Romero, «Nico Pereira» y Gallardo «podrían» adelantar el viaje al jueves. Ninguno de esos nombres va como baja hasta que el club o Mohamed lo confirmen. Si se confirman, serían bajas para la vuelta del 5-dic, no para la ida. 2) Everardo López: no hay diagnóstico ni plazo. 3) Pereira: ClaroSports pone a un «Andrés Pereira» en el once ante Atlas y Récord habla de «Nico Pereira». No pude verificar que se trate de Federico Pereira. 4) Marcel Ruiz e Iván López: no encontré nada del 28-nov en adelante. Erick Gutiérrez solo aparece en la lista no oficial de La Lista. 5) Amaury García: las fuentes no coinciden en el tipo de lesión (molestia muscular o golpe en el tobillo). Todas lo dan fuera de la ida; para la vuelta es dudoso. 6) Una nota de rcdm.es dice que Erik Lira estaría con la selección. Lo descarto: fue titular ante León el 29-nov (ClaroSports). 7) Amarillas en las vueltas de cuartos: ninguna crónica que leí da las amarillas de Toluca ni de Cruz Azul, así que una suspensión por acumulación no se puede descartar al 100 %, aunque nadie la reporta. 8) No encontré el reporte oficial de la Comisión Disciplinaria de cuartos.",
   "Comisión Disciplinaria: sin reporte oficial de la J17 ni de las idas al 27-nov (fmf.mx llega a la J13). Según la prensa, Hugo González (Toluca) y Carlos Salcedo (Monterrey) cumplieron su partido en la ida; Ricardo Chávez (Monterrey) e Idrissi (Pachuca), expulsados en las idas, se pierden la vuelta (Pachuca intentaría apelar lo de Idrissi).",
   "Pachuca: Rodolfo Pizarro salió al 90' ante Toluca (ESPN: entró Cristóbal Hernández); una transmisión en vivo de Mediotiempo habló de lesión y ninguna otra fuente lo confirma. Tampoco hay nota de bajas de Pachuca tras la J17: Carlos Sánchez y Alexéi Domínguez salen sólo de FotMob (18-nov) y de su ausencia en la J17.",
   "Monterrey: Érick Aguirre salió de cambio al 38' ante Pumas (entró Óliver Torres; ESPN y Claro Sports); ninguna fuente explica si fue lesión. No se incluye.",
@@ -1303,6 +1314,181 @@
    "url": "https://www.elfutbolero.com.mx/ligamx/rayados-pierde-a-ricardo-chavez-para-la-vuelta-pero-almeyda-recupera-a-su-jugador-de-confianza-20261126.html",
    "titulo": "Rayados pierde a Ricardo Chávez para la vuelta, pero recupera a Salcedo (El Futbolero)",
    "fecha": "2026-11-26"
+  },
+  {
+   "url": "https://www.excelsior.com.mx/deportes/atlas-vs-toluca-resumen-vuelta-cuartos-final-apertura-liga-mx",
+   "titulo": "Atlas vs Toluca, RESUMEN vuelta de cuartos de final Apertura 2026 (Excélsior)",
+   "fecha": "2026-11-28"
+  },
+  {
+   "url": "https://www.clarosports.com/futbol/liga-mx/atlas-vs-toluca-en-vivo-cuartos-de-final-del-apertura-2026-resultado-y-goles-del-partido-de-vuelta-hoy-28-de-noviembre/",
+   "titulo": "Atlas vs Toluca: resultado y goles de la vuelta de cuartos (ClaroSports)",
+   "fecha": "2026-11-28"
+  },
+  {
+   "url": "https://www.informador.mx/en-vivo-atlas-vs-toluca--minuto-a-minuto-de-los-cuartos-de-final-del-apertura-2026-lb202611280001.html",
+   "titulo": "EN VIVO Atlas vs Toluca, minuto a minuto (Informador)",
+   "fecha": "2026-11-28"
+  },
+  {
+   "url": "https://nnc.mx/articulo/toluca-dividira-su-plantel-entre-cruz-azul-y-qatar-chivas-enfrenta-a-su-ultimo-dt-campeon",
+   "titulo": "Toluca dividirá su plantel entre Cruz Azul y Qatar (nnc.mx)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.record.com.mx/historia/el-plan-de-trabajo-del-toluca-previo-a-la-liguilla-y-la-copa-intercontinental-2026113018563173052",
+   "titulo": "El plan de trabajo del Toluca previo a la Liguilla y la Copa Intercontinental (Récord)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.record.com.mx/historia/ventaja-o-desventaja-el-arriesgado-plan-de-toluca-de-cara-a-lo-que-resta-de-liguilla-y-la-copa-intercontinental-2026113023523727131",
+   "titulo": "¿Ventaja o desventaja? El arriesgado plan de Toluca (Récord)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://la-lista.com/deportes/toluca-jugara-con-suplentes-ante-cruz-azul-los-12-convocados-por-el-turco-mohamed-para-la-semifinal-de-vuelta-del-apertura-2026",
+   "titulo": "¿Toluca jugará con suplentes ante Cruz Azul? Los 12 convocados (La Lista); lista no oficial",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.nacionfutbol.com.mx/liga-mx/cruz-azul/joel-huiqui-le-quita-el-dia-libre-a-cruz-azul-y-amaury-garcia-se-perderia-la-ida-20261201.html",
+   "titulo": "Joel Huiqui le quita el día libre a Cruz Azul, y Amaury García se perdería la ida (Nación Fútbol)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://vamoscruzazul.bolavip.com/noticias/revelan-la-misteriosa-lesion-que-marginaria-a-amaury-garcia-de-las-semifinales-ante-toluca-acRFq7s89MH7",
+   "titulo": "Revelan la misteriosa lesión que marginaría a Amaury García de las semifinales ante Toluca (Vamos Azul)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://vamoscruzazul.bolavip.com/noticias/noticias-cruz-azul-hoy-30-de-noviembre-christian-ebere-toro-fernandez-gonzalo-piovi-y-toluca-aXyo88r5Bxsa",
+   "titulo": "Noticias Cruz Azul HOY, 30 de noviembre (Vamos Azul)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://juanfutbol.com/liga-mx/cruz-azul-llega-con-tres-bajas-ante-leon-y-una-duda-en-la-zaga-que-pasa-con-chiquete-orozco",
+   "titulo": "Cruz Azul llega con tres bajas ante León y una duda en la zaga (Juanfutbol)",
+   "fecha": "2026-11-29"
+  },
+  {
+   "url": "https://www.clarosports.com/futbol/liga-mx/cruz-azul-vs-leon-en-vivo-cuartos-de-final-del-apertura-2026-resultado-y-goles-del-partido-de-vuelta-hoy-29-de-noviembre/",
+   "titulo": "Cruz Azul vs León: resultado y goles de la vuelta de cuartos (ClaroSports)",
+   "fecha": "2026-11-29"
+  },
+  {
+   "url": "https://www.record.com.mx/historia/comision-disciplinaria-toma-decision-sobre-oussama-idrissi-2026112815594815660",
+   "titulo": "Comisión Disciplinaria toma decisión sobre Oussama Idrissi (Récord)",
+   "fecha": "2026-11-28"
+  },
+  {
+   "url": "https://www.vavel.com/mx/futbol-mexicano/2026/11/30/liga-mx/1279867-tarjetas-amarillas-liga-mx-cuantas-dan-suspension-limpian-liguilla.html",
+   "titulo": "Tarjetas amarillas en Liga MX: cuántas dan suspensión y limpia en Liguilla (VAVEL)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.debate.com.mx/deportes/estos-son-los-12-jugadores-de-toluca-que-viajaran-a-qatar-y-se-perderan-la-vuelta-de-las-semifinales-20261130-0175.html",
+   "titulo": "Estos son los 12 jugadores de Toluca que viajarán a Qatar (Debate); bloqueada (403), solo resumen del buscador",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.soyfutbol.com/noticias/liga-mx-toluca-define-a-sus-12-jugadores-para-viajar-a-qatar-20261130-0029.html",
+   "titulo": "Liga MX: Toluca define a sus 12 jugadores para viajar a Qatar (Soy Fútbol); bloqueada (403), solo resumen del buscador",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.mediotiempo.com/futbol/liga-mx/rayados-y-sus-lesionados-quienes-se-pierden-la-ida-de-semifinal-ante-chivas",
+   "titulo": "Mediotiempo: ¿Quiénes de Rayados se pierden la Ida de Semifinal ante Chivas?",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.excelsior.com.mx/deportes/rayados-es-hospital-tendra-5-bajas-para-ida-semifinales-chivas",
+   "titulo": "Excélsior: Rayados es un hospital: tendrá 5 bajas para la Ida de Semifinales ante Chivas",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://vanguardia.com.mx/deportes/los-rayados-de-almeyda-podria-enfrentar-a-chivas-hasta-con-ocho-bajas-NP25197965",
+   "titulo": "Vanguardia: Los Rayados de Almeyda podría enfrentar a Chivas hasta con ocho bajas",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://elporvenir.mx/deportes/entrena-rayados-rumbo-a-semifinales-plagado-de-lesiones/1049266",
+   "titulo": "El Porvenir: Entrena Rayados rumbo a semifinales plagado de lesiones",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://bolavip.com/mx/rayados-monterrey/matias-almeyda-sufrira-cinco-bajas-en-rayados-para-enfrentar-a-chivas-en-la-ida-de-las-semifinales",
+   "titulo": "Bolavip: Matías Almeyda sufrirá cinco bajas en Rayados para enfrentar a Chivas en la ida",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://soyreferee.com/futbolmx/2026/11/30/sin-medio-equipo-las-bajas-que-tendria-rayados-en-la-semi-vs-chivas-61408.html",
+   "titulo": "Soy Referee: Sin medio equipo, las bajas que tendría Rayados en la semi vs Chivas",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://889noticias.mx/espacio-deportivo/el-argentino-matias-almeyda-recuperaria-a-hugo-cuypers-para-semifinales/",
+   "titulo": "88.9 Noticias: Almeyda recuperaría a Hugo Cuypers para semifinales",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.razon.com.mx/deportes/2026/11/30/las-cinco-bajas-confirmadas-del-monterrey-para-la-ida-de-semifinales-ante-chivas/",
+   "titulo": "La Razón: Las cinco bajas confirmadas del Monterrey para la ida de semifinales ante Chivas",
+   "fecha": "2026-11-30 según la URL (la firma dice 2026-12-01 02:13)"
+  },
+  {
+   "url": "https://bolavip.com/mx/rayados-monterrey/rayados-sufre-2-bajas-definitivas-para-las-semifinales-y-para-una-posible-final",
+   "titulo": "Bolavip: Rayados con 2 bajas para la Semifinal (Pineda y Guzmán, desgarros según El Norte)",
+   "fecha": "2026-11-29"
+  },
+  {
+   "url": "https://www.nacionfutbol.com.mx/liga-mx/almeyda-recupera-a-ricardo-chavez-pero-pierde-a-su-mejor-carta-en-defensa-20261130.html",
+   "titulo": "Nación Fútbol: Almeyda recupera a Ricardo Chávez, pero pierde a su mejor carta en defensa",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.tudn.com/futbol/liga-mx/chivas-vs-pachuca-comision-disciplinaria-sanciona-a-oussama-idrissi-y-walter-erviti",
+   "titulo": "TUDN: Comisión Disciplinaria sanciona a Oussama Idrissi y Walter Erviti",
+   "fecha": "2026-11-28"
+  },
+  {
+   "url": "https://www.clarosports.com/futbol/liga-mx/america-vs-monterrey-en-vivo-cuartos-de-final-del-apertura-2026-resultado-y-goles-del-partido-de-vuelta-hoy-28-de-noviembre/",
+   "titulo": "Claro Sports: América 0-2 Monterrey, vuelta de cuartos del Apertura 2026",
+   "fecha": "2026-11-28"
+  },
+  {
+   "url": "https://www.clarosports.com/futbol/liga-mx/chivas-vs-pachuca-en-vivo-cuartos-de-final-del-apertura-2026-resultado-y-goles-del-partido-de-vuelta-hoy-29-de-noviembre/",
+   "titulo": "Claro Sports: Chivas 4-1 Pachuca, vuelta de cuartos del Apertura 2026",
+   "fecha": "2026-11-29"
+  },
+  {
+   "url": "https://www.informador.mx/deportes/bryan-gonzalez-es-duda-en-chivas-para-semifinal-ante-monterrey-20261130-0076.html",
+   "titulo": "El Informador: Bryan González es duda en Chivas para semifinal ante Monterrey",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.record.com.mx/historia/bryan-gonzalez-sufrio-sobrecarga-muscular-posterior-contra-pachuca-milito-2026113013365635166",
+   "titulo": "Récord: ¿Llegará a las Semis? Bryan González salió tocado ante Pachuca",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://www.tudn.com/futbol/liga-mx/chivas-tienen-en-duda-bryan-gonzalez-para-enfrentar-monterrey-semifinales",
+   "titulo": "TUDN: Las Chivas tienen en duda a Bryan González para enfrentar al Monterrey en Semifinales",
+   "fecha": "sin fecha visible (posterior a la vuelta del 29-nov)"
+  },
+  {
+   "url": "https://www.enjuegodeportes.com/liga-mx/chivas-gabriel-milito-conferencia-no-queremos-sufrir-semifinal-monterrey-liguilla-apertura-2026/",
+   "titulo": "En Juego: Gabriel Milito: \"No queremos sufrir\" y el reto de Monterrey",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://chivaspasion.bolavip.com/noticias/mientras-chivas-tiene-a-su-plantel-al-100-monterrey-llegaria-a-la-semifinal-con-8-bajas-delicadas-aRPS63L4k41j",
+   "titulo": "Rebaño Pasión: Mientras Chivas tiene a su plantel al 100%, Monterrey llegaría a la semifinal con 8 bajas",
+   "fecha": "2026-11-30"
+  },
+  {
+   "url": "https://chivaspasion.bolavip.com/noticias/podria-perderse-la-ida-contra-monterrey-gabriel-milito-confirma-pesima-noticia-sobre-bryan-gonzalez-adOgz1r1megE",
+   "titulo": "Rebaño Pasión: Milito sobre la sobrecarga de Bryan González",
+   "fecha": "2026-11-30"
   }
  ]
 }

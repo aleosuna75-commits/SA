@@ -243,6 +243,8 @@ def _con_liguilla(df, piernas):
     las filas de liguilla de `piernas`: (fase, pierna, local, visitante, gl, gv, pen_l, pen_v, fecha).
     """
     d = df.copy()
+    real = (d["torneo"] == TORNEO) & (d["fase"].fillna("regular") != "regular")   # la liguilla REAL fuera: el escenario es
+    d = d[~real].copy()                                                          # sólo el construido (ESPN ya lista semis, 30-nov)
     m = (d["torneo"] == TORNEO) & (d["estado"] != "jugado")
     d.loc[m, ["gl", "gv", "gl_ht", "gv_ht"]] = [1.0, 1.0, 0.0, 0.0]
     d.loc[m, "estado"] = "jugado"

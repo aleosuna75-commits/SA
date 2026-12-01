@@ -327,6 +327,8 @@ def _reglas_con_horarios(s, **cambios) -> dict:
     r = copy.deepcopy(simulador.cargar_reglas())
     r["torneo"] = TORNEO
     lig = r.setdefault("liguilla", {})
+    for k in [k for k in lig if k.startswith(("sedes_", "horarios_"))]:   # aislar de los horarios reales del torneo
+        lig[k] = [] if isinstance(lig[k], list) else lig[k]                 # (p. ej. horarios_semifinal, 30-nov)
     lig["sedes_cuartos"] = []
     lig["horarios_cuartos"] = [
         {"llave": "C4", "pierna": 1, "local": s[4], "visitante": s[3], "fecha_local": "2026-11-25", "hora_local": "19:00",
