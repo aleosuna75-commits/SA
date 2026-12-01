@@ -48,13 +48,8 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-**1-dic-2026 07:25 UTC: bajas de los 4 semifinalistas** (continuidad `trig_011daxVc81g1dWPVNtuVKMCi` ACTIVADA).
-  1. [x] Corrida diaria `auto` ok (0 jugados, 3 sellos nuevos por momios; `publicar: true`): se publica junto con el paso 3.
-  2. [x] Workflow `notas/workflows/14_bajas_semifinales.js` (wf_f0297fbc-9c5, 4 agentes, 0.47 M) (args: resumen actual de los 4 equipos en
-     scratchpad/args_bajas_semis.json; si se perdió, rehacerlo desde config/actualidad.json).
-  3. [ ] Unir el resultado en `config/actualidad.json` (suspendidos que el sistema ya deduce van en la nota, no en
-     `lesionados`), `python3 -m produccion.exportar`, `python3 web/construir.py`, pruebas Chromium/WebKit, publicar, commit.
-  4. [ ] Volver a dejar aquí «Nada pendiente» y desactivar la continuidad.
+Nada pendiente (1-dic-2026, 08:10 UTC). Tarea de continuidad desactivada.
+
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
 ESPN no lista una pierna de liguilla, `exportar` toma día y hora de `config/torneo.json` → `liguilla.horarios_<fase>`
@@ -118,7 +113,7 @@ en la base quedaron aceptadas.
   25-nov (fmf.mx llega a la J13): antes de las vueltas, si Hugo González (Toluca) o Salcedo (Monterrey) reciben más de
   un partido, agregarlos como `suspension` para la vuelta (el sistema sólo deduce un partido); (b) bajas de las idas
   HECHAS el 25-nov (workflow 12, con verificador); repetir antes de las vueltas si hay tiempo y antes de semifinales
-  (sólo los 4 vivos; guion `notas/workflows/12_bajas_cuartos_ida.js`). Al unir: un suspendido que el sistema ya deduce
+  (sólo los 4 vivos; guion `notas/workflows/12_bajas_cuartos_ida.js`). **Semifinales HECHAS el 1-dic** (workflow 14, `notas/workflows/14_bajas_semifinales.js`); repetir antes de la final con los 2 finalistas. Al unir: un suspendido que el sistema ya deduce
   NO va en `lesionados` (la página lo mostraría dos veces), va en la nota; (c) escudo de Mazatlán en `web/medios.json` (sale con iniciales en la página del torneo
   terminado); (d) un corte retrospectivo de una final decidida en tiempo extra o penales para ejercitar ese camino del
   simulador; (e) en cortes retrospectivos ESPN ya lista las rondas siguientes con sus equipos reales (V2-9): quitarlas
@@ -368,3 +363,14 @@ en la base quedaron aceptadas.
   `trig_01PxwGsiaVce6JDK4cqqBNfs` (04:00), cierre `trig_019So6SaQqC5cGqmBkkfYXhR` (05:30, avisa S2); dom armar
   `trig_01ETFAdT4tGVxXKqKwJhkUBK` (07-dic 01:47), vigilar `trig_01LVBHd2oRffyyKg2de2W3dC` (03:07), cierre
   `trig_01TrT51oEJWRgSCe487kFFpv` (04:37, avisa S1, la final y deja la revisión del calendario de la final).
+- 2026-12-01 08:10 UTC · Corrida diaria + bajas de semifinales. `auto` ok (0 jugados, 3 sellos nuevos por momios). Workflow 14
+  (`wf_f0297fbc-9c5`, investigador + verificador por semifinal, 0.47 M de tokens): Toluca — Everardo López duda (lesión
+  muscular en la vuelta ante Atlas) y el reparto del plantel por la Copa Intercontinental (vuelos el jueves 3; la ida
+  del 2 sería el único partido con todos; sin lista oficial); Cruz Azul — Amaury García (tres semanas según la primera
+  evaluación) más los tres largos; Monterrey — 4 bajas (Andrada, Víctor Guzmán, Orbelín Pineda, Érick Aguirre) y 4 dudas
+  (Cuypers, Rossi, Orellano, Ocampos); Chivas — Bryan González duda y Tapias (26-nov). Sin suspendidos conocidos. Unido en
+  `config/actualidad.json` (copia previa en el scratchpad). Al reexportar fallaron 4 pruebas de Python: los escenarios
+  construidos (`test_simulador._con_liguilla`, `test_liguilla_exportar._reglas_con_horarios`) mezclaban la liguilla real
+  (semis ya en ESPN, `horarios_semifinal`) con la inventada; ahora la quitan. 224 pasan; página 746/746 en Chromium y
+  WebKit; V44; vivo/actual v200. **Lección:** los cierres sólo corrían las pruebas de la página; correr también
+  `pytest` cuando cambie la fase de la liguilla.
