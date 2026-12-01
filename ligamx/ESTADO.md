@@ -48,8 +48,13 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Nada pendiente (27-nov-2026, 08:00 UTC). Tarea de continuidad desactivada.
-
+**1-dic-2026 07:25 UTC: bajas de los 4 semifinalistas** (continuidad `trig_011daxVc81g1dWPVNtuVKMCi` ACTIVADA).
+  1. [ ] Corrida diaria `auto` (en segundo plano) → publicar si toca.
+  2. [ ] Workflow `notas/workflows/14_bajas_semifinales.js` (args: resumen actual de los 4 equipos en
+     scratchpad/args_bajas_semis.json; si se perdió, rehacerlo desde config/actualidad.json).
+  3. [ ] Unir el resultado en `config/actualidad.json` (suspendidos que el sistema ya deduce van en la nota, no en
+     `lesionados`), `python3 -m produccion.exportar`, `python3 web/construir.py`, pruebas Chromium/WebKit, publicar, commit.
+  4. [ ] Volver a dejar aquí «Nada pendiente» y desactivar la continuidad.
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
 ESPN no lista una pierna de liguilla, `exportar` toma día y hora de `config/torneo.json` → `liguilla.horarios_<fase>`
