@@ -374,3 +374,6 @@ en la base quedaron aceptadas.
   (semis ya en ESPN, `horarios_semifinal`) con la inventada; ahora la quitan. 224 pasan; página 746/746 en Chromium y
   WebKit; V44; vivo/actual v200. **Lección:** los cierres sólo corrían las pruebas de la página; correr también
   `pytest` cuando cambie la fase de la liguilla.
+- 2026-12-02 07:30 UTC · Corrida diaria (contenedor reiniciado; paquetes, modelo/pred y WebKit intactos): `auto` ok (0
+  jugados, 2 sellos nuevos por momios; campeón igual). V45, vivo/actual v201. Despertares de semifinales ya programados
+  (30-nov); bajas del 1-dic. Sin pendiente de mejora hoy: ida Toluca–Cruz Azul esta noche.

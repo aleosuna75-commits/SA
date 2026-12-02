@@ -1,6 +1,6 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-12-01T07:20:31Z",
+ "generado_utc": "2026-12-02T07:21:21Z",
  "fuente": "ESPN scoreboard mex.1",
  "partidos": [
   {
@@ -17,11 +17,11 @@
    "ciudad": "Toluca",
    "momios": {
     "ml_l": 2.1,
-    "ml_e": 3.7,
-    "ml_v": 3.05,
+    "ml_e": 3.8,
+    "ml_v": 3.1,
     "total_linea": 3.5,
     "over": 2.3,
-    "under": 1.556,
+    "under": 1.571,
     "proveedor": "DraftKings"
    }
   },
@@ -38,12 +38,12 @@
    "estadio": "Estadio BBVA",
    "ciudad": "Guadalupe",
    "momios": {
-    "ml_l": 2.25,
-    "ml_e": 3.3,
-    "ml_v": 3.05,
+    "ml_l": 2.3,
+    "ml_e": 3.35,
+    "ml_v": 3.0,
     "total_linea": 2.5,
-    "over": 1.87,
-    "under": 1.833,
+    "over": 1.909,
+    "under": 1.8,
     "proveedor": "DraftKings"
    }
   },

@@ -1,5 +1,5 @@
 {
- "corrida_utc": "2026-12-01T07:20:26Z",
+ "corrida_utc": "2026-12-02T07:21:15Z",
  "pasos": {
   "datos": {
    "ok": true,
@@ -7,13 +7,13 @@
    "nuevos_jugados": 0,
    "reprogramados": 0,
    "nuevos_en_calendario": 0,
-   "momios_actualizados": 3,
+   "momios_actualizados": 2,
    "tabla_coincide_con_espn": true,
-   "segundos": 5.5
+   "segundos": 6.9
   },
   "variables": {
    "ok": true,
-   "segundos": 4.8
+   "segundos": 6.1
   },
   "mejora": {
    "ok": true,
@@ -23,10 +23,10 @@
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  165 KB  modelo=ensamble  pendientes=4  sellos nuevos=3  48.6 s",
-    "campeón: Cruz Azul 0.346, Chivas 0.305, Toluca 0.223, Monterrey 0.126, América 0.000"
+    "/home/user/SA/ligamx/salidas/actual.json  167 KB  modelo=ensamble  pendientes=4  sellos nuevos=2  50.5 s",
+    "campeón: Cruz Azul 0.347, Chivas 0.304, Toluca 0.223, Monterrey 0.126, América 0.000"
    ],
-   "segundos": 49.9
+   "segundos": 52.6
   },
   "vivo": {
    "ok": true,
@@ -39,14 +39,14 @@
     "visitante": "Cruz Azul"
    },
    "incrustado": true,
-   "segundos": 2.9
+   "segundos": 3.1
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.30 s"
+    "listo en 0.40 s"
    ],
-   "segundos": 0.3
+   "segundos": 0.5
   }
  },
  "errores": [],
@@ -67,11 +67,11 @@
   "ciudad": "Toluca",
   "momios": {
    "ml_l": 2.1,
-   "ml_e": 3.7,
-   "ml_v": 3.05,
+   "ml_e": 3.8,
+   "ml_v": 3.1,
    "total_linea": 3.5,
    "over": 2.3,
-   "under": 1.556,
+   "under": 1.571,
    "proveedor": "DraftKings"
   }
  },
@@ -87,15 +87,15 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-01 01:20",
+ "corte_local": "2026-12-02 01:21",
  "campeon_top": [
   [
    "Cruz Azul",
-   0.3465
+   0.3468
   ],
   [
    "Chivas",
-   0.3046
+   0.3044
   ],
   [
    "Toluca",
@@ -103,7 +103,7 @@
   ],
   [
    "Monterrey",
-   0.1257
+   0.1256
   ],
   [
    "América",
@@ -154,9 +154,9 @@
    }
   }
  },
- "huella": "e8ffeb22328489989aae3f2ade8dbe0c",
+ "huella": "9b37b63241ae247f258af07805d0aadc",
  "publicar": false,
- "huella_publicada": "e8ffeb22328489989aae3f2ade8dbe0c",
- "segundos": 63.6,
- "publicado_utc": "2026-12-01T07:51:40Z"
+ "huella_publicada": "9b37b63241ae247f258af07805d0aadc",
+ "segundos": 69.1,
+ "publicado_utc": "2026-12-02T07:22:32Z"
 }
