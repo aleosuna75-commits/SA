@@ -1,30 +1,8 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-12-02T07:21:21Z",
+ "generado_utc": "2026-12-03T04:08:25Z",
  "fuente": "ESPN scoreboard mex.1",
  "partidos": [
-  {
-   "id": "401931984",
-   "fecha_utc": "2026-12-03T02:00Z",
-   "fecha_local": "2026-12-02",
-   "hora_local": "20:00",
-   "fase": "semifinal",
-   "pierna": "1",
-   "estado": "programado",
-   "local": "Toluca",
-   "visitante": "Cruz Azul",
-   "estadio": "Estadio Nemesio Díez Riega",
-   "ciudad": "Toluca",
-   "momios": {
-    "ml_l": 2.1,
-    "ml_e": 3.8,
-    "ml_v": 3.1,
-    "total_linea": 3.5,
-    "over": 2.3,
-    "under": 1.571,
-    "proveedor": "DraftKings"
-   }
-  },
   {
    "id": "401931999",
    "fecha_utc": "2026-12-04T03:00Z",
@@ -38,12 +16,12 @@
    "estadio": "Estadio BBVA",
    "ciudad": "Guadalupe",
    "momios": {
-    "ml_l": 2.3,
-    "ml_e": 3.35,
-    "ml_v": 3.0,
+    "ml_l": 2.5,
+    "ml_e": 3.3,
+    "ml_v": 2.85,
     "total_linea": 2.5,
-    "over": 1.909,
-    "under": 1.8,
+    "over": 2.0,
+    "under": 1.741,
     "proveedor": "DraftKings"
    }
   },
