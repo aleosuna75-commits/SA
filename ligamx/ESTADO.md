@@ -384,3 +384,5 @@ en la base quedaron aceptadas.
   `trig_01CJRkzK3DEBLC419g7zbEGZ`); `auto` ok (1 jugado, 3 sellos). Ojo: durante el relevo no se actualizó
   `salidas/vivo_version.txt` (quedó en 202 con el documento en 211): se escribe al final con la versión del último set.
   Pruebas 746/746 en Chromium y WebKit; V46.
+- 2026-12-03 07:30 UTC · Corrida diaria: `auto` ok (0 jugados, 1 sello nuevo; campeón igual). V47, vivo/actual v213.
+  Despertares de la ida S1 (Monterrey–Chivas, 04-dic 03:00 UTC) ya programados. Sin pendiente de mejora hoy.

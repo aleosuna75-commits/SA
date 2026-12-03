@@ -1,6 +1,6 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-12-03T04:08:25Z",
+ "generado_utc": "2026-12-03T07:21:53Z",
  "fuente": "ESPN scoreboard mex.1",
  "partidos": [
   {
@@ -16,9 +16,9 @@
    "estadio": "Estadio BBVA",
    "ciudad": "Guadalupe",
    "momios": {
-    "ml_l": 2.5,
-    "ml_e": 3.3,
-    "ml_v": 2.85,
+    "ml_l": 2.55,
+    "ml_e": 3.35,
+    "ml_v": 2.7,
     "total_linea": 2.5,
     "over": 2.0,
     "under": 1.741,
