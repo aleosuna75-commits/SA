@@ -383,3 +383,4 @@ en la base quedaron aceptadas.
   avanza Cruz Azul. Campeón: Chivas 30.8 %, Toluca 29.3 %, Cruz Azul 27.3 %, Monterrey 12.7 %. Cierre manual (se borró
   `trig_01CJRkzK3DEBLC419g7zbEGZ`); `auto` ok (1 jugado, 3 sellos). Ojo: durante el relevo no se actualizó
   `salidas/vivo_version.txt` (quedó en 202 con el documento en 211): se escribe al final con la versión del último set.
+  Pruebas 746/746 en Chromium y WebKit; V46.
