@@ -377,3 +377,9 @@ en la base quedaron aceptadas.
 - 2026-12-02 07:30 UTC · Corrida diaria (contenedor reiniciado; paquetes, modelo/pred y WebKit intactos): `auto` ok (0
   jugados, 2 sellos nuevos por momios; campeón igual). V45, vivo/actual v201. Despertares de semifinales ya programados
   (30-nov); bajas del 1-dic. Sin pendiente de mejora hoy: ida Toluca–Cruz Azul esta noche.
+- 2026-12-03 04:15 UTC · Ida S2 en vivo (vivo/actual v202 a v212): **Toluca 2-1 Cruz Azul** (Paulinho 9', Nicolás Castro 45',
+  Ibáñez 90+1'). Sello (2-dic 07:21): pick Toluca 45.7 % (acierto), 1-1 (falló), segura COMPLETA (Toluca anota, +1.5,
+  gol en el 2.º tiempo, Toluca o empate al descanso). Serie: Cruz Azul 47.9 % (antes 60.5 %); con el global empatado
+  avanza Cruz Azul. Campeón: Chivas 30.8 %, Toluca 29.3 %, Cruz Azul 27.3 %, Monterrey 12.7 %. Cierre manual (se borró
+  `trig_01CJRkzK3DEBLC419g7zbEGZ`); `auto` ok (1 jugado, 3 sellos). Ojo: durante el relevo no se actualizó
+  `salidas/vivo_version.txt` (quedó en 202 con el documento en 211): se escribe al final con la versión del último set.
