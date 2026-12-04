@@ -1,0 +1,46 @@
+{
+ "actualizado": "2026-12-04T11:32:55Z",
+ "fases": [
+  {
+   "fase": "FP1",
+   "actualizado": "2026-12-04T11:32:55Z",
+   "qualy": {
+    "top10": [
+     "VER",
+     "NOR",
+     "ANT",
+     "PIA",
+     "LEC",
+     "RUS",
+     "HAM",
+     "HAD",
+     "LAW",
+     "LIN"
+    ],
+    "pole": "VER",
+    "modelo": "Ridge"
+   },
+   "carrera": {
+    "top10": [
+     "VER",
+     "NOR",
+     "ANT",
+     "PIA",
+     "LEC",
+     "RUS",
+     "HAM",
+     "HAD",
+     "LAW",
+     "GAS"
+    ],
+    "ganador": "VER",
+    "preliminar": true,
+    "parrilla_fuente": "pronóstico de qualy (FP1)"
+   },
+   "cambios": {
+    "qualy": [],
+    "carrera": []
+   }
+  }
+ ]
+}

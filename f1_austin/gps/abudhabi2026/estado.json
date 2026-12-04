@@ -1,0 +1,40 @@
+{
+ "slug": "abudhabi2026",
+ "meeting_key": 1302,
+ "pasos": {
+  "post_fp1": {
+   "hecho": "2026-12-04T11:32:55Z",
+   "corte": "2026-12-04T13:00:00Z",
+   "modelo": "Ridge",
+   "top10": [
+    "VER",
+    "NOR",
+    "ANT",
+    "PIA",
+    "LEC",
+    "RUS",
+    "HAM",
+    "HAD",
+    "LAW",
+    "LIN"
+   ],
+   "top10_carrera": [
+    "VER",
+    "NOR",
+    "ANT",
+    "PIA",
+    "LEC",
+    "RUS",
+    "HAM",
+    "HAD",
+    "LAW",
+    "GAS"
+   ],
+   "archivos": [
+    "gp.json",
+    "carrera.json",
+    "historial.json"
+   ]
+  }
+ }
+}
