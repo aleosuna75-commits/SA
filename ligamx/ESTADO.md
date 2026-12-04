@@ -390,3 +390,4 @@ en la base quedaron aceptadas.
   Monterrey 39.0 % (falló: empate 27.3 %), 1-1 (falló), segura falló (Monterrey anota). Serie: Chivas 75.8 % (le basta el
   empate en el Akron). Campeón: Chivas 35.1 %, Toluca 28.9 %, Cruz Azul 27.0 %, Monterrey 9.1 %. Acumulado (20 sellados):
   9 ganadores, 2 exactos, log-loss 1.064, seguras 7/20. Cierre manual (se borró `trig_01CZyeNFczsdoW8nhb7Bfb6n`).
+  Pruebas 746/746 en Chromium y WebKit; V48.

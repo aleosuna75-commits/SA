@@ -241,7 +241,8 @@
   }
  },
  "huella": "2f27bae7582c01325c8a51950221892f",
- "publicar": true,
- "huella_publicada": "1f0a580de12e7c9e3dd692866b77829f",
- "segundos": 123.3
+ "publicar": false,
+ "huella_publicada": "2f27bae7582c01325c8a51950221892f",
+ "segundos": 123.3,
+ "publicado_utc": "2026-12-04T05:27:37Z"
 }
