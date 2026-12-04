@@ -1,32 +1,32 @@
 {
- "corrida_utc": "2026-12-04T05:15:01Z",
+ "corrida_utc": "2026-12-04T07:20:48Z",
  "pasos": {
   "datos": {
    "ok": true,
    "codigo": 0,
-   "nuevos_jugados": 1,
+   "nuevos_jugados": 0,
    "reprogramados": 0,
    "nuevos_en_calendario": 0,
-   "momios_actualizados": 2,
+   "momios_actualizados": 0,
    "tabla_coincide_con_espn": true,
-   "segundos": 4.8
+   "segundos": 7.0
   },
   "variables": {
    "ok": true,
-   "segundos": 5.1
+   "segundos": 9.2
   },
   "mejora": {
    "ok": true,
-   "adoptado": null,
-   "segundos": 35.0
+   "omitido": "sin partidos nuevos",
+   "segundos": 0.0
   },
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  134 KB  modelo=ensamble  pendientes=2  sellos nuevos=2  57.8 s",
+    "/home/user/SA/ligamx/salidas/actual.json  134 KB  modelo=ensamble  pendientes=2  sellos nuevos=0  51.7 s",
     "campeón: Chivas 0.350, Toluca 0.289, Cruz Azul 0.270, Monterrey 0.091, América 0.000"
    ],
-   "segundos": 59.2
+   "segundos": 53.1
   },
   "vivo": {
    "ok": true,
@@ -39,31 +39,18 @@
     "visitante": "Toluca"
    },
    "incrustado": true,
-   "segundos": 19.0
+   "segundos": 22.0
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.23 s"
+    "listo en 0.28 s"
    ],
    "segundos": 0.3
   }
  },
  "errores": [],
- "nuevos_jugados": [
-  {
-   "id": "401931999",
-   "fecha_local": "2026-12-03",
-   "torneo": "Apertura 2026",
-   "fase": "semifinal",
-   "local": "Monterrey",
-   "visitante": "Chivas",
-   "gl": 0,
-   "gv": 0,
-   "tiene_stats": true,
-   "tiene_eventos": true
-  }
- ],
+ "nuevos_jugados": [],
  "reprogramados": [],
  "nuevos_en_calendario": [],
  "proximo_partido": {
@@ -88,79 +75,6 @@
    "proveedor": "DraftKings"
   }
  },
- "mejora": {
-  "produccion": "ensamble",
-  "adoptado": null,
-  "tabla": [
-   {
-    "modelo": "ensamble",
-    "rol": "producción",
-    "n": 3481,
-    "logloss": 1.0252,
-    "logv_marcador": -2.8834
-   },
-   {
-    "modelo": "ajuste",
-    "rol": "retador",
-    "n": 3481,
-    "logloss": 1.0233,
-    "logv_marcador": -2.8894,
-    "d_logloss_vs_produccion": -0.0019,
-    "ee": 0.001,
-    "z": -1.89,
-    "d_ultimos_bloques": 0.0062,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "elo",
-    "rol": "retador",
-    "n": 3481,
-    "logloss": 1.0306,
-    "logv_marcador": -2.892,
-    "d_logloss_vs_produccion": 0.0053,
-    "ee": 0.001,
-    "z": 5.3,
-    "d_ultimos_bloques": 0.001,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "dc2",
-    "rol": "retador",
-    "n": 3481,
-    "logloss": 1.0286,
-    "logv_marcador": -2.8937,
-    "d_logloss_vs_produccion": 0.0034,
-    "ee": 0.0011,
-    "z": 3.17,
-    "d_ultimos_bloques": -0.0024,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "dc",
-    "rol": "retador",
-    "n": 3481,
-    "logloss": 1.0295,
-    "logv_marcador": -2.8942,
-    "d_logloss_vs_produccion": 0.0043,
-    "ee": 0.0009,
-    "z": 4.56,
-    "d_ultimos_bloques": 0.0059,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "tiros",
-    "rol": "retador",
-    "n": 3481,
-    "logloss": 1.0314,
-    "logv_marcador": -2.8928,
-    "d_logloss_vs_produccion": 0.0062,
-    "ee": 0.0013,
-    "z": 4.68,
-    "d_ultimos_bloques": 0.0097,
-    "cumple_regla": false
-   }
-  ]
- },
  "vivo": {
   "estado": "terminado_hoy",
   "partidos": 1,
@@ -173,7 +87,7 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-03 23:15",
+ "corte_local": "2026-12-04 01:21",
  "campeon_top": [
   [
    "Chivas",
@@ -240,9 +154,9 @@
    }
   }
  },
- "huella": "2f27bae7582c01325c8a51950221892f",
+ "huella": "803fba1a2b79703d22e4398dad91c6fe",
  "publicar": false,
- "huella_publicada": "2f27bae7582c01325c8a51950221892f",
- "segundos": 123.3,
- "publicado_utc": "2026-12-04T05:27:37Z"
+ "huella_publicada": "803fba1a2b79703d22e4398dad91c6fe",
+ "segundos": 91.6,
+ "publicado_utc": "2026-12-04T07:22:27Z"
 }

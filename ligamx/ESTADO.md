@@ -391,3 +391,6 @@ en la base quedaron aceptadas.
   empate en el Akron). Campeón: Chivas 35.1 %, Toluca 28.9 %, Cruz Azul 27.0 %, Monterrey 9.1 %. Acumulado (20 sellados):
   9 ganadores, 2 exactos, log-loss 1.064, seguras 7/20. Cierre manual (se borró `trig_01CZyeNFczsdoW8nhb7Bfb6n`).
   Pruebas 746/746 en Chromium y WebKit; V48.
+- 2026-12-04 07:30 UTC · Corrida diaria: `auto` ok (0 jugados, 0 sellos nuevos; campeón igual). V49, vivo/actual v222.
+  Despertares de las vueltas de semifinal ya programados (sáb 6-dic 02:40 UTC, dom 7-dic 01:47 UTC). actualidad.json del
+  1-dic (3 días): se repite el viernes/sábado si hace falta (regla: más de 4 días). Sin pendiente de mejora hoy.
