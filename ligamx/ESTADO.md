@@ -386,3 +386,7 @@ en la base quedaron aceptadas.
   Pruebas 746/746 en Chromium y WebKit; V46.
 - 2026-12-03 07:30 UTC · Corrida diaria: `auto` ok (0 jugados, 1 sello nuevo; campeón igual). V47, vivo/actual v213.
   Despertares de la ida S1 (Monterrey–Chivas, 04-dic 03:00 UTC) ya programados. Sin pendiente de mejora hoy.
+- 2026-12-04 05:25 UTC · Ida S1 en vivo (vivo/actual v214 a v221): **Monterrey 0-0 Chivas**. Sello (3-dic 07:22): pick
+  Monterrey 39.0 % (falló: empate 27.3 %), 1-1 (falló), segura falló (Monterrey anota). Serie: Chivas 75.8 % (le basta el
+  empate en el Akron). Campeón: Chivas 35.1 %, Toluca 28.9 %, Cruz Azul 27.0 %, Monterrey 9.1 %. Acumulado (20 sellados):
+  9 ganadores, 2 exactos, log-loss 1.064, seguras 7/20. Cierre manual (se borró `trig_01CZyeNFczsdoW8nhb7Bfb6n`).

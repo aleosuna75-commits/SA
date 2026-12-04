@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "protocolo": {
   "metrica": "log-loss 1X2 a 90 minutos",
   "walk_forward": "por bloques (cortes lunes y viernes 00:00 CDMX)",
@@ -81,13 +81,13 @@
     "error_calibracion": 0.017
    },
    "prueba_dia": {
-    "n": 499,
-    "logloss": 1.0236,
-    "ee_logloss": 0.0193,
-    "rps": 0.2113,
-    "brier": 0.6134,
-    "logv_marcador": -2.9851,
-    "acierto": 0.499
+    "n": 500,
+    "logloss": 1.0242,
+    "ee_logloss": 0.0192,
+    "rps": 0.2112,
+    "brier": 0.6137,
+    "logv_marcador": -2.9843,
+    "acierto": 0.498
    }
   }
  },
@@ -141,13 +141,13 @@
      "error_calibracion": 0.011
     },
     "prueba_dia": {
-     "n": 499,
-     "logloss": 1.0277,
-     "ee_logloss": 0.0205,
-     "rps": 0.2122,
-     "brier": 0.616,
-     "logv_marcador": -3.0017,
-     "acierto": 0.489
+     "n": 500,
+     "logloss": 1.0283,
+     "ee_logloss": 0.0204,
+     "rps": 0.212,
+     "brier": 0.6163,
+     "logv_marcador": -3.0009,
+     "acierto": 0.488
     }
    },
    "estado": "retador: fue el modelo de producción hasta 2026-11-10"
@@ -180,13 +180,13 @@
      "error_calibracion": 0.011
     },
     "prueba_dia": {
-     "n": 499,
-     "logloss": 1.0238,
+     "n": 500,
+     "logloss": 1.0243,
      "ee_logloss": 0.0184,
-     "rps": 0.2116,
-     "brier": 0.6135,
-     "logv_marcador": -2.9841,
-     "acierto": 0.505
+     "rps": 0.2115,
+     "brier": 0.6139,
+     "logv_marcador": -2.9832,
+     "acierto": 0.504
     }
    },
    "retador_menos_campeon": {
@@ -266,13 +266,13 @@
      "error_calibracion": 0.012
     },
     "prueba_dia": {
-     "n": 499,
-     "logloss": 1.0252,
+     "n": 500,
+     "logloss": 1.0258,
      "ee_logloss": 0.0172,
-     "rps": 0.2119,
-     "brier": 0.6143,
-     "logv_marcador": -3.0004,
-     "acierto": 0.489
+     "rps": 0.2117,
+     "brier": 0.6147,
+     "logv_marcador": -2.9995,
+     "acierto": 0.488
     }
    },
    "retador_menos_campeon": {
@@ -352,13 +352,13 @@
      "error_calibracion": 0.014
     },
     "prueba_dia": {
-     "n": 499,
-     "logloss": 1.0274,
-     "ee_logloss": 0.0176,
-     "rps": 0.2127,
-     "brier": 0.6157,
-     "logv_marcador": -3.0008,
-     "acierto": 0.481
+     "n": 500,
+     "logloss": 1.028,
+     "ee_logloss": 0.0175,
+     "rps": 0.2125,
+     "brier": 0.6161,
+     "logv_marcador": -3.0,
+     "acierto": 0.48
     }
    },
    "retador_menos_campeon": {
@@ -438,13 +438,13 @@
      "error_calibracion": 0.017
     },
     "prueba_dia": {
-     "n": 499,
-     "logloss": 1.0278,
-     "ee_logloss": 0.0158,
-     "rps": 0.2128,
-     "brier": 0.6161,
-     "logv_marcador": -2.9977,
-     "acierto": 0.483
+     "n": 500,
+     "logloss": 1.0284,
+     "ee_logloss": 0.0157,
+     "rps": 0.2127,
+     "brier": 0.6165,
+     "logv_marcador": -2.997,
+     "acierto": 0.482
     }
    },
    "retador_menos_campeon": {
@@ -810,47 +810,47 @@
   }
  ],
  "ultimo_ciclo": {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "produccion": "ensamble",
   "adoptado": null,
   "tabla": [
    {
     "modelo": "ensamble",
     "rol": "producción",
-    "n": 3480,
-    "logloss": 1.0251,
-    "logv_marcador": -2.8835
+    "n": 3481,
+    "logloss": 1.0252,
+    "logv_marcador": -2.8834
    },
    {
     "modelo": "ajuste",
     "rol": "retador",
-    "n": 3480,
+    "n": 3481,
     "logloss": 1.0233,
-    "logv_marcador": -2.8895,
+    "logv_marcador": -2.8894,
     "d_logloss_vs_produccion": -0.0019,
     "ee": 0.001,
-    "z": -1.9,
+    "z": -1.89,
     "d_ultimos_bloques": 0.0062,
     "cumple_regla": false
    },
    {
     "modelo": "elo",
     "rol": "retador",
-    "n": 3480,
-    "logloss": 1.0305,
-    "logv_marcador": -2.8921,
+    "n": 3481,
+    "logloss": 1.0306,
+    "logv_marcador": -2.892,
     "d_logloss_vs_produccion": 0.0053,
     "ee": 0.001,
     "z": 5.3,
-    "d_ultimos_bloques": 0.0011,
+    "d_ultimos_bloques": 0.001,
     "cumple_regla": false
    },
    {
     "modelo": "dc2",
     "rol": "retador",
-    "n": 3480,
-    "logloss": 1.0285,
-    "logv_marcador": -2.8938,
+    "n": 3481,
+    "logloss": 1.0286,
+    "logv_marcador": -2.8937,
     "d_logloss_vs_produccion": 0.0034,
     "ee": 0.0011,
     "z": 3.17,
@@ -860,29 +860,29 @@
    {
     "modelo": "dc",
     "rol": "retador",
-    "n": 3480,
-    "logloss": 1.0294,
-    "logv_marcador": -2.8943,
+    "n": 3481,
+    "logloss": 1.0295,
+    "logv_marcador": -2.8942,
     "d_logloss_vs_produccion": 0.0043,
     "ee": 0.0009,
-    "z": 4.55,
-    "d_ultimos_bloques": 0.006,
+    "z": 4.56,
+    "d_ultimos_bloques": 0.0059,
     "cumple_regla": false
    },
    {
     "modelo": "tiros",
     "rol": "retador",
-    "n": 3480,
-    "logloss": 1.0313,
-    "logv_marcador": -2.8929,
+    "n": 3481,
+    "logloss": 1.0314,
+    "logv_marcador": -2.8928,
     "d_logloss_vs_produccion": 0.0062,
     "ee": 0.0013,
     "z": 4.68,
-    "d_ultimos_bloques": 0.0093,
+    "d_ultimos_bloques": 0.0097,
     "cumple_regla": false
    }
   ],
-  "partidos_fuera_de_muestra": 3480,
+  "partidos_fuera_de_muestra": 3481,
   "ultimo_bloque": "2026-11-30"
  }
 }

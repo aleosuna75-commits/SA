@@ -74,13 +74,13 @@
    "error_calibracion": 0.017
   },
   "prueba_dia": {
-   "n": 499,
-   "logloss": 1.0236,
-   "ee_logloss": 0.0193,
-   "rps": 0.2113,
-   "brier": 0.6134,
-   "logv_marcador": -2.9851,
-   "acierto": 0.499
+   "n": 500,
+   "logloss": 1.0242,
+   "ee_logloss": 0.0192,
+   "rps": 0.2112,
+   "brier": 0.6137,
+   "logv_marcador": -2.9843,
+   "acierto": 0.498
   }
  },
  "pareadas_campeon_menos_referencia": {
@@ -124,8 +124,8 @@
   },
   "prueba": {
    "dc": {
-    "n": 499,
-    "d_logloss": -0.0038,
+    "n": 500,
+    "d_logloss": -0.0037,
     "ee": 0.0031,
     "ic95": [
      -0.0095,
@@ -183,10 +183,10 @@
  "api": "modelo.pronostico.Pronosticador",
  "modelo_anterior": "ajuste",
  "ultimo_ciclo": {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "produccion": "ensamble",
   "adoptado": null,
-  "partidos_fuera_de_muestra": 3480,
+  "partidos_fuera_de_muestra": 3481,
   "ultimo_bloque": "2026-11-30"
  }
 }

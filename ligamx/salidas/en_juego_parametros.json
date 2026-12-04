@@ -121,11 +121,11 @@
   0.00026
  ],
  "curva": {
-  "partidos": 1350,
+  "partidos": 1351,
   "goles": 3839,
   "torneos": 8,
   "desde": "2023-01-07",
-  "hasta": "2026-12-03",
+  "hasta": "2026-12-04",
   "parte_1t": 0.4003646783016411,
   "parte_agregado_1t": 0.05209690023443605,
   "parte_2t": 0.4704350091169575,
@@ -140,8 +140,8 @@
   "con_mas": 1.5189
  },
  "meta": {
-  "generado_utc": "2026-12-03T07:23:41Z",
-  "firma": "goles.csv:1405491:0f2e54dd0c1a80f4|tarjetas.csv:1343402:a6cc18f62b935499|partidos.csv:2899853:429afd4565186109|ensamble.parquet:397268:c1adfc6010cdb95d",
+  "generado_utc": "2026-12-04T05:17:04Z",
+  "firma": "goles.csv:1405491:0f2e54dd0c1a80f4|tarjetas.csv:1343680:89e118ba43794ec3|partidos.csv:2899990:53bff6784e195834|ensamble.parquet:397268:c1adfc6010cdb95d",
   "modelo_lambdas": "ensamble",
   "ventana_torneos": 8,
   "efectos": {
