@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T11:22:37Z",
+ "actualizado": "2026-12-04T14:40:36Z",
  "actual": "abudhabi2026",
  "gps": [
   {
@@ -356,7 +356,7 @@
      "fin_utc": "2026-12-04T14:00:00Z",
      "fecha_local": "Viernes 4 de diciembre",
      "hora_local": "5:00 PM",
-     "estado": "proximo"
+     "estado": "terminado"
     },
     {
      "clave": "fp3",
@@ -395,7 +395,8 @@
    "qualy_texto": "Sábado 5 de diciembre de 2026, 6:00 PM (hora local, UTC+4)",
    "carrera_texto": "Domingo 6 de diciembre de 2026, 5:00 PM (hora local, UTC+4)",
    "pasos": {
-    "post_fp1": "2026-12-04T11:32:55Z"
+    "post_fp1": "2026-12-04T11:32:55Z",
+    "pre_qualy": "2026-12-04T14:53:26Z"
    },
    "docs": {
     "gp": "gp/abudhabi2026",

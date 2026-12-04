@@ -35,6 +35,40 @@
     "carrera.json",
     "historial.json"
    ]
+  },
+  "pre_qualy": {
+   "hecho": "2026-12-04T14:53:26Z",
+   "corte": "2026-12-05T10:30:00Z",
+   "modelo": "Random Forest",
+   "top10": [
+    "NOR",
+    "VER",
+    "PIA",
+    "RUS",
+    "ANT",
+    "HAD",
+    "LEC",
+    "HAM",
+    "GAS",
+    "LAW"
+   ],
+   "top10_carrera": [
+    "NOR",
+    "VER",
+    "PIA",
+    "RUS",
+    "ANT",
+    "HAD",
+    "LEC",
+    "HAM",
+    "GAS",
+    "LAW"
+   ],
+   "archivos": [
+    "gp.json",
+    "carrera.json",
+    "historial.json"
+   ]
   }
  }
 }

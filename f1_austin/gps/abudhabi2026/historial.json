@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T11:32:55Z",
+ "actualizado": "2026-12-04T14:53:26Z",
  "fases": [
   {
    "fase": "FP1",
@@ -40,6 +40,154 @@
    "cambios": {
     "qualy": [],
     "carrera": []
+   }
+  },
+  {
+   "fase": "FP2",
+   "actualizado": "2026-12-04T14:53:26Z",
+   "qualy": {
+    "top10": [
+     "NOR",
+     "VER",
+     "PIA",
+     "RUS",
+     "ANT",
+     "HAD",
+     "LEC",
+     "HAM",
+     "GAS",
+     "LAW"
+    ],
+    "pole": "NOR",
+    "modelo": "Random Forest"
+   },
+   "carrera": {
+    "top10": [
+     "NOR",
+     "VER",
+     "PIA",
+     "RUS",
+     "ANT",
+     "HAD",
+     "LEC",
+     "HAM",
+     "GAS",
+     "LAW"
+    ],
+    "ganador": "NOR",
+    "preliminar": true,
+    "parrilla_fuente": "pronóstico de qualy (FP2)"
+   },
+   "cambios": {
+    "qualy": [
+     {
+      "acr": "NOR",
+      "de": 2,
+      "a": 1
+     },
+     {
+      "acr": "VER",
+      "de": 1,
+      "a": 2
+     },
+     {
+      "acr": "PIA",
+      "de": 4,
+      "a": 3
+     },
+     {
+      "acr": "RUS",
+      "de": 6,
+      "a": 4
+     },
+     {
+      "acr": "ANT",
+      "de": 3,
+      "a": 5
+     },
+     {
+      "acr": "HAD",
+      "de": 8,
+      "a": 6
+     },
+     {
+      "acr": "LEC",
+      "de": 5,
+      "a": 7
+     },
+     {
+      "acr": "HAM",
+      "de": 7,
+      "a": 8
+     },
+     {
+      "acr": "GAS",
+      "de": 11,
+      "a": 9
+     },
+     {
+      "acr": "LAW",
+      "de": 9,
+      "a": 10
+     },
+     {
+      "acr": "LIN",
+      "de": 10,
+      "a": 11
+     }
+    ],
+    "carrera": [
+     {
+      "acr": "NOR",
+      "de": 2,
+      "a": 1
+     },
+     {
+      "acr": "VER",
+      "de": 1,
+      "a": 2
+     },
+     {
+      "acr": "PIA",
+      "de": 4,
+      "a": 3
+     },
+     {
+      "acr": "RUS",
+      "de": 6,
+      "a": 4
+     },
+     {
+      "acr": "ANT",
+      "de": 3,
+      "a": 5
+     },
+     {
+      "acr": "HAD",
+      "de": 8,
+      "a": 6
+     },
+     {
+      "acr": "LEC",
+      "de": 5,
+      "a": 7
+     },
+     {
+      "acr": "HAM",
+      "de": 7,
+      "a": 8
+     },
+     {
+      "acr": "GAS",
+      "de": 10,
+      "a": 9
+     },
+     {
+      "acr": "LAW",
+      "de": 9,
+      "a": 10
+     }
+    ]
    }
   }
  ]
