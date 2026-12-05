@@ -48,14 +48,7 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-**5-dic-2026 07:25 UTC: bajas para las vueltas de semifinales** (continuidad `trig_011daxVc81g1dWPVNtuVKMCi` ACTIVADA).
-  1. [x] Corrida diaria `auto` ok → se publica junto con el paso 3.
-  2. [x] Workflow `notas/workflows/15_bajas_semifinales_vuelta.js` (0.51 M de tokens) (corrida `wf_0a01bc89-daa`; si se perdió, relanzarlo
-     con `resumeFromRunId` y los args de scratchpad/args_bajas_vuelta.json o rehacerlos desde config/actualidad.json).
-  3. [ ] Unir en `config/actualidad.json` (viajeros de Toluca a Qatar como tipo «otro»; suspendidos que el sistema
-     deduce, en la nota), `python3 -m produccion.exportar`, `python3 web/construir.py`, pytest + página Chromium/WebKit,
-     publicar, vivo/actual, commit. Antes de las 02:40 UTC del 6-dic (armar de la vuelta S2).
-  4. [ ] «Nada pendiente» y desactivar la continuidad.
+Nada pendiente (5-dic-2026, 08:00 UTC). Tarea de continuidad desactivada.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
@@ -401,3 +394,11 @@ en la base quedaron aceptadas.
 - 2026-12-04 07:30 UTC · Corrida diaria: `auto` ok (0 jugados, 0 sellos nuevos; campeón igual). V49, vivo/actual v222.
   Despertares de las vueltas de semifinal ya programados (sáb 6-dic 02:40 UTC, dom 7-dic 01:47 UTC). actualidad.json del
   1-dic (3 días): se repite el viernes/sábado si hace falta (regla: más de 4 días). Sin pendiente de mejora hoy.
+- 2026-12-05 08:00 UTC · Corrida diaria + bajas de las vueltas de semifinales (workflow 15, `wf_0a01bc89-daa`, 0.51 M).
+  Toluca: 9 jugadores viajaron a Doha el 3-dic para la Copa Intercontinental (Paulinho, Alexis Vega, Helinho, Luan
+  García, Santiago Simón, Nicolás Castro, Edgar López y los porteros Luis García y Ronaldo Beltrán; 7 titulares de la
+  ida) → tipo «otro»; se quedan Gallardo, Pereira, Romero, Bruno Méndez y Erick Gutiérrez; Marcel Ruiz lesión larga.
+  Cruz Azul: Amaury García casi descartado + los tres largos. Monterrey: Andrada, Guzmán y Aguirre fuera; dudas Pineda,
+  Cuypers, Rossi y De la Rosa. Chivas: Bryan González duda. Sin suspendidos. El modelo NO usa las bajas: para la vuelta
+  da Cruz Azul 47.9 % y el mercado (DraftKings) 58.3 %, que sí refleja a los viajeros de Toluca. pytest 150/150 y página
+  746/746; V50; vivo/actual v223.

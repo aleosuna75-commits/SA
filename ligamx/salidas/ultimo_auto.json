@@ -155,7 +155,8 @@
   }
  },
  "huella": "ce6c85bc82b4c7a5f1c981710de5ce05",
- "publicar": true,
- "huella_publicada": "803fba1a2b79703d22e4398dad91c6fe",
- "segundos": 67.0
+ "publicar": false,
+ "huella_publicada": "ce6c85bc82b4c7a5f1c981710de5ce05",
+ "segundos": 67.0,
+ "publicado_utc": "2026-12-05T07:43:51Z"
 }
