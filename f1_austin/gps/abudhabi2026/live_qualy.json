@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T14:32:53.474Z",
+ "actualizado": "2026-12-05T14:33:04.910Z",
  "estado": "bandera_roja",
  "segmento": 2,
  "reloj": "08:57",
@@ -55,7 +55,7 @@
    "q2": "1:24.648",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+0.070",
    "neumatico": "SOFT"
@@ -83,7 +83,7 @@
    "q2": "1:25.548",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+0.970",
    "neumatico": "SOFT"
@@ -331,16 +331,6 @@
  "mensajes": [
   {
    "utc": "2026-12-05T14:31:04",
-   "texto": "RED FLAG",
-   "bandera": "RED"
-  },
-  {
-   "utc": "2026-12-05T14:31:04",
-   "texto": "CLEAR IN TRACK SECTOR 21",
-   "bandera": "CLEAR"
-  },
-  {
-   "utc": "2026-12-05T14:31:04",
    "texto": "CLEAR IN TRACK SECTOR 22",
    "bandera": "CLEAR"
   },
@@ -348,13 +338,23 @@
    "utc": "2026-12-05T14:32:27",
    "texto": "CAR 27 (HUL) TIME 1:25.196 DELETED - TRACK LIMITS AT TURN 16 LAP 9 18:30:43",
    "bandera": null
+  },
+  {
+   "utc": "2026-12-05T14:32:53",
+   "texto": "MARSHALS ON TRACK AT TURN 10",
+   "bandera": null
+  },
+  {
+   "utc": "2026-12-05T14:32:57",
+   "texto": "CAR 27 (HUL) LAP DELETED - TRACK LIMITS AT TURN 16 (NEXT LAP PIT)",
+   "bandera": null
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-12-05T14:32:53.474Z",
-  "mensajes": 6787,
+  "ultimo_dato": "2026-12-05T14:33:03.909Z",
+  "mensajes": 6801,
   "errores": 0,
   "version": "1.1"
  }

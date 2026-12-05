@@ -6790,3 +6790,19 @@
 {"t": 1796481173.474129, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-12-05T14:32:51.152Z"]}}
 {"t": 1796481173.903719, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"87": {"Sectors": {"2": {"Segments": {"7": {"Status": 2048}}}}}}}, "2026-12-05T14:32:51.604Z"]}}
 {"t": 1796481174.934883, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"17": {"Utc": "2026-12-05T14:32:53", "Category": "Other", "Message": "MARSHALS ON TRACK AT TURN 10"}}}, "2026-12-05T14:32:52.84Z"]}}
+{"t": 1796481176.408161, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"4": {"Status": 2048}}}}}}}, "2026-12-05T14:32:54.319Z"]}}
+{"t": 1796481178.1353624, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"4": {"Status": 2048}}}}}}}, "2026-12-05T14:32:55.835Z"]}}
+{"t": 1796481178.5611677, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"Sectors": {"2": {"Segments": {"7": {"Status": 2048}}}}}}}, "2026-12-05T14:32:56.194Z"]}}
+{"t": 1796481178.9974713, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"87": {"Sectors": {"2": {"Segments": {"9": {"Status": 2064}}}}}}}, "2026-12-05T14:32:56.773Z"]}}
+{"t": 1796481178.9982893, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"87": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-12-05T14:32:56.773Z"]}}
+{"t": 1796481178.9983919, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"87": {"InPit": true, "Status": 80}}}, "2026-12-05T14:32:56.773Z"]}}
+{"t": 1796481179.483434, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"18": {"Utc": "2026-12-05T14:32:57", "Category": "Other", "Message": "CAR 27 (HUL) LAP DELETED - TRACK LIMITS AT TURN 16 (NEXT LAP PIT)"}}}, "2026-12-05T14:32:57.205Z"]}}
+{"t": 1796481181.0937114, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"5": {"Status": 2048}}}}}}}, "2026-12-05T14:32:58.786Z"]}}
+{"t": 1796481182.443553, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"5": {"Status": 2048}}}}}}}, "2026-12-05T14:33:00.154Z"]}}
+{"t": 1796481183.7689192, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"Sectors": {"2": {"Segments": {"9": {"Status": 2064}}}}}}}, "2026-12-05T14:33:01.67Z"]}}
+{"t": 1796481183.7811007, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-12-05T14:33:01.67Z"]}}
+{"t": 1796481183.909046, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"16": {"InPit": true, "Status": 80}}}, "2026-12-05T14:33:01.748Z"]}}
+{"t": 1796481185.0635695, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:33:04.7776189Z", "_kf": true}, "2026-12-05T14:33:02.5710238Z"]}}
+{"t": 1796481186.27394, "m": {"type": 6}}
+{"t": 1796481186.3878171, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-12-05T14:33:04.287Z"]}}
+{"t": 1796481188.3699555, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-12-05T14:33:06.279Z"]}}
