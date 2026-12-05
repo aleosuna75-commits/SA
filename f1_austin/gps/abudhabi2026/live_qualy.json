@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-05T14:33:04.910Z",
- "estado": "bandera_roja",
+ "actualizado": "2026-12-05T14:35:06.105Z",
+ "estado": "en_vivo",
  "segmento": 2,
  "reloj": "08:57",
  "pilotos": [
@@ -13,7 +13,7 @@
    "q2": "1:24.578",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": null,
    "neumatico": "SOFT"
@@ -69,7 +69,7 @@
    "q2": "1:24.713",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+0.135",
    "neumatico": "SOFT"
@@ -181,7 +181,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 8,
    "dif": null,
    "neumatico": "SOFT"
@@ -314,47 +314,47 @@
   }
  ],
  "fuente": "F1 Live Timing",
- "detalle": "Bandera roja en Q2",
+ "detalle": "Q2 en curso",
  "sesion": {
   "key": 11432,
   "nombre": "Qualifying",
   "tipo": "Qualifying",
   "gp": "Abu Dhabi Grand Prix",
   "meeting_key": 1302,
-  "estado_feed": "Aborted"
+  "estado_feed": "Inactive"
  },
  "pista": {
-  "estado": "5",
-  "mensaje": "Red"
+  "estado": "1",
+  "mensaje": "AllClear"
  },
  "corte": "1:30.462",
  "mensajes": [
   {
-   "utc": "2026-12-05T14:31:04",
+   "utc": "2026-12-05T14:33:17",
+   "texto": "YELLOW IN TRACK SECTOR 21",
+   "bandera": "YELLOW"
+  },
+  {
+   "utc": "2026-12-05T14:34:15",
+   "texto": "Q2 WILL RESUME AT 18:38",
+   "bandera": null
+  },
+  {
+   "utc": "2026-12-05T14:34:23",
    "texto": "CLEAR IN TRACK SECTOR 22",
    "bandera": "CLEAR"
   },
   {
-   "utc": "2026-12-05T14:32:27",
-   "texto": "CAR 27 (HUL) TIME 1:25.196 DELETED - TRACK LIMITS AT TURN 16 LAP 9 18:30:43",
-   "bandera": null
-  },
-  {
-   "utc": "2026-12-05T14:32:53",
-   "texto": "MARSHALS ON TRACK AT TURN 10",
-   "bandera": null
-  },
-  {
-   "utc": "2026-12-05T14:32:57",
-   "texto": "CAR 27 (HUL) LAP DELETED - TRACK LIMITS AT TURN 16 (NEXT LAP PIT)",
-   "bandera": null
+   "utc": "2026-12-05T14:34:23",
+   "texto": "CLEAR IN TRACK SECTOR 21",
+   "bandera": "CLEAR"
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-12-05T14:33:03.909Z",
-  "mensajes": 6801,
+  "ultimo_dato": "2026-12-05T14:35:05.103Z",
+  "mensajes": 6843,
   "errores": 0,
   "version": "1.1"
  }

@@ -6806,3 +6806,41 @@
 {"t": 1796481186.27394, "m": {"type": 6}}
 {"t": 1796481186.3878171, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-12-05T14:33:04.287Z"]}}
 {"t": 1796481188.3699555, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-12-05T14:33:06.279Z"]}}
+{"t": 1796481191.5039318, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"7": {"Status": 2048}}}}}}}, "2026-12-05T14:33:09.222Z"]}}
+{"t": 1796481193.1237924, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"7": {"Status": 2048}}}}}}}, "2026-12-05T14:33:10.786Z"]}}
+{"t": 1796481196.5405653, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"19": {"Utc": "2026-12-05T14:33:14", "Category": "Flag", "Flag": "CLEAR", "Scope": "Track", "Message": "TRACK CLEAR"}}}, "2026-12-05T14:33:14.32Z"]}}
+{"t": 1796481196.5409634, "m": {"type": 1, "target": "feed", "arguments": ["TrackStatus", {"Status": "1", "Message": "AllClear", "_kf": true}, "2026-12-05T14:33:14.405Z"]}}
+{"t": 1796481196.543031, "m": {"type": 1, "target": "feed", "arguments": ["SessionData", {"StatusSeries": {"8": {"Utc": "2026-12-05T14:33:14.405Z", "TrackStatus": "AllClear"}}}, "2026-12-05T14:33:14.405Z"]}}
+{"t": 1796481197.1663191, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"9": {"Status": 2064}}}}}}}, "2026-12-05T14:33:14.951Z"]}}
+{"t": 1796481197.169714, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-12-05T14:33:15.069Z"]}}
+{"t": 1796481197.4546027, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"44": {"InPit": true, "Status": 80}}}, "2026-12-05T14:33:15.14Z"]}}
+{"t": 1796481199.1081626, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"9": {"Status": 2064}}}}}}}, "2026-12-05T14:33:16.805Z"]}}
+{"t": 1796481199.1087213, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-12-05T14:33:16.805Z"]}}
+{"t": 1796481199.108786, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"41": {"InPit": true, "Status": 80}}}, "2026-12-05T14:33:16.893Z"]}}
+{"t": 1796481199.4930453, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"20": {"Utc": "2026-12-05T14:33:17", "Category": "Flag", "Flag": "DOUBLE YELLOW", "Scope": "Sector", "Sector": 22, "Message": "DOUBLE YELLOW IN TRACK SECTOR 22"}}}, "2026-12-05T14:33:17.378Z"]}}
+{"t": 1796481199.493449, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"21": {"Utc": "2026-12-05T14:33:17", "Category": "Flag", "Flag": "YELLOW", "Scope": "Sector", "Sector": 21, "Message": "YELLOW IN TRACK SECTOR 21"}}}, "2026-12-05T14:33:17.389Z"]}}
+{"t": 1796481199.5152807, "m": {"type": 1, "target": "feed", "arguments": ["TrackStatus", {"Status": "2", "Message": "Yellow", "_kf": true}, "2026-12-05T14:33:17.435Z"]}}
+{"t": 1796481199.733578, "m": {"type": 1, "target": "feed", "arguments": ["SessionData", {"StatusSeries": {"9": {"Utc": "2026-12-05T14:33:17.435Z", "TrackStatus": "Yellow"}}}, "2026-12-05T14:33:17.435Z"]}}
+{"t": 1796481199.8650157, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:33:19.7894869Z", "_kf": true}, "2026-12-05T14:33:17.652Z"]}}
+{"t": 1796481201.2525396, "m": {"type": 6}}
+{"t": 1796481214.876678, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:33:34.803793Z", "_kf": true}, "2026-12-05T14:33:32.7514494Z"]}}
+{"t": 1796481217.250421, "m": {"type": 6}}
+{"t": 1796481230.0842676, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:33:49.8047167Z", "_kf": true}, "2026-12-05T14:33:47.7511754Z"]}}
+{"t": 1796481232.2492275, "m": {"type": 6}}
+{"t": 1796481244.8803391, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:34:04.807891Z", "_kf": true}, "2026-12-05T14:34:02.6061663Z"]}}
+{"t": 1796481248.255195, "m": {"type": 6}}
+{"t": 1796481257.001237, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"22": {"Utc": "2026-12-05T14:34:15", "Category": "Other", "Message": "Q2 WILL RESUME AT 18:38"}}}, "2026-12-05T14:34:14.921Z"]}}
+{"t": 1796481259.8877296, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:34:19.812229Z", "_kf": true}, "2026-12-05T14:34:17.4859596Z"]}}
+{"t": 1796481264.2471383, "m": {"type": 6}}
+{"t": 1796481265.0552838, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"23": {"Utc": "2026-12-05T14:34:23", "Category": "Flag", "Flag": "CLEAR", "Scope": "Sector", "Sector": 22, "Message": "CLEAR IN TRACK SECTOR 22"}}}, "2026-12-05T14:34:22.842Z"]}}
+{"t": 1796481265.0583723, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"24": {"Utc": "2026-12-05T14:34:23", "Category": "Flag", "Flag": "CLEAR", "Scope": "Sector", "Sector": 21, "Message": "CLEAR IN TRACK SECTOR 21"}}}, "2026-12-05T14:34:22.951Z"]}}
+{"t": 1796481265.1698, "m": {"type": 1, "target": "feed", "arguments": ["TrackStatus", {"Status": "1", "Message": "AllClear", "_kf": true}, "2026-12-05T14:34:23.069Z"]}}
+{"t": 1796481265.384245, "m": {"type": 1, "target": "feed", "arguments": ["SessionData", {"StatusSeries": {"10": {"Utc": "2026-12-05T14:34:23.069Z", "TrackStatus": "AllClear"}}}, "2026-12-05T14:34:23.069Z"]}}
+{"t": 1796481275.123981, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:34:34.8180546Z", "_kf": true}, "2026-12-05T14:34:32.7257008Z"]}}
+{"t": 1796481279.2644472, "m": {"type": 6}}
+{"t": 1796481289.9146495, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:34:49.8292415Z", "_kf": true}, "2026-12-05T14:34:47.5911053Z"]}}
+{"t": 1796481295.2577004, "m": {"type": 6}}
+{"t": 1796481303.6582358, "m": {"type": 1, "target": "feed", "arguments": ["SessionStatus", {"Status": "Inactive", "Started": "Started", "_kf": true}, "2026-12-05T14:35:01.587Z"]}}
+{"t": 1796481303.8847547, "m": {"type": 1, "target": "feed", "arguments": ["SessionData", {"StatusSeries": {"11": {"Utc": "2026-12-05T14:35:01.587Z", "SessionStatus": "Inactive"}}}, "2026-12-05T14:35:01.587Z"]}}
+{"t": 1796481304.0127125, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"5": {"InPit": true, "Stopped": false, "Status": 80, "Sectors": {"2": {"Stopped": false, "Value": "34.677"}}}}}, "2026-12-05T14:35:01.921Z"]}}
+{"t": 1796481305.103961, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:35:04.8308785Z", "_kf": true}, "2026-12-05T14:35:02.6308254Z"]}}
