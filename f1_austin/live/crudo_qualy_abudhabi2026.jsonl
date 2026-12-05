@@ -7,3 +7,103 @@
 {"t": 1796478543.5140903, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:49:03.4586191Z", "_kf": true}, "2026-12-05T13:49:01.179Z"]}}
 {"t": 1796478557.7906852, "m": {"type": 6}}
 {"t": 1796478558.5335896, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:49:18.4709554Z", "_kf": true}, "2026-12-05T13:49:16.2757684Z"]}}
+{"t": 1796478572.7909513, "m": {"type": 6}}
+{"t": 1796478573.5456142, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:49:33.484694Z", "_kf": true}, "2026-12-05T13:49:31.4365197Z"]}}
+{"t": 1796478587.790702, "m": {"type": 6}}
+{"t": 1796478588.5488422, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:49:48.4883087Z", "_kf": true}, "2026-12-05T13:49:46.236Z"]}}
+{"t": 1796478602.790472, "m": {"type": 6}}
+{"t": 1796478603.5599456, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:50:03.4926812Z", "_kf": true}, "2026-12-05T13:50:01.3160903Z"]}}
+{"t": 1796478618.5615015, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:50:18.5012443Z", "_kf": true}, "2026-12-05T13:50:16.3568597Z"]}}
+{"t": 1796478618.7906983, "m": {"type": 6}}
+{"t": 1796478633.5767713, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:50:33.5126991Z", "_kf": true}, "2026-12-05T13:50:31.3166415Z"]}}
+{"t": 1796478634.7915764, "m": {"type": 6}}
+{"t": 1796478648.5730665, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:50:48.5174604Z", "_kf": true}, "2026-12-05T13:50:46.3564111Z"]}}
+{"t": 1796478649.7889655, "m": {"type": 6}}
+{"t": 1796478663.58742, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:51:03.5306056Z", "_kf": true}, "2026-12-05T13:51:01.296Z"]}}
+{"t": 1796478665.790183, "m": {"type": 6}}
+{"t": 1796478678.5871267, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:51:18.5311023Z", "_kf": true}, "2026-12-05T13:51:16.377Z"]}}
+{"t": 1796478680.7877913, "m": {"type": 6}}
+{"t": 1796478693.6002681, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:51:33.546104Z", "_kf": true}, "2026-12-05T13:51:31.4420268Z"]}}
+{"t": 1796478695.7877333, "m": {"type": 6}}
+{"t": 1796478708.6149373, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:51:48.556218Z", "_kf": true}, "2026-12-05T13:51:46.3965087Z"]}}
+{"t": 1796478711.7889273, "m": {"type": 6}}
+{"t": 1796478723.6272554, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:52:03.5638683Z", "_kf": true}, "2026-12-05T13:52:01.502461Z"]}}
+{"t": 1796478726.789796, "m": {"type": 6}}
+{"t": 1796478738.6689827, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:52:18.5787524Z", "_kf": true}, "2026-12-05T13:52:16.39Z"]}}
+{"t": 1796478742.7875204, "m": {"type": 6}}
+{"t": 1796478753.636503, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:52:33.5815035Z", "_kf": true}, "2026-12-05T13:52:31.436Z"]}}
+{"t": 1796478757.7894514, "m": {"type": 6}}
+{"t": 1796478768.6391168, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:52:48.5837031Z", "_kf": true}, "2026-12-05T13:52:46.37Z"]}}
+{"t": 1796478773.8094652, "m": {"type": 6}}
+{"t": 1796478783.6609936, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:53:03.5990732Z", "_kf": true}, "2026-12-05T13:53:01.417Z"]}}
+{"t": 1796478789.790789, "m": {"type": 6}}
+{"t": 1796478798.6686697, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:53:18.6084806Z", "_kf": true}, "2026-12-05T13:53:16.478Z"]}}
+{"t": 1796478804.789018, "m": {"type": 6}}
+{"t": 1796478813.6745253, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:53:33.6130704Z", "_kf": true}, "2026-12-05T13:53:31.527Z"]}}
+{"t": 1796478819.7895606, "m": {"type": 6}}
+{"t": 1796478828.69246, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:53:48.6317336Z", "_kf": true}, "2026-12-05T13:53:46.562Z"]}}
+{"t": 1796478835.7875457, "m": {"type": 6}}
+{"t": 1796478843.7318842, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:54:03.646156Z", "_kf": true}, "2026-12-05T13:54:01.5022362Z"]}}
+{"t": 1796478851.7903326, "m": {"type": 6}}
+{"t": 1796478858.716961, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:54:18.6589917Z", "_kf": true}, "2026-12-05T13:54:16.611Z"]}}
+{"t": 1796478867.7867959, "m": {"type": 6}}
+{"t": 1796478873.7297137, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:54:33.6741198Z", "_kf": true}, "2026-12-05T13:54:31.526Z"]}}
+{"t": 1796478882.7880585, "m": {"type": 6}}
+{"t": 1796478888.7404108, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:54:48.6817915Z", "_kf": true}, "2026-12-05T13:54:46.639Z"]}}
+{"t": 1796478897.789736, "m": {"type": 6}}
+{"t": 1796478903.7509441, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:55:03.6973802Z", "_kf": true}, "2026-12-05T13:55:01.6620991Z"]}}
+{"t": 1796478913.7864156, "m": {"type": 6}}
+{"t": 1796478918.757049, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:55:18.7024011Z", "_kf": true}, "2026-12-05T13:55:16.543Z"]}}
+{"t": 1796478928.7886453, "m": {"type": 6}}
+{"t": 1796478933.7717602, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:55:33.7086809Z", "_kf": true}, "2026-12-05T13:55:31.621Z"]}}
+{"t": 1796478944.789704, "m": {"type": 6}}
+{"t": 1796478948.779632, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:55:48.7234701Z", "_kf": true}, "2026-12-05T13:55:46.67Z"]}}
+{"t": 1796478960.7866123, "m": {"type": 6}}
+{"t": 1796478963.792352, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:56:03.7324814Z", "_kf": true}, "2026-12-05T13:56:01.623Z"]}}
+{"t": 1796478975.788384, "m": {"type": 6}}
+{"t": 1796478978.804583, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:56:18.738208Z", "_kf": true}, "2026-12-05T13:56:16.637Z"]}}
+{"t": 1796478991.7876027, "m": {"type": 6}}
+{"t": 1796478993.805943, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:56:33.7420031Z", "_kf": true}, "2026-12-05T13:56:31.691Z"]}}
+{"t": 1796479007.789147, "m": {"type": 6}}
+{"t": 1796479008.8279915, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:56:48.7568659Z", "_kf": true}, "2026-12-05T13:56:46.707Z"]}}
+{"t": 1796479023.786102, "m": {"type": 6}}
+{"t": 1796479023.8131485, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:57:03.7588929Z", "_kf": true}, "2026-12-05T13:57:01.728Z"]}}
+{"t": 1796479038.788048, "m": {"type": 6}}
+{"t": 1796479038.8184707, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:57:18.7591158Z", "_kf": true}, "2026-12-05T13:57:16.725Z"]}}
+{"t": 1796479053.819073, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:57:33.7616297Z", "_kf": true}, "2026-12-05T13:57:31.5582758Z"]}}
+{"t": 1796479054.7964823, "m": {"type": 6}}
+{"t": 1796479068.8325753, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:57:48.7763518Z", "_kf": true}, "2026-12-05T13:57:46.4420732Z"]}}
+{"t": 1796479069.7960267, "m": {"type": 6}}
+{"t": 1796479083.8479235, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:58:03.7915006Z", "_kf": true}, "2026-12-05T13:58:01.779Z"]}}
+{"t": 1796479085.8054957, "m": {"type": 6}}
+{"t": 1796479098.8642988, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:58:18.7941488Z", "_kf": true}, "2026-12-05T13:58:16.783Z"]}}
+{"t": 1796479100.7979655, "m": {"type": 6}}
+{"t": 1796479113.87232, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:58:33.807976Z", "_kf": true}, "2026-12-05T13:58:31.751Z"]}}
+{"t": 1796479116.7973397, "m": {"type": 6}}
+{"t": 1796479128.8849907, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:58:48.8229918Z", "_kf": true}, "2026-12-05T13:58:46.5981353Z"]}}
+{"t": 1796479131.7957947, "m": {"type": 6}}
+{"t": 1796479143.906791, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:59:03.8378795Z", "_kf": true}, "2026-12-05T13:59:01.829Z"]}}
+{"t": 1796479147.7981288, "m": {"type": 6}}
+{"t": 1796479158.9127843, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:59:18.8513719Z", "_kf": true}, "2026-12-05T13:59:16.837Z"]}}
+{"t": 1796479162.797109, "m": {"type": 6}}
+{"t": 1796479173.92264, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:59:33.8606154Z", "_kf": true}, "2026-12-05T13:59:31.813Z"]}}
+{"t": 1796479178.7970588, "m": {"type": 6}}
+{"t": 1796479188.9323692, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T13:59:48.8652576Z", "_kf": true}, "2026-12-05T13:59:46.834Z"]}}
+{"t": 1796479194.7999597, "m": {"type": 6}}
+{"t": 1796479202.2269893, "m": {"type": 1, "target": "feed", "arguments": ["SessionStatus", {"Status": "Started", "Started": "Started", "_kf": true}, "2026-12-05T14:00:00.112Z"]}}
+{"t": 1796479202.2274923, "m": {"type": 1, "target": "feed", "arguments": ["SessionInfo", {"Meeting": {"Key": 1302, "Name": "Abu Dhabi Grand Prix", "OfficialName": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026", "Location": "Yas Marina", "Number": 23, "Country": {"Key": 21, "Code": "UAE", "Name": "United Arab Emirates"}, "Circuit": {"Key": 70, "ShortName": "Yas Marina Circuit"}}, "SessionStatus": "Started", "ArchiveStatus": {"Status": "Generating"}, "Key": 11432, "Type": "Qualifying", "Name": "Qualifying", "StartDate": "2026-12-05T18:00:00", "EndDate": "2026-12-05T19:00:00", "GmtOffset": "04:00:00", "Path": "2026/2026-12-06_Abu_Dhabi_Grand_Prix/2026-12-05_Qualifying/", "_kf": true}, "2026-12-05T14:00:00.112Z"]}}
+{"t": 1796479202.2276413, "m": {"type": 1, "target": "feed", "arguments": ["SessionData", {"StatusSeries": {"1": {"Utc": "2026-12-05T14:00:00.112Z", "SessionStatus": "Started"}}}, "2026-12-05T14:00:00.112Z"]}}
+{"t": 1796479202.3974452, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": [{"Utc": "2026-12-05T14:00:00", "Category": "Flag", "Flag": "GREEN", "Scope": "Track", "Message": "GREEN LIGHT - PIT EXIT OPEN"}], "_kf": true}, "2026-12-05T14:00:00.328Z"]}}
+{"t": 1796479203.0961094, "m": {"type": 1, "target": "feed", "arguments": ["ExtrapolatedClock", {"Utc": "2026-12-05T14:00:01.004Z", "Remaining": "00:17:59", "Extrapolating": true}, "2026-12-05T14:00:01.004Z"]}}
+{"t": 1796479203.9206307, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:00:03.8653444Z", "_kf": true}, "2026-12-05T14:00:01.6025451Z"]}}
+{"t": 1796479204.5486896, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"77": {"Status": 784}}}, "2026-12-05T14:00:02.48Z"]}}
+{"t": 1796479204.6359396, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"77": {"InPit": false, "PitOut": true, "Status": 800, "NumberOfLaps": 1}}}, "2026-12-05T14:00:02.551Z"]}}
+{"t": 1796479207.9391284, "m": {"type": 1, "target": "feed", "arguments": ["TimingAppData", {"Lines": {"77": {"Stints": {"0": {"LapFlags": 0, "Compound": "UNKNOWN", "New": "false", "TyresNotChanged": "0", "TotalLaps": 0, "StartLaps": 0}}}}}, "2026-12-05T14:00:05.856Z"]}}
+{"t": 1796479208.4525492, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"InPit": false, "PitOut": true, "Status": 288, "NumberOfLaps": 1}}}, "2026-12-05T14:00:06.325Z"]}}
+{"t": 1796479208.664332, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Status": 800}}}, "2026-12-05T14:00:06.325Z"]}}
+{"t": 1796479209.8002632, "m": {"type": 6}}
+{"t": 1796479211.2646747, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"51": {"InPit": false, "PitOut": true, "Status": 288, "NumberOfLaps": 1}}}, "2026-12-05T14:00:09.18Z"]}}
+{"t": 1796479211.490168, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"51": {"Status": 800}}}, "2026-12-05T14:00:09.193Z"]}}
+{"t": 1796479212.9536371, "m": {"type": 1, "target": "feed", "arguments": ["TimingAppData", {"Lines": {"11": {"Stints": {"0": {"LapFlags": 0, "Compound": "SOFT", "New": "true", "TyresNotChanged": "0", "TotalLaps": 0, "StartLaps": 0}}}, "51": {"Stints": {"0": {"LapFlags": 0, "Compound": "SOFT", "New": "true", "TyresNotChanged": "0", "TotalLaps": 0, "StartLaps": 0}}}, "77": {"Stints": {"0": {"Compound": "SOFT", "New": "true"}}}}}, "2026-12-05T14:00:10.866Z"]}}
+{"t": 1796479215.1016917, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"14": {"Status": 784}}}, "2026-12-05T14:00:13.034Z"]}}
+{"t": 1796479215.2846062, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"14": {"InPit": false, "PitOut": true, "Status": 800, "NumberOfLaps": 1}}}, "2026-12-05T14:00:13.214Z"]}}
