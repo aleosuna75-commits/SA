@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T13:48:51.510Z",
+ "actualizado": "2026-12-05T13:49:11.527Z",
  "estado": "pendiente",
  "segmento": 0,
  "reloj": null,
@@ -332,8 +332,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-12-05T13:48:48.504Z",
-  "mensajes": 4,
+  "ultimo_dato": "2026-12-05T13:49:03.514Z",
+  "mensajes": 6,
   "errores": 0,
   "version": "1.1"
  }
