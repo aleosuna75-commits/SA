@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T14:55:06.716Z",
+ "actualizado": "2026-12-05T14:55:27.531Z",
  "estado": "en_vivo",
  "segmento": 3,
- "reloj": "11:54",
+ "reloj": "11:33",
  "pilotos": [
   {
    "acr": "HAD",
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-12-05T14:55:05.714Z",
-  "mensajes": 9336,
+  "ultimo_dato": "2026-12-05T14:55:20.519Z",
+  "mensajes": 9338,
   "errores": 0,
   "version": "1.1"
  }
