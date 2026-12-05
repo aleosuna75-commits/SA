@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T14:55:27.531Z",
+ "actualizado": "2026-12-05T14:57:48.887Z",
  "estado": "en_vivo",
  "segmento": 3,
- "reloj": "11:33",
+ "reloj": "09:12",
  "pilotos": [
   {
    "acr": "HAD",
@@ -13,8 +13,8 @@
    "q2": "1:24.110",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 9,
+   "en_pits": false,
+   "vueltas": 10,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -27,8 +27,8 @@
    "q2": "1:24.171",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 9,
+   "en_pits": false,
+   "vueltas": 10,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -41,8 +41,8 @@
    "q2": "1:24.360",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 11,
+   "en_pits": false,
+   "vueltas": 12,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -55,8 +55,8 @@
    "q2": "1:24.495",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 14,
+   "en_pits": false,
+   "vueltas": 15,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -69,8 +69,8 @@
    "q2": "1:24.534",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 14,
+   "en_pits": false,
+   "vueltas": 15,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -83,8 +83,8 @@
    "q2": "1:24.578",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 9,
+   "en_pits": false,
+   "vueltas": 10,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -97,8 +97,8 @@
    "q2": "1:24.648",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 12,
+   "en_pits": false,
+   "vueltas": 13,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -111,8 +111,8 @@
    "q2": "1:24.692",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 14,
+   "en_pits": false,
+   "vueltas": 15,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -125,8 +125,8 @@
    "q2": "1:24.713",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 12,
+   "en_pits": false,
+   "vueltas": 13,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -139,8 +139,8 @@
    "q2": "1:25.053",
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 11,
+   "en_pits": false,
+   "vueltas": 12,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-12-05T14:55:20.519Z",
-  "mensajes": 9338,
+  "ultimo_dato": "2026-12-05T14:57:48.887Z",
+  "mensajes": 9541,
   "errores": 0,
   "version": "1.1"
  }
