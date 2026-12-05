@@ -107,3 +107,21 @@
 {"t": 1796479212.9536371, "m": {"type": 1, "target": "feed", "arguments": ["TimingAppData", {"Lines": {"11": {"Stints": {"0": {"LapFlags": 0, "Compound": "SOFT", "New": "true", "TyresNotChanged": "0", "TotalLaps": 0, "StartLaps": 0}}}, "51": {"Stints": {"0": {"LapFlags": 0, "Compound": "SOFT", "New": "true", "TyresNotChanged": "0", "TotalLaps": 0, "StartLaps": 0}}}, "77": {"Stints": {"0": {"Compound": "SOFT", "New": "true"}}}}}, "2026-12-05T14:00:10.866Z"]}}
 {"t": 1796479215.1016917, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"14": {"Status": 784}}}, "2026-12-05T14:00:13.034Z"]}}
 {"t": 1796479215.2846062, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"14": {"InPit": false, "PitOut": true, "Status": 800, "NumberOfLaps": 1}}}, "2026-12-05T14:00:13.214Z"]}}
+{"t": 1796479217.9370606, "m": {"type": 1, "target": "feed", "arguments": ["TimingAppData", {"Lines": {"14": {"Stints": {"0": {"LapFlags": 0, "Compound": "SOFT", "New": "true", "TyresNotChanged": "0", "TotalLaps": 0, "StartLaps": 0}}}}}, "2026-12-05T14:00:15.866Z"]}}
+{"t": 1796479218.1676908, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"18": {"Status": 784}}}, "2026-12-05T14:00:16.068Z"]}}
+{"t": 1796479218.5983984, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"18": {"InPit": false, "PitOut": true, "Status": 800, "NumberOfLaps": 1}}}, "2026-12-05T14:00:16.144Z"]}}
+{"t": 1796479219.242411, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:00:18.8683155Z", "_kf": true}, "2026-12-05T14:00:16.6387681Z"]}}
+{"t": 1796479222.6057582, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"77": {"Sectors": {"0": {"Segments": {"0": {"Status": 2064}}}}}}}, "2026-12-05T14:00:20.524Z"]}}
+{"t": 1796479222.628399, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"77": {"Sectors": {"0": {"Segments": {"1": {"Status": 2064}}}}}}}, "2026-12-05T14:00:20.528Z"]}}
+{"t": 1796479222.6799803, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"77": {"Sectors": {"0": {"Segments": {"2": {"Status": 2064}}}}}}}, "2026-12-05T14:00:20.528Z"]}}
+{"t": 1796479222.874228, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"77": {"Sectors": {"0": {"Segments": {"3": {"Status": 2064}}}}}}}, "2026-12-05T14:00:20.528Z"]}}
+{"t": 1796479222.974741, "m": {"type": 1, "target": "feed", "arguments": ["TimingAppData", {"Lines": {"18": {"Stints": {"0": {"LapFlags": 0, "Compound": "SOFT", "New": "true", "TyresNotChanged": "0", "TotalLaps": 0, "StartLaps": 0}}}}}, "2026-12-05T14:00:20.882Z"]}}
+{"t": 1796479224.3517528, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"55": {"Status": 784}}}, "2026-12-05T14:00:22.181Z"]}}
+{"t": 1796479224.3932686, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"55": {"InPit": false, "PitOut": true, "Status": 800, "NumberOfLaps": 1}}}, "2026-12-05T14:00:22.298Z"]}}
+{"t": 1796479224.7976089, "m": {"type": 6}}
+{"t": 1796479225.5847957, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Sectors": {"0": {"Segments": {"0": {"Status": 2064}}}}}}}, "2026-12-05T14:00:23.514Z"]}}
+{"t": 1796479225.6115417, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Sectors": {"0": {"Segments": {"1": {"Status": 2064}}}}}}}, "2026-12-05T14:00:23.545Z"]}}
+{"t": 1796479225.629589, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Sectors": {"0": {"Segments": {"2": {"Status": 2064}}}}}}}, "2026-12-05T14:00:23.555Z"]}}
+{"t": 1796479225.8547614, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Sectors": {"0": {"Segments": {"3": {"Status": 2064}}}}}}}, "2026-12-05T14:00:23.555Z"]}}
+{"t": 1796479227.2933419, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"23": {"Status": 784}}}, "2026-12-05T14:00:25.229Z"]}}
+{"t": 1796479227.4346793, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"23": {"InPit": false, "PitOut": true, "Status": 800, "NumberOfLaps": 1}}}, "2026-12-05T14:00:25.354Z"]}}
