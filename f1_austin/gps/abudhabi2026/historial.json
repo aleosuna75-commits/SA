@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T12:04:03Z",
+ "actualizado": "2026-12-05T15:19:15Z",
  "fases": [
   {
    "fase": "FP1",
@@ -304,6 +304,63 @@
       "acr": "GAS",
       "de": 9,
       "a": 13
+     }
+    ]
+   }
+  },
+  {
+   "fase": "Q",
+   "actualizado": "2026-12-05T15:19:15Z",
+   "qualy": null,
+   "carrera": {
+    "top10": [
+     "HAD",
+     "ANT",
+     "RUS",
+     "VER",
+     "PIA",
+     "HAM",
+     "NOR",
+     "LEC",
+     "LAW",
+     "LIN"
+    ],
+    "ganador": "HAD",
+    "preliminar": false,
+    "parrilla_fuente": "Qualy oficial (OpenF1). 05/12 15:15 UTC: sin penalizaciones de parrilla confirmadas en prensa tras la qualy. Stroll y Gasly: reprimendas por incidentes de la FP2 (no cambian la parrilla). Bortoleto se detuvo en la Q2 (bandera roja) y salió sin tiempo: la prensa dice que aún no se sabe si necesitará cambio de componentes con penalización. Revisar en RB-5 (parrilla oficial)."
+   },
+   "cambios": {
+    "qualy": [],
+    "carrera": [
+     {
+      "acr": "HAD",
+      "de": 6,
+      "a": 1
+     },
+     {
+      "acr": "ANT",
+      "de": 5,
+      "a": 2
+     },
+     {
+      "acr": "RUS",
+      "de": 1,
+      "a": 3
+     },
+     {
+      "acr": "PIA",
+      "de": 3,
+      "a": 5
+     },
+     {
+      "acr": "HAM",
+      "de": 7,
+      "a": 6
+     },
+     {
+      "acr": "NOR",
+      "de": 2,
+      "a": 7
      }
     ]
    }

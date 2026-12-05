@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T11:50:42Z",
+ "actualizado": "2026-12-05T15:16:54Z",
  "actual": "abudhabi2026",
  "gps": [
   {
@@ -376,7 +376,7 @@
      "fin_utc": "2026-12-05T15:00:00Z",
      "fecha_local": "Sábado 5 de diciembre",
      "hora_local": "6:00 PM",
-     "estado": "proximo"
+     "estado": "terminado"
     },
     {
      "clave": "r",
@@ -397,11 +397,15 @@
    "pasos": {
     "post_fp1": "2026-12-04T11:32:55Z",
     "pre_qualy": "2026-12-04T14:53:26Z",
-    "fp3": "2026-12-05T12:04:03Z"
+    "fp3": "2026-12-05T12:04:03Z",
+    "post_qualy": "2026-12-05T15:19:38Z"
    },
    "docs": {
     "gp": "gp/abudhabi2026",
+    "live": "live/abudhabi2026",
+    "postqualy": "postqualy/abudhabi2026",
     "carrera": "carrera/abudhabi2026",
+    "vueltas": "vueltas/abudhabi2026",
     "historial": "historial/abudhabi2026"
    }
   }
