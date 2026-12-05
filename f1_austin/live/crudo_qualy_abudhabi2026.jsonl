@@ -11491,3 +11491,72 @@
 {"t": 1796483350.9966826, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-12-05T15:09:08.895Z"]}}
 {"t": 1796483351.2234406, "m": {"type": 6}}
 {"t": 1796483356.0923865, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"Sectors": {"2": {"Segments": {"7": {"Status": 2048}}}}}}}, "2026-12-05T15:09:14.029Z"]}}
+{"t": 1796483360.8513353, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:09:20.7895328Z", "_kf": true}, "2026-12-05T15:09:18.6321263Z"]}}
+{"t": 1796483362.568192, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"Sectors": {"2": {"Segments": {"9": {"Status": 2064}}}}}}}, "2026-12-05T15:09:20.363Z"]}}
+{"t": 1796483362.5686703, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-12-05T15:09:20.424Z"]}}
+{"t": 1796483362.9105911, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"InPit": true, "Status": 1104, "NumberOfPitStops": 6}}}, "2026-12-05T15:09:20.543Z"]}}
+{"t": 1796483364.5461357, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"Sectors": {"2": {"Value": "44.938", "PersonalFastest": false}}, "LastLapTime": {"Value": "1:54.860", "PersonalFastest": false}}}}, "2026-12-05T15:09:22.458Z"]}}
+{"t": 1796483366.2400892, "m": {"type": 6}}
+{"t": 1796483368.3343425, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"12": {"Sectors": {"2": {"PreviousValue": "44.938"}}}}}, "2026-12-05T15:09:26.243Z"]}}
+{"t": 1796483368.7444677, "m": {"type": 1, "target": "feed", "arguments": ["TimingAppData", {"Lines": {"12": {"Stints": {"6": {"TotalLaps": 3}}}}}, "2026-12-05T15:09:26.65Z"]}}
+{"t": 1796483375.868655, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:09:35.7963835Z", "_kf": true}, "2026-12-05T15:09:33.5740109Z"]}}
+{"t": 1796483381.2387214, "m": {"type": 6}}
+{"t": 1796483390.8821054, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:09:50.8004889Z", "_kf": true}, "2026-12-05T15:09:48.5515849Z"]}}
+{"t": 1796483395.5920293, "m": {"type": 1, "target": "feed", "arguments": ["SessionStatus", {"Status": "Finalised", "Started": "Finished", "_kf": true}, "2026-12-05T15:09:53.495Z"]}}
+{"t": 1796483395.8245065, "m": {"type": 1, "target": "feed", "arguments": ["SessionInfo", {"Meeting": {"Key": 1302, "Name": "Abu Dhabi Grand Prix", "OfficialName": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026", "Location": "Yas Marina", "Number": 23, "Country": {"Key": 21, "Code": "UAE", "Name": "United Arab Emirates"}, "Circuit": {"Key": 70, "ShortName": "Yas Marina Circuit"}}, "SessionStatus": "Finalised", "ArchiveStatus": {"Status": "Generating"}, "Key": 11432, "Type": "Qualifying", "Name": "Qualifying", "StartDate": "2026-12-05T18:00:00", "EndDate": "2026-12-05T19:00:00", "GmtOffset": "04:00:00", "Path": "2026/2026-12-06_Abu_Dhabi_Grand_Prix/2026-12-05_Qualifying/", "_kf": true}, "2026-12-05T15:09:53.495Z"]}}
+{"t": 1796483395.8245065, "m": {"type": 1, "target": "feed", "arguments": ["SessionData", {"StatusSeries": {"19": {"Utc": "2026-12-05T15:09:53.495Z", "SessionStatus": "Finalised"}}}, "2026-12-05T15:09:53.495Z"]}}
+{"t": 1796483397.226715, "m": {"type": 6}}
+{"t": 1796483405.8818, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:10:05.8097135Z", "_kf": true}, "2026-12-05T15:09:53.495Z"]}}
+{"t": 1796483406.3960645, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"41": {"Utc": "2026-12-05T15:10:04", "Category": "Other", "Message": "FIA STEWARDS: Q1 INCIDENT INVOLVING CAR 81 (PIA) NO FURTHER ACTION - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME"}}}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483412.2212439, "m": {"type": 6}}
+{"t": 1796483420.8692696, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:10:20.811066Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483427.2287788, "m": {"type": 6}}
+{"t": 1796483435.8862364, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:10:35.816725Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483442.2369606, "m": {"type": 6}}
+{"t": 1796483450.9031696, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:10:50.8314716Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483458.231727, "m": {"type": 6}}
+{"t": 1796483465.9122376, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:11:05.8440827Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483474.2325075, "m": {"type": 6}}
+{"t": 1796483480.9209442, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:11:20.8580849Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483490.2307475, "m": {"type": 6}}
+{"t": 1796483495.9354486, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:11:35.8686385Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483505.2330916, "m": {"type": 6}}
+{"t": 1796483510.9524171, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:11:50.879034Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483521.2331805, "m": {"type": 6}}
+{"t": 1796483525.947865, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:12:05.881572Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483537.2202501, "m": {"type": 6}}
+{"t": 1796483540.9525359, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:12:20.8833905Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483552.2274842, "m": {"type": 6}}
+{"t": 1796483555.9433155, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:12:35.8837579Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483567.233143, "m": {"type": 6}}
+{"t": 1796483570.9432154, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:12:50.8857036Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483583.2361703, "m": {"type": 6}}
+{"t": 1796483585.953425, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:13:05.8864336Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483599.229572, "m": {"type": 6}}
+{"t": 1796483600.9632921, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:13:20.9015727Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483615.232171, "m": {"type": 6}}
+{"t": 1796483615.970452, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:13:35.9098457Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483630.2340643, "m": {"type": 6}}
+{"t": 1796483630.9812431, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:13:50.9238142Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483645.987433, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:14:05.9234861Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483646.2321718, "m": {"type": 6}}
+{"t": 1796483660.989618, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:14:20.928561Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483661.2361548, "m": {"type": 6}}
+{"t": 1796483675.9941292, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:14:35.9304157Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483677.2284565, "m": {"type": 6}}
+{"t": 1796483690.9994977, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:14:50.9420487Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483692.230557, "m": {"type": 6}}
+{"t": 1796483706.0024743, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:15:05.9418871Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483707.2320414, "m": {"type": 6}}
+{"t": 1796483721.0159395, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:15:20.9426066Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483722.2322822, "m": {"type": 6}}
+{"t": 1796483736.0144916, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:15:35.9436032Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483738.2265098, "m": {"type": 6}}
+{"t": 1796483751.014632, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:15:50.9555151Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483753.2315125, "m": {"type": 6}}
+{"t": 1796483766.0233524, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:16:05.9587546Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483769.2313042, "m": {"type": 6}}
+{"t": 1796483781.037604, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:16:20.9695423Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483785.2349002, "m": {"type": 6}}
+{"t": 1796483796.0491865, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T15:16:35.9845558Z", "_kf": true}, "2026-12-05T15:10:04.329Z"]}}
+{"t": 1796483800.158739, "evento": "desconectado"}

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T15:09:18.096Z",
+ "actualizado": "2026-12-05T15:16:40.162Z",
  "estado": "terminada",
  "segmento": 3,
  "reloj": "00:00",
@@ -27,7 +27,7 @@
    "q2": "1:24.692",
    "q3": "1:24.073",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 20,
    "dif": "+0.117",
    "neumatico": "SOFT"
@@ -314,14 +314,14 @@
   }
  ],
  "fuente": "F1 Live Timing",
- "detalle": "Qualy terminada (provisional)",
+ "detalle": "Qualy terminada",
  "sesion": {
   "key": 11432,
   "nombre": "Qualifying",
   "tipo": "Qualifying",
   "gp": "Abu Dhabi Grand Prix",
   "meeting_key": 1302,
-  "estado_feed": "Finished"
+  "estado_feed": "Finalised"
  },
  "pista": {
   "estado": "1",
@@ -329,11 +329,6 @@
  },
  "corte": "1:30.462",
  "mensajes": [
-  {
-   "utc": "2026-12-05T14:54:00",
-   "texto": "GREEN LIGHT - PIT EXIT OPEN",
-   "bandera": "GREEN"
-  },
   {
    "utc": "2026-12-05T15:06:23",
    "texto": "CAR 6 (HAD) TIME 1:24.101 DELETED - TRACK LIMITS AT TURN 1 LAP 15 19:05:02",
@@ -348,13 +343,18 @@
    "utc": "2026-12-05T15:07:29",
    "texto": "FIRST CAR TO TAKE THE FLAG - CAR 12 (ANT)",
    "bandera": null
+  },
+  {
+   "utc": "2026-12-05T15:10:04",
+   "texto": "FIA STEWARDS: Q1 INCIDENT INVOLVING CAR 81 (PIA) NO FURTHER ACTION - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME",
+   "bandera": null
   }
  ],
  "colector": {
-  "conectado": true,
+  "conectado": false,
   "reconexiones": 0,
-  "ultimo_dato": "2026-12-05T15:09:16.092Z",
-  "mensajes": 11488,
+  "ultimo_dato": "2026-12-05T15:16:36.049Z",
+  "mensajes": 11556,
   "errores": 0,
   "version": "1.1"
  }
