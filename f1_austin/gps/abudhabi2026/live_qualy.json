@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T14:24:45.808Z",
+ "actualizado": "2026-12-05T14:27:19.670Z",
  "estado": "en_vivo",
  "segmento": 2,
- "reloj": "15:00",
+ "reloj": "12:41",
  "pilotos": [
   {
    "acr": "HAD",
@@ -321,7 +321,7 @@
   "tipo": "Qualifying",
   "gp": "Abu Dhabi Grand Prix",
   "meeting_key": 1302,
-  "estado_feed": "Inactive"
+  "estado_feed": "Started"
  },
  "pista": {
   "estado": "1",
@@ -329,11 +329,6 @@
  },
  "corte": "1:30.462",
  "mensajes": [
-  {
-   "utc": "2026-12-05T14:17:42",
-   "texto": "CAR 51 (CAM) LAP DELETED - TRACK LIMITS AT TURN 2 LAP 9 18:15:53 (PIT)",
-   "bandera": null
-  },
   {
    "utc": "2026-12-05T14:18:00",
    "texto": "CHEQUERED FLAG",
@@ -348,13 +343,18 @@
    "utc": "2026-12-05T14:20:45",
    "texto": "FIA STEWARDS: Q1 INCIDENT INVOLVING CAR 81 (PIA) WILL BE INVESTIGATED AFTER THE SESSION - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME",
    "bandera": null
+  },
+  {
+   "utc": "2026-12-05T14:25:00",
+   "texto": "GREEN LIGHT - PIT EXIT OPEN",
+   "bandera": "GREEN"
   }
  ],
  "colector": {
-  "conectado": true,
+  "conectado": false,
   "reconexiones": 0,
-  "ultimo_dato": "2026-12-05T14:24:34.599Z",
-  "mensajes": 5473,
+  "ultimo_dato": "2026-12-05T14:27:19.649Z",
+  "mensajes": 5498,
   "errores": 0,
   "version": "1.1"
  }
