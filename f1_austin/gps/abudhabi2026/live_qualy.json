@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T14:17:36.059Z",
+ "actualizado": "2026-12-05T14:19:56.242Z",
  "estado": "en_vivo",
  "segmento": 1,
- "reloj": "00:24",
+ "reloj": "00:00",
  "pilotos": [
   {
    "acr": "HAD",
@@ -41,7 +41,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.421",
    "neumatico": "SOFT"
@@ -55,8 +55,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 5,
+   "en_pits": true,
+   "vueltas": 6,
    "dif": "+0.436",
    "neumatico": "SOFT"
   },
@@ -83,7 +83,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.484",
    "neumatico": "SOFT"
@@ -97,7 +97,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.598",
    "neumatico": "SOFT"
@@ -111,7 +111,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.627",
    "neumatico": "SOFT"
@@ -125,21 +125,35 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.759",
    "neumatico": "SOFT"
   },
   {
+   "acr": "LAW",
+   "num": 30,
+   "pos": 10,
+   "mejor": "1:25.375",
+   "q1": "1:25.375",
+   "q2": null,
+   "q3": null,
+   "eliminado_en": null,
+   "en_pits": true,
+   "vueltas": 6,
+   "dif": "+0.831",
+   "neumatico": "SOFT"
+  },
+  {
    "acr": "HUL",
    "num": 27,
-   "pos": 10,
+   "pos": 11,
    "mejor": "1:25.414",
    "q1": "1:25.414",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.870",
    "neumatico": "SOFT"
@@ -147,13 +161,13 @@
   {
    "acr": "BOR",
    "num": 5,
-   "pos": 11,
+   "pos": 12,
    "mejor": "1:25.476",
    "q1": "1:25.476",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.932",
    "neumatico": "SOFT"
@@ -161,13 +175,13 @@
   {
    "acr": "GAS",
    "num": 10,
-   "pos": 12,
+   "pos": 13,
    "mejor": "1:25.503",
    "q1": "1:25.503",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+0.959",
    "neumatico": "SOFT"
@@ -175,29 +189,15 @@
   {
    "acr": "BEA",
    "num": 87,
-   "pos": 13,
+   "pos": 14,
    "mejor": "1:25.602",
    "q1": "1:25.602",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+1.058",
-   "neumatico": "SOFT"
-  },
-  {
-   "acr": "LAW",
-   "num": 30,
-   "pos": 14,
-   "mejor": "1:25.607",
-   "q1": "1:25.607",
-   "q2": null,
-   "q3": null,
-   "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 5,
-   "dif": "+1.063",
    "neumatico": "SOFT"
   },
   {
@@ -209,7 +209,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+1.194",
    "neumatico": "SOFT"
@@ -223,7 +223,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
    "dif": "+1.507",
    "neumatico": "SOFT"
@@ -237,9 +237,9 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 9,
-   "dif": "+1.576",
+   "dif": "+1.558",
    "neumatico": "SOFT"
   },
   {
@@ -251,7 +251,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 8,
    "dif": "+1.914",
    "neumatico": "SOFT"
@@ -260,68 +260,68 @@
    "acr": "ALO",
    "num": 14,
    "pos": 19,
-   "mejor": "1:26.594",
-   "q1": "1:26.594",
+   "mejor": "1:26.513",
+   "q1": "1:26.513",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 8,
-   "dif": "+2.050",
+   "en_pits": true,
+   "vueltas": 9,
+   "dif": "+1.969",
    "neumatico": "SOFT"
   },
   {
    "acr": "STR",
    "num": 18,
    "pos": 20,
-   "mejor": "1:27.001",
-   "q1": "1:27.001",
+   "mejor": "1:26.810",
+   "q1": "1:26.810",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 8,
-   "dif": "+2.457",
+   "en_pits": true,
+   "vueltas": 9,
+   "dif": "+2.266",
    "neumatico": "SOFT"
   },
   {
    "acr": "BOT",
    "num": 77,
    "pos": 21,
-   "mejor": "1:27.185",
-   "q1": "1:27.185",
+   "mejor": "1:26.851",
+   "q1": "1:26.851",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 8,
-   "dif": "+2.641",
+   "en_pits": true,
+   "vueltas": 9,
+   "dif": "+2.307",
    "neumatico": "SOFT"
   },
   {
    "acr": "PER",
    "num": 11,
    "pos": 22,
-   "mejor": "1:27.210",
-   "q1": "1:27.210",
+   "mejor": "1:26.994",
+   "q1": "1:26.994",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 8,
-   "dif": "+2.666",
+   "en_pits": true,
+   "vueltas": 9,
+   "dif": "+2.450",
    "neumatico": "SOFT"
   }
  ],
  "fuente": "F1 Live Timing",
- "detalle": "Q1 en curso",
+ "detalle": "Fin de Q1; esperando Q2",
  "sesion": {
   "key": 11432,
   "nombre": "Qualifying",
   "tipo": "Qualifying",
   "gp": "Abu Dhabi Grand Prix",
   "meeting_key": 1302,
-  "estado_feed": "Started"
+  "estado_feed": "Finished"
  },
  "pista": {
   "estado": "1",
@@ -329,16 +329,6 @@
  },
  "corte": "1:30.462",
  "mensajes": [
-  {
-   "utc": "2026-12-05T14:09:44",
-   "texto": "CAR 51 (CAM) TIME 1:26.864 DELETED - TRACK LIMITS AT TURN 1 LAP 6 18:08:22",
-   "bandera": null
-  },
-  {
-   "utc": "2026-12-05T14:10:35",
-   "texto": "CAR 27 (HUL) LAP DELETED - TRACK LIMITS AT TURN 1 LAP 4 18:08:25",
-   "bandera": null
-  },
   {
    "utc": "2026-12-05T14:12:22",
    "texto": "CAR 27 (HUL) LAP 4 WILL BE REINSTATED",
@@ -348,13 +338,23 @@
    "utc": "2026-12-05T14:16:47",
    "texto": "CAR 12 (ANT) TIME 1:24.940 DELETED - TRACK LIMITS AT TURN 1 LAP 6 18:15:27",
    "bandera": null
+  },
+  {
+   "utc": "2026-12-05T14:17:42",
+   "texto": "CAR 51 (CAM) LAP DELETED - TRACK LIMITS AT TURN 2 LAP 9 18:15:53 (PIT)",
+   "bandera": null
+  },
+  {
+   "utc": "2026-12-05T14:18:00",
+   "texto": "CHEQUERED FLAG",
+   "bandera": "CHEQUERED"
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-12-05T14:17:36.059Z",
-  "mensajes": 4838,
+  "ultimo_dato": "2026-12-05T14:19:56.242Z",
+  "mensajes": 5424,
   "errores": 0,
   "version": "1.1"
  }
