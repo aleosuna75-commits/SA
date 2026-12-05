@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T14:00:26.856Z",
+ "actualizado": "2026-12-05T14:02:19.420Z",
  "estado": "en_vivo",
  "segmento": 1,
- "reloj": "17:34",
+ "reloj": "15:41",
  "pilotos": [
   {
    "acr": "NOR",
@@ -209,10 +209,10 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 0,
+   "en_pits": false,
+   "vueltas": 1,
    "dif": null,
-   "neumatico": null
+   "neumatico": "SOFT"
   },
   {
    "acr": "SAI",
@@ -224,9 +224,9 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
-   "neumatico": null
+   "neumatico": "SOFT"
   },
   {
    "acr": "CAM",
@@ -238,7 +238,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -266,7 +266,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -280,7 +280,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -294,7 +294,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -308,7 +308,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
    "neumatico": "SOFT"
   }
@@ -338,8 +338,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-12-05T14:00:25.854Z",
-  "mensajes": 124,
+  "ultimo_dato": "2026-12-05T14:02:19.420Z",
+  "mensajes": 432,
   "errores": 0,
   "version": "1.1"
  }
