@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T14:02:19.420Z",
+ "actualizado": "2026-12-05T14:02:28.799Z",
  "estado": "en_vivo",
  "segmento": 1,
- "reloj": "15:41",
+ "reloj": "15:32",
  "pilotos": [
   {
    "acr": "NOR",
@@ -210,7 +210,7 @@
    "q3": null,
    "eliminado_en": null,
    "en_pits": false,
-   "vueltas": 1,
+   "vueltas": 2,
    "dif": null,
    "neumatico": "SOFT"
   },
@@ -338,8 +338,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-12-05T14:02:19.420Z",
-  "mensajes": 432,
+  "ultimo_dato": "2026-12-05T14:02:28.557Z",
+  "mensajes": 468,
   "errores": 0,
   "version": "1.1"
  }
