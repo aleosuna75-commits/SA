@@ -69,6 +69,41 @@
     "carrera.json",
     "historial.json"
    ]
+  },
+  "fp3": {
+   "hecho": "2026-12-05T12:04:03Z",
+   "corte": "2026-12-05T14:00:00Z",
+   "fuente": "reconstruida del live timing (crudo_fp3_abudhabi2026.jsonl; OpenF1 401)",
+   "modelo": "Ensamble total (Ridge+árboles+rankers)",
+   "top10": [
+    "RUS",
+    "NOR",
+    "PIA",
+    "VER",
+    "ANT",
+    "HAD",
+    "HAM",
+    "LEC",
+    "LIN",
+    "LAW"
+   ],
+   "top10_carrera": [
+    "RUS",
+    "NOR",
+    "PIA",
+    "VER",
+    "ANT",
+    "HAD",
+    "HAM",
+    "LEC",
+    "LAW",
+    "LIN"
+   ],
+   "archivos": [
+    "gp.json",
+    "carrera.json",
+    "historial.json"
+   ]
   }
  }
 }

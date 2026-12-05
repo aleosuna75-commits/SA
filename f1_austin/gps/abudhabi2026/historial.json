@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T14:53:26Z",
+ "actualizado": "2026-12-05T12:04:03Z",
  "fases": [
   {
    "fase": "FP1",
@@ -186,6 +186,124 @@
       "acr": "LAW",
       "de": 9,
       "a": 10
+     }
+    ]
+   }
+  },
+  {
+   "fase": "FP3",
+   "actualizado": "2026-12-05T12:04:03Z",
+   "qualy": {
+    "top10": [
+     "RUS",
+     "NOR",
+     "PIA",
+     "VER",
+     "ANT",
+     "HAD",
+     "HAM",
+     "LEC",
+     "LIN",
+     "LAW"
+    ],
+    "pole": "RUS",
+    "modelo": "Ensamble total (Ridge+árboles+rankers)"
+   },
+   "carrera": {
+    "top10": [
+     "RUS",
+     "NOR",
+     "PIA",
+     "VER",
+     "ANT",
+     "HAD",
+     "HAM",
+     "LEC",
+     "LAW",
+     "LIN"
+    ],
+    "ganador": "RUS",
+    "preliminar": true,
+    "parrilla_fuente": "pronóstico de qualy (FP3)"
+   },
+   "cambios": {
+    "qualy": [
+     {
+      "acr": "RUS",
+      "de": 4,
+      "a": 1
+     },
+     {
+      "acr": "NOR",
+      "de": 1,
+      "a": 2
+     },
+     {
+      "acr": "VER",
+      "de": 2,
+      "a": 4
+     },
+     {
+      "acr": "HAM",
+      "de": 8,
+      "a": 7
+     },
+     {
+      "acr": "LEC",
+      "de": 7,
+      "a": 8
+     },
+     {
+      "acr": "LIN",
+      "de": 11,
+      "a": 9
+     },
+     {
+      "acr": "GAS",
+      "de": 9,
+      "a": 13
+     }
+    ],
+    "carrera": [
+     {
+      "acr": "RUS",
+      "de": 4,
+      "a": 1
+     },
+     {
+      "acr": "NOR",
+      "de": 1,
+      "a": 2
+     },
+     {
+      "acr": "VER",
+      "de": 2,
+      "a": 4
+     },
+     {
+      "acr": "HAM",
+      "de": 8,
+      "a": 7
+     },
+     {
+      "acr": "LEC",
+      "de": 7,
+      "a": 8
+     },
+     {
+      "acr": "LAW",
+      "de": 10,
+      "a": 9
+     },
+     {
+      "acr": "LIN",
+      "de": 11,
+      "a": 10
+     },
+     {
+      "acr": "GAS",
+      "de": 9,
+      "a": 13
      }
     ]
    }
