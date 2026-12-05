@@ -1,5 +1,5 @@
 {
- "corrida_utc": "2026-12-04T07:20:48Z",
+ "corrida_utc": "2026-12-05T07:20:45Z",
  "pasos": {
   "datos": {
    "ok": true,
@@ -7,13 +7,13 @@
    "nuevos_jugados": 0,
    "reprogramados": 0,
    "nuevos_en_calendario": 0,
-   "momios_actualizados": 0,
+   "momios_actualizados": 2,
    "tabla_coincide_con_espn": true,
-   "segundos": 7.0
+   "segundos": 5.7
   },
   "variables": {
    "ok": true,
-   "segundos": 9.2
+   "segundos": 6.6
   },
   "mejora": {
    "ok": true,
@@ -23,15 +23,15 @@
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  134 KB  modelo=ensamble  pendientes=2  sellos nuevos=0  51.7 s",
+    "/home/user/SA/ligamx/salidas/actual.json  134 KB  modelo=ensamble  pendientes=2  sellos nuevos=2  49.1 s",
     "campeón: Chivas 0.350, Toluca 0.289, Cruz Azul 0.270, Monterrey 0.091, América 0.000"
    ],
-   "segundos": 53.1
+   "segundos": 51.6
   },
   "vivo": {
    "ok": true,
-   "estado": "terminado_hoy",
-   "partidos": 1,
+   "estado": "sin_partidos",
+   "partidos": 0,
    "siguiente": {
     "id": 401931985,
     "inicio_utc": "2026-12-06T03:00:00Z",
@@ -39,14 +39,14 @@
     "visitante": "Toluca"
    },
    "incrustado": true,
-   "segundos": 22.0
+   "segundos": 3.1
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.28 s"
+    "listo en 0.02 s"
    ],
-   "segundos": 0.3
+   "segundos": 0.1
   }
  },
  "errores": [],
@@ -66,18 +66,18 @@
   "estadio": "Estadio Banorte",
   "ciudad": "Mexico City",
   "momios": {
-   "ml_l": 1.417,
-   "ml_e": 4.8,
-   "ml_v": 6.5,
+   "ml_l": 1.625,
+   "ml_e": 4.3,
+   "ml_v": 4.8,
    "total_linea": 3.5,
-   "over": 2.15,
-   "under": 1.625,
+   "over": 2.35,
+   "under": 1.556,
    "proveedor": "DraftKings"
   }
  },
  "vivo": {
-  "estado": "terminado_hoy",
-  "partidos": 1,
+  "estado": "sin_partidos",
+  "partidos": 0,
   "siguiente": {
    "id": 401931985,
    "inicio_utc": "2026-12-06T03:00:00Z",
@@ -87,11 +87,11 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-04 01:21",
+ "corte_local": "2026-12-05 01:21",
  "campeon_top": [
   [
    "Chivas",
-   0.3505
+   0.3504
   ],
   [
    "Toluca",
@@ -99,11 +99,11 @@
   ],
   [
    "Cruz Azul",
-   0.2695
+   0.2696
   ],
   [
    "Monterrey",
-   0.0912
+   0.0913
   ],
   [
    "América",
@@ -154,9 +154,8 @@
    }
   }
  },
- "huella": "803fba1a2b79703d22e4398dad91c6fe",
- "publicar": false,
+ "huella": "ce6c85bc82b4c7a5f1c981710de5ce05",
+ "publicar": true,
  "huella_publicada": "803fba1a2b79703d22e4398dad91c6fe",
- "segundos": 91.6,
- "publicado_utc": "2026-12-04T07:22:27Z"
+ "segundos": 67.0
 }
