@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T14:35:06.105Z",
+ "actualizado": "2026-12-05T14:37:08.371Z",
  "estado": "en_vivo",
  "segmento": 2,
  "reloj": "08:57",
@@ -330,16 +330,6 @@
  "corte": "1:30.462",
  "mensajes": [
   {
-   "utc": "2026-12-05T14:33:17",
-   "texto": "YELLOW IN TRACK SECTOR 21",
-   "bandera": "YELLOW"
-  },
-  {
-   "utc": "2026-12-05T14:34:15",
-   "texto": "Q2 WILL RESUME AT 18:38",
-   "bandera": null
-  },
-  {
    "utc": "2026-12-05T14:34:23",
    "texto": "CLEAR IN TRACK SECTOR 22",
    "bandera": "CLEAR"
@@ -348,13 +338,23 @@
    "utc": "2026-12-05T14:34:23",
    "texto": "CLEAR IN TRACK SECTOR 21",
    "bandera": "CLEAR"
+  },
+  {
+   "utc": "2026-12-05T14:35:42",
+   "texto": "TURN 5 INCIDENT INVOLVING CAR 12 (ANT) NOTED - RED FLAG INFRINGEMENT (18:31:03)",
+   "bandera": null
+  },
+  {
+   "utc": "2026-12-05T14:37:04",
+   "texto": "FIA STEWARDS: TURN 5 INCIDENT INVOLVING CAR 12 (ANT) REVIEWED NO FURTHER INVESTIGATION - RED FLAG INFRINGEMENT (18:31:03)",
+   "bandera": null
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-12-05T14:35:05.103Z",
-  "mensajes": 6843,
+  "ultimo_dato": "2026-12-05T14:37:06.368Z",
+  "mensajes": 6861,
   "errores": 0,
   "version": "1.1"
  }

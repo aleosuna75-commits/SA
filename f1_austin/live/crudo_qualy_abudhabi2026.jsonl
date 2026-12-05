@@ -6845,3 +6845,22 @@
 {"t": 1796481304.0127125, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"5": {"InPit": true, "Stopped": false, "Status": 80, "Sectors": {"2": {"Stopped": false, "Value": "34.677"}}}}}, "2026-12-05T14:35:01.921Z"]}}
 {"t": 1796481305.103961, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:35:04.8308785Z", "_kf": true}, "2026-12-05T14:35:02.6308254Z"]}}
 {"t": 1796481311.257536, "m": {"type": 6}}
+{"t": 1796481320.1176748, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:35:19.842555Z", "_kf": true}, "2026-12-05T14:35:17.651549Z"]}}
+{"t": 1796481327.2572072, "m": {"type": 6}}
+{"t": 1796481335.1376896, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:35:34.8571154Z", "_kf": true}, "2026-12-05T14:35:32.806Z"]}}
+{"t": 1796481342.2654097, "m": {"type": 6}}
+{"t": 1796481344.0833178, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"25": {"Utc": "2026-12-05T14:35:42", "Category": "Other", "Message": "TURN 5 INCIDENT INVOLVING CAR 12 (ANT) NOTED - RED FLAG INFRINGEMENT (18:31:03)"}}}, "2026-12-05T14:35:41.785Z"]}}
+{"t": 1796481350.1648161, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:35:49.8699026Z", "_kf": true}, "2026-12-05T14:35:47.8065671Z"]}}
+{"t": 1796481358.2577252, "m": {"type": 6}}
+{"t": 1796481364.9407694, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:36:04.8716523Z", "_kf": true}, "2026-12-05T14:36:02.7263547Z"]}}
+{"t": 1796481373.264951, "m": {"type": 6}}
+{"t": 1796481379.9560597, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:36:19.8849174Z", "_kf": true}, "2026-12-05T14:36:17.8461126Z"]}}
+{"t": 1796481389.260146, "m": {"type": 6}}
+{"t": 1796481395.1746836, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:36:34.8971273Z", "_kf": true}, "2026-12-05T14:36:32.5669296Z"]}}
+{"t": 1796481404.2621803, "m": {"type": 6}}
+{"t": 1796481409.9836457, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:36:49.9115465Z", "_kf": true}, "2026-12-05T14:36:47.6066994Z"]}}
+{"t": 1796481419.2640736, "m": {"type": 6}}
+{"t": 1796481425.0273256, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:37:04.9144793Z", "_kf": true}, "2026-12-05T14:37:02.8064455Z"]}}
+{"t": 1796481426.3684533, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"26": {"Utc": "2026-12-05T14:37:04", "Category": "Other", "Message": "FIA STEWARDS: TURN 5 INCIDENT INVOLVING CAR 12 (ANT) REVIEWED NO FURTHER INVESTIGATION - RED FLAG INFRINGEMENT (18:31:03)"}}}, "2026-12-05T14:37:04.088Z"]}}
+{"t": 1796481435.2624853, "m": {"type": 6}}
+{"t": 1796481440.1930501, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:37:19.9160041Z", "_kf": true}, "2026-12-05T14:37:17.8113354Z"]}}
