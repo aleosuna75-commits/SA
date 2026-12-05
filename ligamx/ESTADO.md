@@ -50,7 +50,7 @@
 ## En curso
 **5-dic-2026 07:25 UTC: bajas para las vueltas de semifinales** (continuidad `trig_011daxVc81g1dWPVNtuVKMCi` ACTIVADA).
   1. [x] Corrida diaria `auto` ok → se publica junto con el paso 3.
-  2. [ ] Workflow `notas/workflows/15_bajas_semifinales_vuelta.js` (corrida `wf_0a01bc89-daa`; si se perdió, relanzarlo
+  2. [x] Workflow `notas/workflows/15_bajas_semifinales_vuelta.js` (0.51 M de tokens) (corrida `wf_0a01bc89-daa`; si se perdió, relanzarlo
      con `resumeFromRunId` y los args de scratchpad/args_bajas_vuelta.json o rehacerlos desde config/actualidad.json).
   3. [ ] Unir en `config/actualidad.json` (viajeros de Toluca a Qatar como tipo «otro»; suspendidos que el sistema
      deduce, en la nota), `python3 -m produccion.exportar`, `python3 web/construir.py`, pytest + página Chromium/WebKit,
