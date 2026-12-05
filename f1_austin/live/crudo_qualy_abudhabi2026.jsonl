@@ -6844,3 +6844,4 @@
 {"t": 1796481303.8847547, "m": {"type": 1, "target": "feed", "arguments": ["SessionData", {"StatusSeries": {"11": {"Utc": "2026-12-05T14:35:01.587Z", "SessionStatus": "Inactive"}}}, "2026-12-05T14:35:01.587Z"]}}
 {"t": 1796481304.0127125, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"5": {"InPit": true, "Stopped": false, "Status": 80, "Sectors": {"2": {"Stopped": false, "Value": "34.677"}}}}}, "2026-12-05T14:35:01.921Z"]}}
 {"t": 1796481305.103961, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:35:04.8308785Z", "_kf": true}, "2026-12-05T14:35:02.6308254Z"]}}
+{"t": 1796481311.257536, "m": {"type": 6}}
