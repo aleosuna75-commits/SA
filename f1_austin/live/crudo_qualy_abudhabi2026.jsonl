@@ -6864,3 +6864,4 @@
 {"t": 1796481426.3684533, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"26": {"Utc": "2026-12-05T14:37:04", "Category": "Other", "Message": "FIA STEWARDS: TURN 5 INCIDENT INVOLVING CAR 12 (ANT) REVIEWED NO FURTHER INVESTIGATION - RED FLAG INFRINGEMENT (18:31:03)"}}}, "2026-12-05T14:37:04.088Z"]}}
 {"t": 1796481435.2624853, "m": {"type": 6}}
 {"t": 1796481440.1930501, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:37:19.9160041Z", "_kf": true}, "2026-12-05T14:37:17.8113354Z"]}}
+{"t": 1796481450.2636461, "m": {"type": 6}}

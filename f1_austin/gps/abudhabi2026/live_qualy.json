@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T14:37:08.371Z",
+ "actualizado": "2026-12-05T14:37:29.209Z",
  "estado": "en_vivo",
  "segmento": 2,
  "reloj": "08:57",
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-12-05T14:37:06.368Z",
-  "mensajes": 6861,
+  "ultimo_dato": "2026-12-05T14:37:20.193Z",
+  "mensajes": 6863,
   "errores": 0,
   "version": "1.1"
  }
