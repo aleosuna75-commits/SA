@@ -5429,3 +5429,6 @@
 {"t": 1796480400.3661537, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Sectors": {"2": {"PreviousValue": "44.851"}}}}}, "2026-12-05T14:19:58.302Z"]}}
 {"t": 1796480404.4531362, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:20:04.3956295Z", "_kf": true}, "2026-12-05T14:20:04.099Z"]}}
 {"t": 1796480407.5690725, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"8": {"Utc": "2026-12-05T14:20:05", "Category": "Other", "Message": "FIA STEWARDS: Q1 INCIDENT INVOLVING CAR 81 (PIA) NOTED - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME"}}}, "2026-12-05T14:20:05.507Z"]}}
+{"t": 1796480412.794426, "m": {"type": 6}}
+{"t": 1796480419.4602644, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:20:19.4022135Z", "_kf": true}, "2026-12-05T14:20:19.148Z"]}}
+{"t": 1796480427.7967145, "m": {"type": 6}}

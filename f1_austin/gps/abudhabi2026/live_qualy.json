@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T14:19:56.242Z",
+ "actualizado": "2026-12-05T14:20:08.570Z",
  "estado": "en_vivo",
  "segmento": 1,
  "reloj": "00:00",
@@ -330,11 +330,6 @@
  "corte": "1:30.462",
  "mensajes": [
   {
-   "utc": "2026-12-05T14:12:22",
-   "texto": "CAR 27 (HUL) LAP 4 WILL BE REINSTATED",
-   "bandera": null
-  },
-  {
    "utc": "2026-12-05T14:16:47",
    "texto": "CAR 12 (ANT) TIME 1:24.940 DELETED - TRACK LIMITS AT TURN 1 LAP 6 18:15:27",
    "bandera": null
@@ -348,13 +343,18 @@
    "utc": "2026-12-05T14:18:00",
    "texto": "CHEQUERED FLAG",
    "bandera": "CHEQUERED"
+  },
+  {
+   "utc": "2026-12-05T14:20:05",
+   "texto": "FIA STEWARDS: Q1 INCIDENT INVOLVING CAR 81 (PIA) NOTED - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME",
+   "bandera": null
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-12-05T14:19:56.242Z",
-  "mensajes": 5424,
+  "ultimo_dato": "2026-12-05T14:20:07.569Z",
+  "mensajes": 5430,
   "errores": 0,
   "version": "1.1"
  }
