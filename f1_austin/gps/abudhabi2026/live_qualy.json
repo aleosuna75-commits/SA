@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-05T15:07:02.065Z",
- "estado": "en_vivo",
+ "actualizado": "2026-12-05T15:08:57.223Z",
+ "estado": "terminada",
  "segmento": 3,
  "reloj": "00:00",
  "pilotos": [
@@ -13,21 +13,35 @@
    "q2": "1:24.110",
    "q3": "1:23.956",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 15,
    "dif": null,
    "neumatico": "SOFT"
   },
   {
+   "acr": "ANT",
+   "num": 12,
+   "pos": 2,
+   "mejor": "1:24.073",
+   "q1": "1:25.142",
+   "q2": "1:24.692",
+   "q3": "1:24.073",
+   "eliminado_en": null,
+   "en_pits": false,
+   "vueltas": 20,
+   "dif": "+0.117",
+   "neumatico": "SOFT"
+  },
+  {
    "acr": "RUS",
    "num": 63,
-   "pos": 2,
+   "pos": 3,
    "mejor": "1:24.160",
    "q1": "1:24.965",
    "q2": "1:24.495",
    "q3": "1:24.160",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 19,
    "dif": "+0.204",
    "neumatico": "SOFT"
@@ -35,13 +49,13 @@
   {
    "acr": "VER",
    "num": 3,
-   "pos": 3,
+   "pos": 4,
    "mejor": "1:24.164",
    "q1": "1:24.635",
    "q2": "1:24.171",
    "q3": "1:24.164",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 15,
    "dif": "+0.208",
    "neumatico": "SOFT"
@@ -49,13 +63,13 @@
   {
    "acr": "PIA",
    "num": 81,
-   "pos": 4,
+   "pos": 5,
    "mejor": "1:24.222",
    "q1": "1:25.028",
    "q2": "1:24.360",
    "q3": "1:24.222",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 17,
    "dif": "+0.266",
    "neumatico": "SOFT"
@@ -63,29 +77,15 @@
   {
    "acr": "HAM",
    "num": 44,
-   "pos": 5,
+   "pos": 6,
    "mejor": "1:24.225",
    "q1": "1:25.000",
    "q2": "1:24.578",
    "q3": "1:24.225",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 15,
    "dif": "+0.269",
-   "neumatico": "SOFT"
-  },
-  {
-   "acr": "ANT",
-   "num": 12,
-   "pos": 6,
-   "mejor": "1:24.306",
-   "q1": "1:25.142",
-   "q2": "1:24.692",
-   "q3": "1:24.306",
-   "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 19,
-   "dif": "+0.350",
    "neumatico": "SOFT"
   },
   {
@@ -97,7 +97,7 @@
    "q2": "1:24.534",
    "q3": "1:24.309",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 20,
    "dif": "+0.353",
    "neumatico": "SOFT"
@@ -111,7 +111,7 @@
    "q2": "1:24.648",
    "q3": "1:24.390",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 18,
    "dif": "+0.434",
    "neumatico": "SOFT"
@@ -125,7 +125,7 @@
    "q2": "1:24.713",
    "q3": "1:24.966",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 18,
    "dif": "+1.010",
    "neumatico": "SOFT"
@@ -139,7 +139,7 @@
    "q2": "1:25.053",
    "q3": "1:25.219",
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 17,
    "dif": "+1.263",
    "neumatico": "SOFT"
@@ -314,14 +314,14 @@
   }
  ],
  "fuente": "F1 Live Timing",
- "detalle": "Q3 en curso",
+ "detalle": "Qualy terminada (provisional)",
  "sesion": {
   "key": 11432,
   "nombre": "Qualifying",
   "tipo": "Qualifying",
   "gp": "Abu Dhabi Grand Prix",
   "meeting_key": 1302,
-  "estado_feed": "Started"
+  "estado_feed": "Finished"
  },
  "pista": {
   "estado": "1",
@@ -329,16 +329,6 @@
  },
  "corte": "1:30.462",
  "mensajes": [
-  {
-   "utc": "2026-12-05T14:50:48",
-   "texto": "CLEAR IN TRACK SECTOR 19",
-   "bandera": "CLEAR"
-  },
-  {
-   "utc": "2026-12-05T14:50:48",
-   "texto": "CLEAR IN TRACK SECTOR 18",
-   "bandera": "CLEAR"
-  },
   {
    "utc": "2026-12-05T14:54:00",
    "texto": "GREEN LIGHT - PIT EXIT OPEN",
@@ -348,13 +338,23 @@
    "utc": "2026-12-05T15:06:23",
    "texto": "CAR 6 (HAD) TIME 1:24.101 DELETED - TRACK LIMITS AT TURN 1 LAP 15 19:05:02",
    "bandera": null
+  },
+  {
+   "utc": "2026-12-05T15:07:00",
+   "texto": "CHEQUERED FLAG",
+   "bandera": "CHEQUERED"
+  },
+  {
+   "utc": "2026-12-05T15:07:29",
+   "texto": "FIRST CAR TO TAKE THE FLAG - CAR 12 (ANT)",
+   "bandera": null
   }
  ],
  "colector": {
   "conectado": true,
-  "reconexiones": 1,
-  "ultimo_dato": "2026-12-05T15:07:02.065Z",
-  "mensajes": 11209,
+  "reconexiones": 0,
+  "ultimo_dato": "2026-12-05T15:08:54.937Z",
+  "mensajes": 11482,
   "errores": 0,
   "version": "1.1"
  }
