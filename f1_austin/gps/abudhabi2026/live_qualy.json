@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T14:12:07.848Z",
+ "actualizado": "2026-12-05T14:14:31.021Z",
  "estado": "en_vivo",
  "segmento": 1,
- "reloj": "05:53",
+ "reloj": "03:29",
  "pilotos": [
   {
    "acr": "HAD",
@@ -41,8 +41,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+0.436",
    "neumatico": "SOFT"
   },
@@ -69,8 +69,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+0.480",
    "neumatico": "SOFT"
   },
@@ -83,8 +83,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+0.484",
    "neumatico": "SOFT"
   },
@@ -97,8 +97,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+0.598",
    "neumatico": "SOFT"
   },
@@ -111,8 +111,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+0.759",
    "neumatico": "SOFT"
   },
@@ -125,8 +125,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+0.868",
    "neumatico": "SOFT"
   },
@@ -139,8 +139,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+1.061",
    "neumatico": "SOFT"
   },
@@ -153,8 +153,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+1.063",
    "neumatico": "SOFT"
   },
@@ -167,8 +167,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+1.295",
    "neumatico": "SOFT"
   },
@@ -181,8 +181,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+1.381",
    "neumatico": "SOFT"
   },
@@ -195,8 +195,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 6,
+   "en_pits": false,
+   "vueltas": 7,
    "dif": "+1.507",
    "neumatico": "SOFT"
   },
@@ -209,8 +209,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+1.535",
    "neumatico": "SOFT"
   },
@@ -223,8 +223,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 6,
+   "en_pits": false,
+   "vueltas": 7,
    "dif": "+1.576",
    "neumatico": "SOFT"
   },
@@ -237,8 +237,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 3,
+   "en_pits": false,
+   "vueltas": 4,
    "dif": "+1.618",
    "neumatico": "SOFT"
   },
@@ -251,8 +251,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 6,
+   "en_pits": false,
+   "vueltas": 7,
    "dif": "+1.914",
    "neumatico": "SOFT"
   },
@@ -265,8 +265,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 6,
+   "en_pits": false,
+   "vueltas": 7,
    "dif": "+2.050",
    "neumatico": "SOFT"
   },
@@ -279,8 +279,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 6,
+   "en_pits": false,
+   "vueltas": 7,
    "dif": "+2.457",
    "neumatico": "SOFT"
   },
@@ -293,8 +293,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 6,
+   "en_pits": false,
+   "vueltas": 7,
    "dif": "+2.641",
    "neumatico": "SOFT"
   },
@@ -307,8 +307,8 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": true,
-   "vueltas": 6,
+   "en_pits": false,
+   "vueltas": 7,
    "dif": "+2.666",
    "neumatico": "SOFT"
   }
@@ -330,11 +330,6 @@
  "corte": "1:30.462",
  "mensajes": [
   {
-   "utc": "2026-12-05T14:00:00",
-   "texto": "GREEN LIGHT - PIT EXIT OPEN",
-   "bandera": "GREEN"
-  },
-  {
    "utc": "2026-12-05T14:04:31",
    "texto": "CAR 18 (STR) TIME 1:29.441 DELETED - TRACK LIMITS AT TURN 6 LAP 3 18:02:48",
    "bandera": null
@@ -348,13 +343,18 @@
    "utc": "2026-12-05T14:10:35",
    "texto": "CAR 27 (HUL) LAP DELETED - TRACK LIMITS AT TURN 1 LAP 4 18:08:25",
    "bandera": null
+  },
+  {
+   "utc": "2026-12-05T14:12:22",
+   "texto": "CAR 27 (HUL) LAP 4 WILL BE REINSTATED",
+   "bandera": null
   }
  ],
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-12-05T14:12:06.846Z",
-  "mensajes": 3417,
+  "ultimo_dato": "2026-12-05T14:14:31.021Z",
+  "mensajes": 3600,
   "errores": 0,
   "version": "1.1"
  }
