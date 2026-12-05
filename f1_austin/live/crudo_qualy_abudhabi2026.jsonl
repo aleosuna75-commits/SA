@@ -5432,3 +5432,19 @@
 {"t": 1796480412.794426, "m": {"type": 6}}
 {"t": 1796480419.4602644, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:20:19.4022135Z", "_kf": true}, "2026-12-05T14:20:19.148Z"]}}
 {"t": 1796480427.7967145, "m": {"type": 6}}
+{"t": 1796480434.4731073, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:20:34.4078616Z", "_kf": true}, "2026-12-05T14:20:34.18Z"]}}
+{"t": 1796480443.7954197, "m": {"type": 6}}
+{"t": 1796480447.1961067, "m": {"type": 1, "target": "feed", "arguments": ["RaceControlMessages", {"Messages": {"9": {"Utc": "2026-12-05T14:20:45", "Category": "Other", "Message": "FIA STEWARDS: Q1 INCIDENT INVOLVING CAR 81 (PIA) WILL BE INVESTIGATED AFTER THE SESSION - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA TIME"}}}, "2026-12-05T14:20:45.148Z"]}}
+{"t": 1796480449.4836578, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:20:49.4233819Z", "_kf": true}, "2026-12-05T14:20:49.233Z"]}}
+{"t": 1796480459.7976143, "m": {"type": 6}}
+{"t": 1796480464.4801683, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:21:04.4232523Z", "_kf": true}, "2026-12-05T14:21:04.283Z"]}}
+{"t": 1796480475.7967389, "m": {"type": 6}}
+{"t": 1796480479.4910636, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:21:19.4368963Z", "_kf": true}, "2026-12-05T14:21:19.317Z"]}}
+{"t": 1796480490.7940254, "m": {"type": 6}}
+{"t": 1796480494.5072536, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:21:34.4520326Z", "_kf": true}, "2026-12-05T14:21:34.364Z"]}}
+{"t": 1796480506.7933712, "m": {"type": 6}}
+{"t": 1796480509.541057, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:21:49.4662257Z", "_kf": true}, "2026-12-05T14:21:49.413Z"]}}
+{"t": 1796480521.7925935, "m": {"type": 6}}
+{"t": 1796480524.5562, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:22:04.4749214Z", "_kf": true}, "2026-12-05T14:22:04.454Z"]}}
+{"t": 1796480536.8002965, "m": {"type": 6}}
+{"t": 1796480539.5449605, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:22:19.4905939Z", "_kf": true}, "2026-12-05T14:22:17.383Z"]}}
