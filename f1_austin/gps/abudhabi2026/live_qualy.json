@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T14:30:02.125Z",
+ "actualizado": "2026-12-05T14:30:18.633Z",
  "estado": "en_vivo",
  "segmento": 2,
- "reloj": "09:58",
+ "reloj": "09:42",
  "pilotos": [
   {
    "acr": "HAD",
@@ -75,9 +75,23 @@
    "neumatico": "SOFT"
   },
   {
+   "acr": "NOR",
+   "num": 1,
+   "pos": 6,
+   "mejor": null,
+   "q1": "1:25.303",
+   "q2": null,
+   "q3": null,
+   "eliminado_en": null,
+   "en_pits": false,
+   "vueltas": 8,
+   "dif": null,
+   "neumatico": "SOFT"
+  },
+  {
    "acr": "LAW",
    "num": 30,
-   "pos": 6,
+   "pos": 7,
    "mejor": null,
    "q1": "1:25.375",
    "q2": null,
@@ -91,7 +105,7 @@
   {
    "acr": "HUL",
    "num": 27,
-   "pos": 7,
+   "pos": 8,
    "mejor": null,
    "q1": "1:25.414",
    "q2": null,
@@ -105,7 +119,7 @@
   {
    "acr": "BOR",
    "num": 5,
-   "pos": 8,
+   "pos": 9,
    "mejor": null,
    "q1": "1:25.476",
    "q2": null,
@@ -119,7 +133,7 @@
   {
    "acr": "GAS",
    "num": 10,
-   "pos": 9,
+   "pos": 10,
    "mejor": null,
    "q1": "1:25.503",
    "q2": null,
@@ -133,7 +147,7 @@
   {
    "acr": "BEA",
    "num": 87,
-   "pos": 10,
+   "pos": 11,
    "mejor": null,
    "q1": "1:25.602",
    "q2": null,
@@ -147,7 +161,7 @@
   {
    "acr": "COL",
    "num": 43,
-   "pos": 11,
+   "pos": 12,
    "mejor": null,
    "q1": "1:25.738",
    "q2": null,
@@ -161,7 +175,7 @@
   {
    "acr": "RUS",
    "num": 63,
-   "pos": 12,
+   "pos": 13,
    "mejor": null,
    "q1": "1:24.965",
    "q2": null,
@@ -175,7 +189,7 @@
   {
    "acr": "PIA",
    "num": 81,
-   "pos": 13,
+   "pos": 14,
    "mejor": null,
    "q1": "1:25.028",
    "q2": null,
@@ -189,23 +203,9 @@
   {
    "acr": "ANT",
    "num": 12,
-   "pos": 14,
-   "mejor": null,
-   "q1": "1:25.142",
-   "q2": null,
-   "q3": null,
-   "eliminado_en": null,
-   "en_pits": false,
-   "vueltas": 7,
-   "dif": null,
-   "neumatico": "SOFT"
-  },
-  {
-   "acr": "NOR",
-   "num": 1,
    "pos": 15,
    "mejor": null,
-   "q1": "1:25.303",
+   "q1": "1:25.142",
    "q2": null,
    "q3": null,
    "eliminado_en": null,
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 1,
-  "ultimo_dato": "2026-12-05T14:30:02.125Z",
-  "mensajes": 6129,
+  "ultimo_dato": "2026-12-05T14:30:18.633Z",
+  "mensajes": 6226,
   "errores": 0,
   "version": "1.1"
  }
