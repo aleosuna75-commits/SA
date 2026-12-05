@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-05T14:11:52.900Z",
+ "actualizado": "2026-12-05T14:12:07.848Z",
  "estado": "en_vivo",
  "segmento": 1,
- "reloj": "06:08",
+ "reloj": "05:53",
  "pilotos": [
   {
    "acr": "HAD",
@@ -265,7 +265,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+2.050",
    "neumatico": "SOFT"
@@ -307,7 +307,7 @@
    "q2": null,
    "q3": null,
    "eliminado_en": null,
-   "en_pits": false,
+   "en_pits": true,
    "vueltas": 6,
    "dif": "+2.666",
    "neumatico": "SOFT"
@@ -353,8 +353,8 @@
  "colector": {
   "conectado": true,
   "reconexiones": 0,
-  "ultimo_dato": "2026-12-05T14:11:51.899Z",
-  "mensajes": 3400,
+  "ultimo_dato": "2026-12-05T14:12:06.846Z",
+  "mensajes": 3417,
   "errores": 0,
   "version": "1.1"
  }

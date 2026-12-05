@@ -3406,3 +3406,16 @@
 {"t": 1796479914.8110757, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"18": {"Sectors": {"2": {"PreviousValue": "37.832"}}}}}, "2026-12-05T14:11:52.75Z"]}}
 {"t": 1796479917.0571127, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Sectors": {"2": {"Segments": {"6": {"Status": 2048}}}}}}}, "2026-12-05T14:11:54.982Z"]}}
 {"t": 1796479918.9757743, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"14": {"Sectors": {"2": {"Segments": {"7": {"Status": 2048}}}}}}}, "2026-12-05T14:11:56.915Z"]}}
+{"t": 1796479921.5489452, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Sectors": {"2": {"Segments": {"7": {"Status": 2048}}}}}}}, "2026-12-05T14:11:59.482Z"]}}
+{"t": 1796479924.0640752, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"14": {"Sectors": {"2": {"Segments": {"9": {"Status": 2064}}}}}}}, "2026-12-05T14:12:01.901Z"]}}
+{"t": 1796479924.0647051, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"14": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-12-05T14:12:01.947Z"]}}
+{"t": 1796479924.1288888, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"14": {"InPit": true, "Status": 80, "NumberOfPitStops": 2, "Sectors": {"2": {"PersonalFastest": true}}}}}, "2026-12-05T14:12:02.046Z"]}}
+{"t": 1796479924.2556818, "m": {"type": 1, "target": "feed", "arguments": ["Heartbeat", {"Utc": "2026-12-05T14:12:04.1976099Z", "_kf": true}, "2026-12-05T14:12:02.614Z"]}}
+{"t": 1796479925.4075034, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"14": {"Sectors": {"2": {"Value": "39.119", "PersonalFastest": false}}, "LastLapTime": {"Value": "1:45.174", "PersonalFastest": false}}}}, "2026-12-05T14:12:03.342Z"]}}
+{"t": 1796479925.8190393, "m": {"type": 6}}
+{"t": 1796479926.626142, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Sectors": {"2": {"Segments": {"9": {"Status": 2064}}}}}}}, "2026-12-05T14:12:04.563Z"]}}
+{"t": 1796479926.7545106, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Sectors": {"2": {"Segments": {"8": {"Status": 2064}}}}}}}, "2026-12-05T14:12:04.582Z"]}}
+{"t": 1796479926.8469305, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"InPit": true, "Status": 80, "NumberOfPitStops": 2, "Sectors": {"2": {"PersonalFastest": true}}}}}, "2026-12-05T14:12:04.782Z"]}}
+{"t": 1796479928.11649, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"11": {"Sectors": {"2": {"Value": "38.497", "PersonalFastest": false}}, "LastLapTime": {"Value": "1:42.553", "PersonalFastest": false}}}}, "2026-12-05T14:12:06.042Z"]}}
+{"t": 1796479928.1527038, "m": {"type": 1, "target": "feed", "arguments": ["TimingAppData", {"Lines": {"11": {"Stints": {"1": {"TotalLaps": 3}}}, "14": {"Stints": {"1": {"TotalLaps": 3}}}}}, "2026-12-05T14:12:06.062Z"]}}
+{"t": 1796479929.8263144, "m": {"type": 1, "target": "feed", "arguments": ["TimingData", {"Lines": {"14": {"Sectors": {"2": {"PreviousValue": "39.119"}}}, "11": {"Sectors": {"2": {"PreviousValue": "38.497"}}}}}, "2026-12-05T14:12:07.726Z"]}}
