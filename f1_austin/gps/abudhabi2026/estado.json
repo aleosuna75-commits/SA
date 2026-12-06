@@ -130,6 +130,15 @@
     "historial.json",
     "vueltas.json"
    ]
+  },
+  "post_carrera": {
+   "hecho": "2026-12-06T16:18:11Z",
+   "firma": "efc99a01a549",
+   "aciertos_top10": 8,
+   "ganador_real": "VER",
+   "archivos": [
+    "post_carrera.json"
+   ]
   }
  }
 }
