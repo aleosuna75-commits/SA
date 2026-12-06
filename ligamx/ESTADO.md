@@ -48,12 +48,8 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Vivo de la vuelta de semifinal Cruz Azul–Toluca (6-dic 03:00 UTC, ESPN 401931985), armado 02:41 UTC:
-- [x] Ida comprobada en actual.json (Toluca 2-1). observar arrancado; vivo/actual v224 («previo»); bucle vivo_relevo.sh.
-- [ ] Relevo hasta el final (exit 3 = observar terminó, 10 min después del final).
-- [ ] Cierre manual (§6.5): `pipeline.py auto`, set final de vivo, pruebas de la página (Chromium y WebKit), publicar,
-      `pipeline.py publicado`, borrar la tarea de cierre del sábado, bitácora, commit. pytest si cambió la fase.
-- [ ] Avisar al usuario el resultado de la serie S2.
+Nada pendiente (6-dic-2026, 05:35 UTC; S2 cerrada y avisada). Tarea de continuidad desactivada. Siguiente: vivo de la
+vuelta S1 Chivas–Monterrey (armar 07-dic 01:47 UTC).
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
@@ -407,3 +403,12 @@ en la base quedaron aceptadas.
   Cuypers, Rossi y De la Rosa. Chivas: Bryan González duda. Sin suspendidos. El modelo NO usa las bajas: para la vuelta
   da Cruz Azul 47.9 % y el mercado (DraftKings) 58.3 %, que sí refleja a los viajeros de Toluca. pytest 150/150 y página
   746/746; V50; vivo/actual v223.
+- 2026-12-06 05:30 UTC · Vuelta de semifinal S2: Cruz Azul 2-0 Toluca (Gabriel Fernández 56', José Paradela 68'; al
+  descanso 0-0). Avanza Cruz Azul, global 3-2 tras perder 2-1 la ida (el modelo le daba 47.9 % de avanzar; el mercado
+  58.3 %, con los 9 viajeros de Toluca a Doha). Sello: pick Cruz Azul (47.9 %) acertado, marcador 1-1 fallado;
+  combinada segura completa (4/4), equilibrada 2/4, atrevida 0/4. Acumulado (21 sellados): 10 aciertos 1X2, 2 marcadores
+  exactos, log-loss 1.048; seguras completas 8/21. Campeón tras `auto`: Cruz Azul 55.9 %, Chivas 35.0 %, Monterrey 9.1 %.
+  Vivo: armado 02:41 (contenedor recién reiniciado; paquetes, modelo y WebKit intactos), vivo/actual v224→v233, observar
+  terminó 05:06. Cierre: pytest 224 ok + 1 omitida (cambió la fase), página 748/748 en Chromium y WebKit (WebKit tarda
+  5 min 26 s: el `timeout 280` lo cortó la primera vez; usar ≥ 560 s), V51, `publicado`; tarea de cierre del sábado
+  borrada. Sin Toluca en la final, la prensa la daba para 10 y 13-dic (confirmar tras la S1 del domingo).
