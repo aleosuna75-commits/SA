@@ -48,7 +48,12 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Nada pendiente (5-dic-2026, 08:00 UTC). Tarea de continuidad desactivada.
+Vivo de la vuelta de semifinal Cruz Azul–Toluca (6-dic 03:00 UTC, ESPN 401931985), armado 02:41 UTC:
+- [x] Ida comprobada en actual.json (Toluca 2-1). observar arrancado; vivo/actual v224 («previo»); bucle vivo_relevo.sh.
+- [ ] Relevo hasta el final (exit 3 = observar terminó, 10 min después del final).
+- [ ] Cierre manual (§6.5): `pipeline.py auto`, set final de vivo, pruebas de la página (Chromium y WebKit), publicar,
+      `pipeline.py publicado`, borrar la tarea de cierre del sábado, bitácora, commit. pytest si cambió la fase.
+- [ ] Avisar al usuario el resultado de la serie S2.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
