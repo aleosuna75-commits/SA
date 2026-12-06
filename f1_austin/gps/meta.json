@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T15:16:54Z",
+ "actualizado": "2026-12-06T15:15:33Z",
  "actual": "abudhabi2026",
  "gps": [
   {
@@ -336,7 +336,7 @@
    "circuito": "Circuito de Yas Marina",
    "ciudad": "Abu Dabi, Emiratos Árabes Unidos",
    "fecha_texto": "Domingo 6 de diciembre de 2026",
-   "estado": "en_curso",
+   "estado": "terminado",
    "fases": [
     {
      "clave": "fp1",
@@ -386,7 +386,7 @@
      "fin_utc": "2026-12-06T15:00:00Z",
      "fecha_local": "Domingo 6 de diciembre",
      "hora_local": "5:00 PM",
-     "estado": "proximo"
+     "estado": "terminado"
     }
    ],
    "meeting_key": 1302,
