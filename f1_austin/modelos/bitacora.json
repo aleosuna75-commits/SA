@@ -1,47 +1,47 @@
 {
- "actualizado": "2026-11-29T23:03:30Z",
+ "actualizado": "2026-12-06T17:06:54Z",
  "campeones": {
   "qualy_fp1": {
    "modelo": "selección automática (hoy elige Ridge)",
    "variante": "base",
    "desde": "2026-11-09T03:27:13Z",
    "metricas": {
-    "top10_hits": 8.1159,
-    "top10_hits_reciente": 8.375,
-    "pole": 0.319,
-    "mae": 2.97,
-    "spearman": 0.7592,
-    "top3_hits": 1.725
+    "top10_hits": 8.1429,
+    "top10_hits_reciente": 8.5,
+    "pole": 0.314,
+    "mae": 2.956,
+    "spearman": 0.7615,
+    "top3_hits": 1.714
    },
-   "n_gp": 69
+   "n_gp": 70
   },
   "qualy_fp2": {
    "modelo": "selección automática (hoy elige Random Forest)",
    "variante": "base",
    "desde": "2026-11-09T03:27:13Z",
    "metricas": {
-    "top10_hits": 8.1714,
-    "top10_hits_reciente": 8.375,
-    "pole": 0.357,
-    "mae": 2.84,
-    "spearman": 0.7802,
-    "top3_hits": 1.814
+    "top10_hits": 8.1831,
+    "top10_hits_reciente": 8.5,
+    "pole": 0.352,
+    "mae": 2.823,
+    "spearman": 0.7825,
+    "top3_hits": 1.789
    },
-   "n_gp": 70
+   "n_gp": 71
   },
   "qualy_fp3": {
    "modelo": "selección automática (hoy elige Ensamble total (Ridge+árboles+rankers))",
    "variante": "base",
    "desde": "2026-11-09T03:27:13Z",
    "metricas": {
-    "top10_hits": 8.1857,
-    "top10_hits_reciente": 8.375,
-    "pole": 0.414,
-    "mae": 2.736,
-    "spearman": 0.7894,
-    "top3_hits": 1.786
+    "top10_hits": 8.2113,
+    "top10_hits_reciente": 8.625,
+    "pole": 0.408,
+    "mae": 2.718,
+    "spearman": 0.7916,
+    "top3_hits": 1.775
    },
-   "n_gp": 70
+   "n_gp": 71
   },
   "carrera": {
    "modelo": "Simulador Monte Carlo de carrera (Simulador original: salida, ritmo de tanda larga, gap de qualy, forma de piloto/equipo con interacción por posición de salida, facilidad de rebase, ruido de 1.ª vuelta y abandonos)",
@@ -134,6 +134,21 @@
     "podio": 2,
     "mae": 1.68
    }
+  },
+  {
+   "slug": "abudhabi2026",
+   "gp": "Gran Premio de Abu Dabi",
+   "qualy": {
+    "aciertos": 10,
+    "pole_ok": false,
+    "mae": 1.36
+   },
+   "carrera": {
+    "aciertos": 8,
+    "ganador_ok": false,
+    "podio": 1,
+    "mae": 2.42
+   }
   }
  ],
  "cambios": [],
@@ -146,318 +161,16 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1159,
-    "reciente": 8.375,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:12Z"
+    "valor": 8.1429,
+    "reciente": 8.5,
+    "n_gp": 70,
+    "fecha": "2026-12-06T17:06:42Z"
    }
   },
   {
    "tarea": "qualy_fp1",
    "variante": "rf_fijo",
    "descripcion": "Random Forest fijo (sin selección automática del modelo)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1159,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:12Z",
-    "diferencia_vs_campeon": 0.0,
-    "ee": 0.0358,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp1",
-   "variante": "ens_arboles_fijo",
-   "descripcion": "Ensamble de árboles fijo (RF+ET+GB+XGB+LGB, promedio de rankings)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1014,
-    "reciente": 8.375,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:13Z",
-    "diferencia_vs_campeon": -0.0145,
-    "ee": 0.0526,
-    "diferencia_reciente": 0.0,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp1",
-   "variante": "ens_rf_et_ridge",
-   "descripcion": "Ensamble RF+ET+Ridge (promedio de rankings)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1159,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:13Z",
-    "diferencia_vs_campeon": 0.0,
-    "ee": 0.0413,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp1",
-   "variante": "ens_rf_rankers",
-   "descripcion": "Ensamble RF+ET+LambdaRank+XGBoost Ranker (regresión + ranking)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.058,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:13Z",
-    "diferencia_vs_campeon": -0.058,
-    "ee": 0.0542,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp1",
-   "variante": "rf_hojas2",
-   "descripcion": "Random Forest con hojas más chicas (min_samples_leaf=2, max_features=0.3)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.087,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:13Z",
-    "diferencia_vs_campeon": -0.029,
-    "ee": 0.046,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp1",
-   "variante": "rf_recencia_fuerte",
-   "descripcion": "Random Forest con más peso a lo reciente (2026 x6, 2025 x2, antes x1)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1304,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:13Z",
-    "diferencia_vs_campeon": 0.0145,
-    "ee": 0.0386,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp1",
-   "variante": "rf_pesos_planos",
-   "descripcion": "Random Forest sin pesos por recencia (todos x1)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1014,
-    "reciente": 8.375,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:13Z",
-    "diferencia_vs_campeon": -0.0145,
-    "ee": 0.0438,
-    "diferencia_reciente": 0.0,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp1",
-   "variante": "rf_sin_circuito",
-   "descripcion": "Random Forest sin el historial del piloto en el circuito (h_circ_*)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1159,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:13Z",
-    "diferencia_vs_campeon": 0.0,
-    "ee": 0.0506,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp1",
-   "variante": "rf_sin_sectores",
-   "descripcion": "Random Forest sin sectores ni velocidades punta (menos variables ruidosas)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.087,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:14Z",
-    "diferencia_vs_campeon": -0.029,
-    "ee": 0.0356,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp1",
-   "variante": "rf_debutantes_equipo",
-   "descripcion": "Random Forest con prior de debutantes por escudería (forma de qualy del equipo + 2)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.0725,
-    "reciente": 8.25,
-    "n_gp": 69,
-    "fecha": "2026-11-29T23:03:14Z",
-    "diferencia_vs_campeon": -0.0435,
-    "ee": 0.0383,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp2",
-   "variante": "base",
-   "descripcion": "Configuración original: el walk-forward compara el catálogo (baselines, Ridge, RF, ET, GB, XGBoost, LightGBM, rankers y 2 ensambles) y usa el mejor por aciertos en el Top 10",
-   "estado": "campeon",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1714,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:14Z"
-   }
-  },
-  {
-   "tarea": "qualy_fp2",
-   "variante": "rf_fijo",
-   "descripcion": "Random Forest fijo (sin selección automática del modelo)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.2,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:14Z",
-    "diferencia_vs_campeon": 0.0286,
-    "ee": 0.0201,
-    "diferencia_reciente": 0.0,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp2",
-   "variante": "ens_arboles_fijo",
-   "descripcion": "Ensamble de árboles fijo (RF+ET+GB+XGB+LGB, promedio de rankings)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1571,
-    "reciente": 8.25,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:14Z",
-    "diferencia_vs_campeon": -0.0143,
-    "ee": 0.0519,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp2",
-   "variante": "ens_rf_et_ridge",
-   "descripcion": "Ensamble RF+ET+Ridge (promedio de rankings)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.2,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:14Z",
-    "diferencia_vs_campeon": 0.0286,
-    "ee": 0.0406,
-    "diferencia_reciente": 0.0,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp2",
-   "variante": "ens_rf_rankers",
-   "descripcion": "Ensamble RF+ET+LambdaRank+XGBoost Ranker (regresión + ranking)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1571,
-    "reciente": 8.25,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:14Z",
-    "diferencia_vs_campeon": -0.0143,
-    "ee": 0.0519,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp2",
-   "variante": "rf_hojas2",
-   "descripcion": "Random Forest con hojas más chicas (min_samples_leaf=2, max_features=0.3)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1571,
-    "reciente": 8.25,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:14Z",
-    "diferencia_vs_campeon": -0.0143,
-    "ee": 0.0321,
-    "diferencia_reciente": -0.125,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp2",
-   "variante": "rf_recencia_fuerte",
-   "descripcion": "Random Forest con más peso a lo reciente (2026 x6, 2025 x2, antes x1)",
-   "estado": "retador",
-   "origen": "predefinido",
-   "ultima_metrica": {
-    "metrica": "top10_hits",
-    "valor": 8.1571,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:15Z",
-    "diferencia_vs_campeon": -0.0143,
-    "ee": 0.0249,
-    "diferencia_reciente": 0.0,
-    "pasa_regla": false
-   }
-  },
-  {
-   "tarea": "qualy_fp2",
-   "variante": "rf_pesos_planos",
-   "descripcion": "Random Forest sin pesos por recencia (todos x1)",
    "estado": "retador",
    "origen": "predefinido",
    "ultima_metrica": {
@@ -465,9 +178,311 @@
     "valor": 8.1429,
     "reciente": 8.375,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:15Z",
+    "fecha": "2026-12-06T17:06:42Z",
+    "diferencia_vs_campeon": 0.0,
+    "ee": 0.0352,
+    "diferencia_reciente": -0.125,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp1",
+   "variante": "ens_arboles_fijo",
+   "descripcion": "Ensamble de árboles fijo (RF+ET+GB+XGB+LGB, promedio de rankings)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1286,
+    "reciente": 8.5,
+    "n_gp": 70,
+    "fecha": "2026-12-06T17:06:42Z",
+    "diferencia_vs_campeon": -0.0143,
+    "ee": 0.0519,
+    "diferencia_reciente": 0.0,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp1",
+   "variante": "ens_rf_et_ridge",
+   "descripcion": "Ensamble RF+ET+Ridge (promedio de rankings)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1429,
+    "reciente": 8.375,
+    "n_gp": 70,
+    "fecha": "2026-12-06T17:06:43Z",
+    "diferencia_vs_campeon": 0.0,
+    "ee": 0.0407,
+    "diferencia_reciente": -0.125,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp1",
+   "variante": "ens_rf_rankers",
+   "descripcion": "Ensamble RF+ET+LambdaRank+XGBoost Ranker (regresión + ranking)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.0857,
+    "reciente": 8.375,
+    "n_gp": 70,
+    "fecha": "2026-12-06T17:06:43Z",
+    "diferencia_vs_campeon": -0.0571,
+    "ee": 0.0534,
+    "diferencia_reciente": -0.125,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp1",
+   "variante": "rf_hojas2",
+   "descripcion": "Random Forest con hojas más chicas (min_samples_leaf=2, max_features=0.3)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1,
+    "reciente": 8.25,
+    "n_gp": 70,
+    "fecha": "2026-12-06T17:06:43Z",
+    "diferencia_vs_campeon": -0.0429,
+    "ee": 0.0474,
+    "diferencia_reciente": -0.25,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp1",
+   "variante": "rf_recencia_fuerte",
+   "descripcion": "Random Forest con más peso a lo reciente (2026 x6, 2025 x2, antes x1)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1429,
+    "reciente": 8.25,
+    "n_gp": 70,
+    "fecha": "2026-12-06T17:06:43Z",
+    "diferencia_vs_campeon": 0.0,
+    "ee": 0.0407,
+    "diferencia_reciente": -0.25,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp1",
+   "variante": "rf_pesos_planos",
+   "descripcion": "Random Forest sin pesos por recencia (todos x1)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1286,
+    "reciente": 8.5,
+    "n_gp": 70,
+    "fecha": "2026-12-06T17:06:44Z",
+    "diferencia_vs_campeon": -0.0143,
+    "ee": 0.0431,
+    "diferencia_reciente": 0.0,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp1",
+   "variante": "rf_sin_circuito",
+   "descripcion": "Random Forest sin el historial del piloto en el circuito (h_circ_*)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1286,
+    "reciente": 8.25,
+    "n_gp": 70,
+    "fecha": "2026-12-06T17:06:44Z",
+    "diferencia_vs_campeon": -0.0143,
+    "ee": 0.0519,
+    "diferencia_reciente": -0.25,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp1",
+   "variante": "rf_sin_sectores",
+   "descripcion": "Random Forest sin sectores ni velocidades punta (menos variables ruidosas)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1143,
+    "reciente": 8.375,
+    "n_gp": 70,
+    "fecha": "2026-12-06T17:06:44Z",
     "diferencia_vs_campeon": -0.0286,
-    "ee": 0.0286,
+    "ee": 0.0351,
+    "diferencia_reciente": -0.125,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp1",
+   "variante": "rf_debutantes_equipo",
+   "descripcion": "Random Forest con prior de debutantes por escudería (forma de qualy del equipo + 2)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1,
+    "reciente": 8.375,
+    "n_gp": 70,
+    "fecha": "2026-12-06T17:06:44Z",
+    "diferencia_vs_campeon": -0.0429,
+    "ee": 0.0377,
+    "diferencia_reciente": -0.125,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp2",
+   "variante": "base",
+   "descripcion": "Configuración original: el walk-forward compara el catálogo (baselines, Ridge, RF, ET, GB, XGBoost, LightGBM, rankers y 2 ensambles) y usa el mejor por aciertos en el Top 10",
+   "estado": "campeon",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1831,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:44Z"
+   }
+  },
+  {
+   "tarea": "qualy_fp2",
+   "variante": "rf_fijo",
+   "descripcion": "Random Forest fijo (sin selección automática del modelo)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.2113,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:45Z",
+    "diferencia_vs_campeon": 0.0282,
+    "ee": 0.0198,
+    "diferencia_reciente": 0.0,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp2",
+   "variante": "ens_arboles_fijo",
+   "descripcion": "Ensamble de árboles fijo (RF+ET+GB+XGB+LGB, promedio de rankings)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1831,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:45Z",
+    "diferencia_vs_campeon": 0.0,
+    "ee": 0.0531,
+    "diferencia_reciente": 0.0,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp2",
+   "variante": "ens_rf_et_ridge",
+   "descripcion": "Ensamble RF+ET+Ridge (promedio de rankings)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.2113,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:45Z",
+    "diferencia_vs_campeon": 0.0282,
+    "ee": 0.04,
+    "diferencia_reciente": 0.0,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp2",
+   "variante": "ens_rf_rankers",
+   "descripcion": "Ensamble RF+ET+LambdaRank+XGBoost Ranker (regresión + ranking)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.169,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:45Z",
+    "diferencia_vs_campeon": -0.0141,
+    "ee": 0.0511,
+    "diferencia_reciente": 0.0,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp2",
+   "variante": "rf_hojas2",
+   "descripcion": "Random Forest con hojas más chicas (min_samples_leaf=2, max_features=0.3)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.169,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:45Z",
+    "diferencia_vs_campeon": -0.0141,
+    "ee": 0.0317,
+    "diferencia_reciente": 0.0,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp2",
+   "variante": "rf_recencia_fuerte",
+   "descripcion": "Random Forest con más peso a lo reciente (2026 x6, 2025 x2, antes x1)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.169,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:45Z",
+    "diferencia_vs_campeon": -0.0141,
+    "ee": 0.0245,
+    "diferencia_reciente": 0.0,
+    "pasa_regla": false
+   }
+  },
+  {
+   "tarea": "qualy_fp2",
+   "variante": "rf_pesos_planos",
+   "descripcion": "Random Forest sin pesos por recencia (todos x1)",
+   "estado": "retador",
+   "origen": "predefinido",
+   "ultima_metrica": {
+    "metrica": "top10_hits",
+    "valor": 8.1549,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:46Z",
+    "diferencia_vs_campeon": -0.0282,
+    "ee": 0.0282,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -480,12 +495,12 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1857,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:15Z",
-    "diferencia_vs_campeon": 0.0143,
-    "ee": 0.038,
+    "valor": 8.1972,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:46Z",
+    "diferencia_vs_campeon": 0.0141,
+    "ee": 0.0375,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -498,12 +513,12 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1857,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:15Z",
-    "diferencia_vs_campeon": 0.0143,
-    "ee": 0.0249,
+    "valor": 8.1972,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:46Z",
+    "diferencia_vs_campeon": 0.0141,
+    "ee": 0.0245,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -516,12 +531,12 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1571,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:15Z",
-    "diferencia_vs_campeon": -0.0143,
-    "ee": 0.0321,
+    "valor": 8.169,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:46Z",
+    "diferencia_vs_campeon": -0.0141,
+    "ee": 0.0317,
     "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
@@ -534,10 +549,10 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1857,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:15Z"
+    "valor": 8.2113,
+    "reciente": 8.625,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:46Z"
    }
   },
   {
@@ -548,13 +563,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.2286,
-    "reciente": 8.5,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:15Z",
-    "diferencia_vs_campeon": 0.0429,
-    "ee": 0.0429,
-    "diferencia_reciente": 0.125,
+    "valor": 8.2535,
+    "reciente": 8.625,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:47Z",
+    "diferencia_vs_campeon": 0.0423,
+    "ee": 0.0423,
+    "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
   },
@@ -566,13 +581,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.2286,
-    "reciente": 8.5,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:15Z",
-    "diferencia_vs_campeon": 0.0429,
-    "ee": 0.0377,
-    "diferencia_reciente": 0.125,
+    "valor": 8.2535,
+    "reciente": 8.625,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:47Z",
+    "diferencia_vs_campeon": 0.0423,
+    "ee": 0.0372,
+    "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
   },
@@ -584,13 +599,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.2143,
-    "reciente": 8.5,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:16Z",
-    "diferencia_vs_campeon": 0.0286,
-    "ee": 0.0454,
-    "diferencia_reciente": 0.125,
+    "valor": 8.2394,
+    "reciente": 8.625,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:47Z",
+    "diferencia_vs_campeon": 0.0282,
+    "ee": 0.0447,
+    "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
   },
@@ -602,13 +617,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.2,
-    "reciente": 8.5,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:16Z",
-    "diferencia_vs_campeon": 0.0143,
-    "ee": 0.0321,
-    "diferencia_reciente": 0.125,
+    "valor": 8.2254,
+    "reciente": 8.625,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:47Z",
+    "diferencia_vs_campeon": 0.0141,
+    "ee": 0.0317,
+    "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
   },
@@ -620,13 +635,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1714,
-    "reciente": 8.5,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:16Z",
-    "diferencia_vs_campeon": -0.0143,
-    "ee": 0.0519,
-    "diferencia_reciente": 0.125,
+    "valor": 8.1972,
+    "reciente": 8.625,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:47Z",
+    "diferencia_vs_campeon": -0.0141,
+    "ee": 0.0511,
+    "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
   },
@@ -638,13 +653,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1857,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:16Z",
+    "valor": 8.2113,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:48Z",
     "diferencia_vs_campeon": 0.0,
-    "ee": 0.0498,
-    "diferencia_reciente": 0.0,
+    "ee": 0.0491,
+    "diferencia_reciente": -0.125,
     "pasa_regla": false
    }
   },
@@ -656,13 +671,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1857,
-    "reciente": 8.5,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:16Z",
+    "valor": 8.2113,
+    "reciente": 8.625,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:48Z",
     "diferencia_vs_campeon": 0.0,
-    "ee": 0.0455,
-    "diferencia_reciente": 0.125,
+    "ee": 0.0449,
+    "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
   },
@@ -674,13 +689,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.2429,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:16Z",
-    "diferencia_vs_campeon": 0.0571,
-    "ee": 0.0494,
-    "diferencia_reciente": 0.0,
+    "valor": 8.2676,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:48Z",
+    "diferencia_vs_campeon": 0.0563,
+    "ee": 0.0487,
+    "diferencia_reciente": -0.125,
     "pasa_regla": false
    }
   },
@@ -692,13 +707,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.2286,
-    "reciente": 8.5,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:16Z",
-    "diferencia_vs_campeon": 0.0429,
-    "ee": 0.0474,
-    "diferencia_reciente": 0.125,
+    "valor": 8.2535,
+    "reciente": 8.625,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:48Z",
+    "diferencia_vs_campeon": 0.0423,
+    "ee": 0.0468,
+    "diferencia_reciente": 0.0,
     "pasa_regla": false
    }
   },
@@ -710,13 +725,13 @@
    "origen": "predefinido",
    "ultima_metrica": {
     "metrica": "top10_hits",
-    "valor": 8.1714,
-    "reciente": 8.375,
-    "n_gp": 70,
-    "fecha": "2026-11-29T23:03:17Z",
-    "diferencia_vs_campeon": -0.0143,
-    "ee": 0.0519,
-    "diferencia_reciente": 0.0,
+    "valor": 8.1972,
+    "reciente": 8.5,
+    "n_gp": 71,
+    "fecha": "2026-12-06T17:06:48Z",
+    "diferencia_vs_campeon": -0.0141,
+    "ee": 0.0511,
+    "diferencia_reciente": -0.125,
     "pasa_regla": false
    }
   },
@@ -731,7 +746,7 @@
     "valor": 0.8888,
     "reciente": 0.8942,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:17Z"
+    "fecha": "2026-12-06T17:06:49Z"
    }
   },
   {
@@ -745,7 +760,7 @@
     "valor": 0.8848,
     "reciente": 0.885,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:27Z",
+    "fecha": "2026-12-06T17:06:49Z",
     "diferencia_vs_campeon": -0.004,
     "ee": 0.0021,
     "diferencia_reciente": -0.0092,
@@ -763,7 +778,7 @@
     "valor": 0.8883,
     "reciente": 0.8932,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:28Z",
+    "fecha": "2026-12-06T17:06:50Z",
     "diferencia_vs_campeon": -0.0004,
     "ee": 0.0009,
     "diferencia_reciente": -0.001,
@@ -781,7 +796,7 @@
     "valor": 0.8889,
     "reciente": 0.8942,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:28Z",
+    "fecha": "2026-12-06T17:06:50Z",
     "diferencia_vs_campeon": 0.0001,
     "ee": 0.0009,
     "diferencia_reciente": 0.0,
@@ -799,7 +814,7 @@
     "valor": 0.8852,
     "reciente": 0.9007,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:28Z",
+    "fecha": "2026-12-06T17:06:50Z",
     "diferencia_vs_campeon": -0.0036,
     "ee": 0.0021,
     "diferencia_reciente": 0.0065,
@@ -817,7 +832,7 @@
     "valor": 0.887,
     "reciente": 0.8999,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:28Z",
+    "fecha": "2026-12-06T17:06:50Z",
     "diferencia_vs_campeon": -0.0017,
     "ee": 0.0014,
     "diferencia_reciente": 0.0057,
@@ -835,7 +850,7 @@
     "valor": 0.8885,
     "reciente": 0.8942,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:28Z",
+    "fecha": "2026-12-06T17:06:51Z",
     "diferencia_vs_campeon": -0.0002,
     "ee": 0.0022,
     "diferencia_reciente": 0.0,
@@ -853,7 +868,7 @@
     "valor": 0.8869,
     "reciente": 0.8938,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:28Z",
+    "fecha": "2026-12-06T17:06:51Z",
     "diferencia_vs_campeon": -0.0019,
     "ee": 0.0022,
     "diferencia_reciente": -0.0004,
@@ -871,7 +886,7 @@
     "valor": 0.8899,
     "reciente": 0.8995,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:29Z",
+    "fecha": "2026-12-06T17:06:51Z",
     "diferencia_vs_campeon": 0.0011,
     "ee": 0.0018,
     "diferencia_reciente": 0.0053,
@@ -889,7 +904,7 @@
     "valor": 0.8886,
     "reciente": 0.893,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:29Z",
+    "fecha": "2026-12-06T17:06:51Z",
     "diferencia_vs_campeon": -0.0001,
     "ee": 0.0009,
     "diferencia_reciente": -0.0012,
@@ -907,7 +922,7 @@
     "valor": 0.8848,
     "reciente": 0.8902,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:29Z",
+    "fecha": "2026-12-06T17:06:52Z",
     "diferencia_vs_campeon": -0.0039,
     "ee": 0.0029,
     "diferencia_reciente": -0.004,
@@ -925,7 +940,7 @@
     "valor": 0.8887,
     "reciente": 0.8938,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:29Z",
+    "fecha": "2026-12-06T17:06:52Z",
     "diferencia_vs_campeon": -0.0,
     "ee": 0.0009,
     "diferencia_reciente": -0.0004,
@@ -943,7 +958,7 @@
     "valor": 0.8882,
     "reciente": 0.8934,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:29Z",
+    "fecha": "2026-12-06T17:06:52Z",
     "diferencia_vs_campeon": -0.0005,
     "ee": 0.001,
     "diferencia_reciente": -0.0008,
@@ -961,7 +976,7 @@
     "valor": 0.8888,
     "reciente": 0.8942,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:29Z",
+    "fecha": "2026-12-06T17:06:52Z",
     "diferencia_vs_campeon": 0.0,
     "ee": 0.0009,
     "diferencia_reciente": 0.0,
@@ -979,7 +994,7 @@
     "valor": 0.8897,
     "reciente": 0.894,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:30Z",
+    "fecha": "2026-12-06T17:06:53Z",
     "diferencia_vs_campeon": 0.0009,
     "ee": 0.0014,
     "diferencia_reciente": -0.0002,
@@ -997,7 +1012,7 @@
     "valor": 0.8886,
     "reciente": 0.8931,
     "n_gp": 70,
-    "fecha": "2026-11-29T23:03:30Z",
+    "fecha": "2026-12-06T17:06:53Z",
     "diferencia_vs_campeon": -0.0002,
     "ee": 0.0009,
     "diferencia_reciente": -0.0011,
@@ -1023,12 +1038,12 @@
    }
   }
  ],
- "proxima_revision": "2026-12-06T15:15:00Z",
+ "proxima_revision": null,
  "regla": "Se adopta un retador sólo si su mejora media por GP en la métrica principal (qualy: aciertos en el Top 10; carrera: NDCG@10) supera 2 errores estándar sobre todos los GP del walk-forward (más si se prueban muchos retadores a la vez: 2,3 con 10), no empeora en los últimos 8 GP y sigue ganando al repetir la evaluación con otras 2 semillas aleatorias. Así un retador que sólo tuvo suerte (p. ej. el mismo modelo con otra semilla) no se adopta.",
  "ultimo_ciclo": {
-  "inicio": "2026-11-29T22:46:49Z",
-  "fin": "2026-11-29T23:03:30Z",
-  "segundos": 1001,
+  "inicio": "2026-12-06T17:01:03Z",
+  "fin": "2026-12-06T17:06:54Z",
+  "segundos": 351,
   "presupuesto_min": 40.0,
   "adoptados": {
    "qualy_fp1": null,

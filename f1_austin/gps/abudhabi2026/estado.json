@@ -139,6 +139,18 @@
    "archivos": [
     "post_carrera.json"
    ]
+  },
+  "mejora": {
+   "hecho": "2026-12-06T17:06:54Z",
+   "adoptados": {
+    "qualy_fp1": null,
+    "qualy_fp2": null,
+    "qualy_fp3": null,
+    "carrera": null
+   },
+   "archivos": [
+    "@bitacora"
+   ]
   }
  }
 }
