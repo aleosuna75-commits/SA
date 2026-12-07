@@ -1785,7 +1785,9 @@ function partidos() {
   if (sec) sec.hidden = !ps.length && !sueltas.length; /* sin nada por jugar la sección se retira (lo dice la banda bajo la portada); numerar() ajusta el menú */
   if (!ps.length && !sueltas.length) { ind.innerHTML = ''; return ''; }
   ps.forEach(function (p) { var k = p.etiqueta || 'Por jugar'; if (!(k in pos)) { pos[k] = grupos.length; grupos.push({ et: k, ps: [] }); } grupos[pos[k]].ps.push(p); });
-  sueltas.forEach(function (x) { var k = (FASE_C[x.s.fase] || 'Liguilla') + ' · ' + (x.n === 2 ? 'vuelta' : 'ida'); if (!(k in gpos)) { gpos[k] = gs.length; gs.push({ et: k, x: x, xs: [] }); } gs[gpos[k]].xs.push(x); });
+  /* la final es una sola serie: si ESPN todavía no publica ninguna de sus dos piernas, van juntas («Final · ida y vuelta») y no una por renglón */
+  var finJuntas = sueltas.filter(function (x) { return x.s.fase === 'final'; }).length >= 2;
+  sueltas.forEach(function (x) { var dos = finJuntas && x.s.fase === 'final', k = (FASE_C[x.s.fase] || 'Liguilla') + ' · ' + (dos ? 'ida y vuelta' : x.n === 2 ? 'vuelta' : 'ida'); if (!(k in gpos)) { gpos[k] = gs.length; gs.push({ et: k, x: x, xs: [], dos: dos }); } gs[gpos[k]].xs.push(x); });
   ind.innerHTML = '<nav class="indice" aria-label="Ir a un partido">' + ps.map(function (p) {
     return '<button type="button" data-ir="p-' + E(p.id) + '">' + esc(p.local, 30) + esc(p.visitante, 30) + '<span>' + E(abr(p.local)) + '–' + E(abr(p.visitante)) + '<small>' + fechaCorta(p.fecha_local) + ' · ' + E(p.hora_local) + '</small></span></button>';
   }).join('') + sueltas.map(function (x) {
@@ -1805,7 +1807,7 @@ function partidos() {
   var sinJornada = !hayCombinadaJornada();
   if (sueltas.length) h += '<ul class="francos a" id="nota-sueltas"><li>' + notaSueltas(sueltas, sinJornada) + '</li></ul>' +
     gs.map(function (g) {
-      var f = rangoFechas((obj(g.x.r.fechas) || {})[g.x.n === 2 ? 'vuelta' : 'ida']);
+      var fr = obj(g.x.r.fechas) || {}, f = rangoFechas(g.dos ? arr(fr.ida).concat(arr(fr.vuelta)) : fr[g.x.n === 2 ? 'vuelta' : 'ida']);
       return '<div class="grupo"><h3>' + E(g.et) + (f ? '<small>' + E(f) + '</small>' : '') + '</h3><div class="plegs">' + g.xs.map(function (x) { return parcial(x.l.local + ' vs ' + x.l.visitante, function () { return tarjetaPierna(x); }); }).join('') + '</div></div>';
     }).join('');
   else if (sinJornada) h += '<p class="nota" id="nota-sin-combinada">' + (ps.length && ps.every(function (p) { return p.fase === 'final'; })

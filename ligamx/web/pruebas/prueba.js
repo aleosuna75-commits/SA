@@ -429,6 +429,9 @@ async function revisaSegunDatos(ctx, url, etiqueta, movil, opciones, extra) {
       const filas = {}; px.cards.forEach(c => { (filas[c.caja[0]] = filas[c.caja[0]] || []).push(c.caja); });
       revisa(Object.values(filas).every(f => f.every(k => Math.abs(k[1] - f[0][1]) <= 1 && Math.abs(k[2] - f[0][2]) <= 1)) && Object.values(filas).some(f => f.length >= 2), etq + 'tarjetas compactas en renglones parejos, con la sede y el botón alineados abajo', JSON.stringify(Object.values(filas).map(f => f.map(k => k.join('/')))));
     }
+    /* la final es una sola serie: con sus dos piernas sin publicar en ESPN van juntas, no una por renglón (7-dic-2026) */
+    if (sueltas.filter(x => x.s.fase === 'final').length >= 2) revisa(px.grupos.filter(g => g.startsWith('Final · ida y vuelta')).length === 1 && !px.grupos.some(g => /^Final · (ida|vuelta)/.test(g) && !g.startsWith('Final · ida y vuelta')),
+      etq + 'las dos piernas de la final van juntas en un solo grupo («Final · ida y vuelta»)', JSON.stringify(px.grupos));
     /* el botón «Serie Cx» abre el detalle de esa serie en el cuadro */
     const k0 = sueltas[0].s.llave;
     await pg.click('#b-partidos .pleg [data-serie="' + k0 + '"]');
@@ -597,6 +600,17 @@ function conFinalEnCurso(d) {
   d.proyeccion.campeon.sort((a, b) => b.prob - a.prob);
   /* los resultados recientes mezclan rondas: la página los agrupa por ronda */
   d.ultimos_resultados.slice(0, 2).forEach(u => { u.etiqueta = 'Final, ida'; u.fase = 'final'; });
+}
+/* la final definida y ESPN todavía no la lista (como el 7-dic-2026): semifinales decididas, las dos piernas de la final sin día
+   ni hora; sólo los dos finalistas pueden ser campeones */
+function conFinalDefinida(d) {
+  conSemisDefinidas(d);
+  const t = d.liguilla.torneo, F = t.rondas[2].series[0];
+  t.rondas[1].series.forEach((s, i) => decidirSerie(s, 990000200 + 10 * i));
+  F.definida = true; F.alternativas = [];
+  const fin = [F.mejor.equipo, F.peor.equipo];
+  d.proyeccion.campeon.forEach(c => { c.prob = c.equipo === fin[0] ? F.p_avanza_mejor : c.equipo === fin[1] ? F.p_avanza_peor : 0; });
+  d.proyeccion.campeon.sort((a, b) => b.prob - a.prob);
 }
 /* variantes de la copia fija «definido» (todas INVENTADAS a partir de ella): la serie la gana su favorito con marcadores a modo */
 function decidirSerie(s, base) {
@@ -1321,6 +1335,7 @@ async function correr(navegador, nombre, opciones) {
   await revisaSegunDatos(ctx, variante('semis', conSemisDefinidas, DOC_DEFINIDO), 'cuartos jugados y semifinales definidas', movil, opciones,
     { ahora: AHORA_DEFINIDO, foto: 'semis', plegs: 4, anuncio: 'Semifinales', chips: ['Terminada', 'Terminada', 'Terminada', 'Terminada', 'Definida', 'Definida', 'Proyectada'], estadoCuadro: /La final sigue la ruta de los favoritos\.$/ });
   await revisaSegunDatos(ctx, variante('terminada', conLiguillaTerminada, DOC_DEFINIDO), 'liguilla terminada', movil, opciones, { ahora: AHORA_DEFINIDO, foto: 'terminada', plegs: 0, chips: ['Terminada', 'Terminada', 'Terminada', 'Terminada', 'Terminada', 'Terminada', 'Terminada'] });
+  await revisaSegunDatos(ctx, variante('findef', conFinalDefinida, DOC_DEFINIDO), 'final definida (ESPN todavía no la lista)', movil, opciones, { ahora: AHORA_DEFINIDO, foto: 'findef', plegs: 2, chips: ['Terminada', 'Terminada', 'Terminada', 'Terminada', 'Terminada', 'Terminada', 'Definida'] });
   await revisaSegunDatos(ctx, variante('final', conFinalEnCurso, DOC_DEFINIDO), 'final a medio jugar (ida jugada)', movil, opciones, { ahora: AHORA_DEFINIDO, foto: 'final', chips: ['Terminada', 'Terminada', 'Terminada', 'Terminada', 'Terminada', 'Terminada', 'En curso'] });
   await alMomentoVuelta(ctx, movil);
   await alMomentoTrasLaFase(ctx, movil);
