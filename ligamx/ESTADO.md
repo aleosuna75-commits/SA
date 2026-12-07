@@ -149,6 +149,11 @@ en la base quedaron aceptadas.
   (`modelo/pred/ensamble.parquet` no guarda `x_rho`): que el arnés lo guarde o que `validar` lo recupere de
   `modelo/cache/M_ensamble.npz`.
 - [ ] Sesgo del simulador tras la ida (subestima ~10 puntos al que cierra en casa): reevaluar con la liguilla real.
+  **Primera lectura con la liguilla real (7-dic, 6 series del Apertura 2026, última foto de `salidas/historial/` entre ida y
+  vuelta):** P(avanza el mejor sembrado) media 0.620 antes de la serie y 0.602 tras la ida; avanzó el mejor en 4 de 6 (0.667).
+  Brier 0.168 antes y 0.211 tras la ida (pesa C3: América 79.8 % tras el 0-0 y avanzó Monterrey). Misma dirección que el
+  sesgo histórico (+6.5 puntos tras la ida) pero con n = 6 el error es de ~19 puntos: no decide nada. Sumar la final y
+  repetir con el Clausura 2027; el factor de vuelta (f 1.25-1.35) sigue sin adoptarse.
 - [ ] Retador "con mercado" (mezclar el modelo con los momios disponibles al pronosticar) evaluado sólo con
   pronósticos sellados. **Paso previo hecho el 16-nov (workflow 08):** cada sello guarda los momios del momento y su
   1X2 sin margen (Shin) en `mercado`; `desempeno.contra_mercado` califica al mercado en los mismos partidos (pareado,
@@ -434,3 +439,7 @@ en la base quedaron aceptadas.
   Chromium y WebKit) → van juntas en «Final · ida y vuelta», y la nota ya no promete «combinada de la ronda» (dice que en la
   final no la hay); variante de prueba nueva «final definida». Pruebas 829/829 en Chromium y WebKit, pytest 223 ok + 2
   omitidas; V53, `publicado`; cierre del domingo borrado; revisión del calendario de la final programada.
+- 2026-12-07 07:30 UTC · Corrida diaria: `auto` ok (0 jugados, 0 sellos nuevos; campeón igual: Cruz Azul 54.4 %), V54 (sólo
+  cambió la hora del corte), vivo/actual v246. ESPN todavía no lista la final (vivo-plan 96 h vacío); la revisión de las 23:00
+  UTC sigue programada. Bajas del 7-dic (frescas). Pendiente de mejora avanzado: primera lectura del sesgo del simulador con
+  las 6 series reales (ver «Pendientes de mejora»; no concluyente).
