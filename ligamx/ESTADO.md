@@ -48,11 +48,7 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Publicación de la final ya listada por ESPN (7-dic 23:00 UTC; ida 401938871 jue 10-dic 20:00 México = 11-dic 02:00 UTC,
-vuelta 401938872 dom 13-dic 20:07 = 14-dic 02:07 UTC):
-- [x] `pipeline.py auto` (2 sellos nuevos: las dos piernas); despertares en vivo programados (ver «Tareas programadas»).
-- [ ] Pruebas de página (Chromium y WebKit), publicar, `pipeline.py publicado`, set de vivo, bitácora, commit; avisar al
-      usuario con día, hora y pronóstico de las dos piernas y del campeón; desactivar la tarea de continuidad.
+Nada pendiente. La final ya está programada (despertares en vivo y revisiones de bajas en «Tareas programadas»).
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
@@ -453,3 +449,10 @@ en la base quedaron aceptadas.
   cambió la hora del corte), vivo/actual v246. ESPN todavía no lista la final (vivo-plan 96 h vacío); la revisión de las 23:00
   UTC sigue programada. Bajas del 7-dic (frescas). Pendiente de mejora avanzado: primera lectura del sesgo del simulador con
   las 6 series reales (ver «Pendientes de mejora»; no concluyente).
+- 2026-12-07 23:20 UTC · ESPN lista la final: ida 401938871 Cruz Azul–Chivas jue 10-dic 20:00 (Estadio Banorte), vuelta
+  401938872 Chivas–Cruz Azul dom 13-dic 20:07 (Akron). `auto`: 2 sellos nuevos. Ida: Cruz Azul 48.8 / empate 26.0 / Chivas
+  25.2 %, pick Cruz Azul, 1-1 (12.4 %); el mercado (DraftKings) da Cruz Azul 37.6 / 31.7 / 30.7 %. Vuelta: Chivas 41.6 /
+  27.2 / 31.3 %, pick Chivas, 1-1 (13.0 %). Campeón: Cruz Azul 54.4 %, Chivas 45.6 %. Pruebas 816/816 en Chromium y WebKit
+  (la captura de «datos de hoy» mostraba 19 días de cuenta regresiva por el reloj fijo que deja instalado una variante
+  anterior en el mismo contexto; sin reloj fijo la página da 3 días 2 h, correcto); V55, `publicado`, vivo/actual v247.
+  Despertares en vivo de las dos piernas y revisiones de bajas (9 y 12-dic) programados; continuidad desactivada.
