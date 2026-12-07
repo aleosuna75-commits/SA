@@ -240,3 +240,10 @@
 2026-12-06T05:06:58Z	accion=evaluar	quien=mejora.ciclo	modelo=dc	periodo=prueba	granularidad=dia	partidos=501	parcial=False	pid=2571	argv=pipeline.py auto
 2026-12-06T05:06:59Z	accion=evaluar	quien=mejora.ciclo	modelo=tiros	periodo=prueba	granularidad=dia	partidos=501	parcial=False	pid=2571	argv=pipeline.py auto
 2026-12-06T05:07:02Z	accion=lectura_pareadas	quien=mejora.adoptar	modelo=ensamble	pid=2571	argv=pipeline.py auto
+2026-12-07T04:22:57Z	accion=evaluar	quien=mejora.ciclo	modelo=ensamble	periodo=prueba	granularidad=dia	partidos=502	parcial=False	pid=3228	argv=pipeline.py auto
+2026-12-07T04:23:07Z	accion=evaluar	quien=mejora.ciclo	modelo=ajuste	periodo=prueba	granularidad=dia	partidos=502	parcial=False	pid=3228	argv=pipeline.py auto
+2026-12-07T04:23:17Z	accion=evaluar	quien=mejora.ciclo	modelo=elo	periodo=prueba	granularidad=dia	partidos=502	parcial=False	pid=3228	argv=pipeline.py auto
+2026-12-07T04:23:18Z	accion=evaluar	quien=mejora.ciclo	modelo=dc2	periodo=prueba	granularidad=dia	partidos=502	parcial=False	pid=3228	argv=pipeline.py auto
+2026-12-07T04:23:20Z	accion=evaluar	quien=mejora.ciclo	modelo=dc	periodo=prueba	granularidad=dia	partidos=502	parcial=False	pid=3228	argv=pipeline.py auto
+2026-12-07T04:23:22Z	accion=evaluar	quien=mejora.ciclo	modelo=tiros	periodo=prueba	granularidad=dia	partidos=502	parcial=False	pid=3228	argv=pipeline.py auto
+2026-12-07T04:23:25Z	accion=lectura_pareadas	quien=mejora.adoptar	modelo=ensamble	pid=3228	argv=pipeline.py auto
