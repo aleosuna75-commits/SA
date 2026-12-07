@@ -48,14 +48,17 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Vivo de la vuelta de semifinal Chivas–Monterrey (7-dic 02:07 UTC, ESPN 401931987), armado 01:48 UTC:
-- [x] Ida comprobada en actual.json (Monterrey 0-0 Chivas). observar arrancado (contenedor recién reiniciado); vivo/actual
-      v235 («previo»: Chivas 75.9 % de avanzar); bucle vivo_relevo.sh.
-- [ ] Relevo hasta el final (exit 3 = observar terminó).
-- [ ] Cierre manual (§6.5): `pipeline.py auto`, set final de vivo, pruebas de la página (Chromium y WebKit con timeout
-      ≥ 560 s), publicar, `pipeline.py publicado`, borrar la tarea de cierre del domingo, bitácora, commit. pytest (cambia la fase).
-- [ ] Avisar al usuario: quién avanzó en S1, la final definida (quién cierra en casa) y el campeón.
-- [ ] Revisar si ESPN ya lista la final (10 y 13-dic); si no, dejar una revisión programada. Bajas de los 2 finalistas.
+Cierre de la vuelta de semifinal Chivas–Monterrey (terminó 07-dic 04:11 UTC: **Chivas 1-1 Monterrey, avanza Chivas** por
+mejor lugar en la tabla, global 1-1). Final: **Cruz Azul–Chivas** (Chivas 1.º cierra en el Akron).
+- [x] Vivo relevado hasta el final (vivo/actual v244).
+- [ ] Esperar a que `observar` termine (exit 3 del relevo) y hacer el cierre (§6.5): `pipeline.py auto`, set final de vivo,
+      pruebas de la página (Chromium y WebKit con timeout ≥ 560 s), pytest (cambia la fase), publicar, `pipeline.py
+      publicado`, borrar la tarea de cierre `trig_01TrT51oEJWRgSCe487kFFpv`, bitácora, commit.
+- [ ] Workflow 16 (`notas/workflows/16_final_horarios_y_bajas.js`, `wf_a8c621ae-1cb`): horarios de la final según la prensa
+      y bajas de Cruz Azul y Chivas. Con su resultado: `config/torneo.json → liguilla.horarios_final` (+ `_estado`) y
+      `config/actualidad.json`; re-exportar, probar y publicar; si ESPN no lista la final, dejar revisión programada.
+- [ ] Avisar al usuario: quién avanzó en S1 (sello vs resultado, combinadas), la final (días, horas, quién cierra en casa)
+      y el campeón.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
