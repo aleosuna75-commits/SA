@@ -1771,6 +1771,8 @@ function tarjetaPierna(x) { /* tarjeta compacta: fase y pierna, llave, día y ho
 }
 function notaSueltas(sueltas, sinJornada) { /* qué falta de las piernas que ESPN todavía no publica (sólo formato) */
   var n = sueltas.length, ch = sueltas.filter(function (x) { return conHora(x.l); }).length, uno = n === 1;
+  /* en la final no hay combinada de la ronda (es un solo partido a la vez): no se promete */
+  sinJornada = sinJornada && !sueltas.every(function (x) { return x.s.fase === 'final'; });
   var luego = 'El pronóstico completo de cada partido (mercados y combinada)' + (sinJornada ? ', la combinada de la ronda' : '') + ' y el seguimiento en vivo llegan cuando ESPN ' + (uno ? 'lo publique.' : 'los publique.');
   if (ch === n) return '<b>Día y hora anunciados por la liga</b><span>Horas del centro de México. ' + (uno ? 'ESPN todavía no publica este partido. ' : 'ESPN todavía no publica estos ' + n + ' partidos. ') + luego + '</span>';
   if (ch) return '<b>Día y hora: ' + (n - ch === 1 ? 'uno por confirmar' : (n - ch) + ' por confirmar') + '</b><span>Los que ya los tienen son los anunciados por la liga (horas del centro de México); los demás muestran la ventana de la ronda. ESPN todavía no publica estos ' + n + ' partidos. ' + luego + '</span>';

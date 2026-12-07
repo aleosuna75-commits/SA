@@ -432,6 +432,7 @@ async function revisaSegunDatos(ctx, url, etiqueta, movil, opciones, extra) {
     /* la final es una sola serie: con sus dos piernas sin publicar en ESPN van juntas, no una por renglón (7-dic-2026) */
     if (sueltas.filter(x => x.s.fase === 'final').length >= 2) revisa(px.grupos.filter(g => g.startsWith('Final · ida y vuelta')).length === 1 && !px.grupos.some(g => /^Final · (ida|vuelta)/.test(g) && !g.startsWith('Final · ida y vuelta')),
       etq + 'las dos piernas de la final van juntas en un solo grupo («Final · ida y vuelta»)', JSON.stringify(px.grupos));
+    if (sueltas.every(x => x.s.fase === 'final')) revisa(!/combinada de la ronda/.test(px.nota), etq + 'con sólo piernas de la final, la nota no promete una «combinada de la ronda» (en la final no la hay)', px.nota);
     /* el botón «Serie Cx» abre el detalle de esa serie en el cuadro */
     const k0 = sueltas[0].s.llave;
     await pg.click('#b-partidos .pleg [data-serie="' + k0 + '"]');
