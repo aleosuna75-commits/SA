@@ -48,8 +48,14 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Nada pendiente (6-dic-2026, 05:35 UTC; S2 cerrada y avisada). Tarea de continuidad desactivada. Siguiente: vivo de la
-vuelta S1 Chivas–Monterrey (armar 07-dic 01:47 UTC).
+Vivo de la vuelta de semifinal Chivas–Monterrey (7-dic 02:07 UTC, ESPN 401931987), armado 01:48 UTC:
+- [x] Ida comprobada en actual.json (Monterrey 0-0 Chivas). observar arrancado (contenedor recién reiniciado); vivo/actual
+      v235 («previo»: Chivas 75.9 % de avanzar); bucle vivo_relevo.sh.
+- [ ] Relevo hasta el final (exit 3 = observar terminó).
+- [ ] Cierre manual (§6.5): `pipeline.py auto`, set final de vivo, pruebas de la página (Chromium y WebKit con timeout
+      ≥ 560 s), publicar, `pipeline.py publicado`, borrar la tarea de cierre del domingo, bitácora, commit. pytest (cambia la fase).
+- [ ] Avisar al usuario: quién avanzó en S1, la final definida (quién cierra en casa) y el campeón.
+- [ ] Revisar si ESPN ya lista la final (10 y 13-dic); si no, dejar una revisión programada. Bajas de los 2 finalistas.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
