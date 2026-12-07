@@ -1,6 +1,43 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-12-07T04:22:48Z",
+ "generado_utc": "2026-12-07T23:00:36Z",
  "fuente": "ESPN scoreboard mex.1",
- "partidos": []
+ "partidos": [
+  {
+   "id": "401938871",
+   "fecha_utc": "2026-12-11T02:00Z",
+   "fecha_local": "2026-12-10",
+   "hora_local": "20:00",
+   "fase": "final",
+   "pierna": "1",
+   "estado": "programado",
+   "local": "Cruz Azul",
+   "visitante": "Chivas",
+   "estadio": "Estadio Banorte",
+   "ciudad": "Mexico City",
+   "momios": {
+    "ml_l": 2.45,
+    "ml_e": 2.9,
+    "ml_v": 3.0,
+    "total_linea": 2.5,
+    "over": 2.0,
+    "under": 1.69,
+    "proveedor": "DraftKings"
+   }
+  },
+  {
+   "id": "401938872",
+   "fecha_utc": "2026-12-14T02:07Z",
+   "fecha_local": "2026-12-13",
+   "hora_local": "20:07",
+   "fase": "final",
+   "pierna": "2",
+   "estado": "programado",
+   "local": "Chivas",
+   "visitante": "Cruz Azul",
+   "estadio": "Estadio Akron",
+   "ciudad": "Guadalajara",
+   "momios": null
+  }
+ ]
 }

@@ -48,8 +48,11 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Nada pendiente. La revisión «Liga MX: calendario de la final» (`trig_01XkhJRz29DrD4oeRjipyd7a`, 7-dic 23:00 UTC) carga los
-horarios oficiales de la final y programa los despertares en vivo; la corrida diaria sigue.
+Publicación de la final ya listada por ESPN (7-dic 23:00 UTC; ida 401938871 jue 10-dic 20:00 México = 11-dic 02:00 UTC,
+vuelta 401938872 dom 13-dic 20:07 = 14-dic 02:07 UTC):
+- [x] `pipeline.py auto` (2 sellos nuevos: las dos piernas); despertares en vivo programados (ver «Tareas programadas»).
+- [ ] Pruebas de página (Chromium y WebKit), publicar, `pipeline.py publicado`, set de vivo, bitácora, commit; avisar al
+      usuario con día, hora y pronóstico de las dos piernas y del campeón; desactivar la tarea de continuidad.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
@@ -246,6 +249,13 @@ en la base quedaron aceptadas.
   ya lista la final, publica y programa los despertares en vivo (con tiempos extra y penales: vigilar también a +2 h y cierre
   a +3 h); si no, carga los horarios oficiales de la prensa en `config/torneo.json → liguilla.horarios_final` o se reprograma
   4 h después. Recuerda repasar las bajas de los finalistas el miércoles 9-dic.
+
+- Final (programado el 7-dic 23:02 UTC con el calendario de ESPN): ida jue 10 armar `trig_01Q6GwzuhNQ7o8eq1WDGyfQH`
+  (11-dic 01:40 UTC), vigilar `trig_01Ga5a6nXZp6e9cNaXVwgoSb` (03:00), cierre `trig_01RyWHsUb7ie7hrKAzhgPwzs` (04:30);
+  vuelta dom 13 armar `trig_01YRwCEQP6tkz7oBP5Ct91My` (14-dic 01:47), vigilar `trig_01LJTnD2FAPoTScmmtY7WnzF` (03:07) y
+  `trig_01BkKThz4RhAsoNeKF3bqYmP` (04:07, por tiempos extra), cierre `trig_017qZAB3j6t8FRvdUgndyMpy` (05:07; campeón:
+  resumen final y desactivar la diaria). Bajas: `trig_0159i1UXja4WQcvt2GS2ttbc` (9-dic 21:00 UTC, para la ida) y
+  `trig_01Q3p89xrNbHTovSzys3WHgR` (12-dic 21:00 UTC, para la vuelta).
 
 ## Bitácora
 - 2026-11-10 02:50 UTC · Reconocimiento: ESPN da resultados y estadísticas por partido; 143/153 jugados.

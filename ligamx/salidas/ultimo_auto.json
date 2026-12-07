@@ -1,19 +1,19 @@
 {
- "corrida_utc": "2026-12-07T07:20:48Z",
+ "corrida_utc": "2026-12-07T23:00:32Z",
  "pasos": {
   "datos": {
    "ok": true,
    "codigo": 0,
    "nuevos_jugados": 0,
    "reprogramados": 0,
-   "nuevos_en_calendario": 0,
+   "nuevos_en_calendario": 2,
    "momios_actualizados": 0,
    "tabla_coincide_con_espn": true,
-   "segundos": 5.3
+   "segundos": 4.6
   },
   "variables": {
    "ok": true,
-   "segundos": 5.3
+   "segundos": 4.2
   },
   "mejora": {
    "ok": true,
@@ -23,23 +23,28 @@
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  94 KB  modelo=ensamble  pendientes=0  sellos nuevos=0  53.2 s",
+    "/home/user/SA/ligamx/salidas/actual.json  132 KB  modelo=ensamble  pendientes=2  sellos nuevos=2  41.5 s",
     "campeón: Cruz Azul 0.544, Chivas 0.456, América 0.000, Atlas 0.000, Monterrey 0.000"
    ],
-   "segundos": 54.7
+   "segundos": 43.0
   },
   "vivo": {
    "ok": true,
-   "estado": "terminado_hoy",
-   "partidos": 1,
-   "siguiente": null,
+   "estado": "sin_partidos",
+   "partidos": 0,
+   "siguiente": {
+    "id": 401938871,
+    "inicio_utc": "2026-12-11T02:00:00Z",
+    "local": "Cruz Azul",
+    "visitante": "Chivas"
+   },
    "incrustado": true,
-   "segundos": 19.5
+   "segundos": 2.7
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.24 s"
+    "listo en 0.27 s"
    ],
    "segundos": 0.3
   }
@@ -47,24 +52,71 @@
  "errores": [],
  "nuevos_jugados": [],
  "reprogramados": [],
- "nuevos_en_calendario": [],
- "proximo_partido": null,
+ "nuevos_en_calendario": [
+  {
+   "id": "401938871",
+   "fecha_local": "2026-12-10",
+   "torneo": "Apertura 2026",
+   "fase": "final",
+   "local": "Cruz Azul",
+   "visitante": "Chivas",
+   "estado": "programado",
+   "fecha_utc": "2026-12-11T02:00Z"
+  },
+  {
+   "id": "401938872",
+   "fecha_local": "2026-12-13",
+   "torneo": "Apertura 2026",
+   "fase": "final",
+   "local": "Chivas",
+   "visitante": "Cruz Azul",
+   "estado": "programado",
+   "fecha_utc": "2026-12-14T02:07Z"
+  }
+ ],
+ "proximo_partido": {
+  "id": "401938871",
+  "fecha_utc": "2026-12-11T02:00Z",
+  "fecha_local": "2026-12-10",
+  "hora_local": "20:00",
+  "fase": "final",
+  "pierna": "1",
+  "estado": "programado",
+  "local": "Cruz Azul",
+  "visitante": "Chivas",
+  "estadio": "Estadio Banorte",
+  "ciudad": "Mexico City",
+  "momios": {
+   "ml_l": 2.45,
+   "ml_e": 2.9,
+   "ml_v": 3.0,
+   "total_linea": 2.5,
+   "over": 2.0,
+   "under": 1.69,
+   "proveedor": "DraftKings"
+  }
+ },
  "vivo": {
-  "estado": "terminado_hoy",
-  "partidos": 1,
-  "siguiente": null,
+  "estado": "sin_partidos",
+  "partidos": 0,
+  "siguiente": {
+   "id": 401938871,
+   "inicio_utc": "2026-12-11T02:00:00Z",
+   "local": "Cruz Azul",
+   "visitante": "Chivas"
+  },
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-07 01:21",
+ "corte_local": "2026-12-07 17:00",
  "campeon_top": [
   [
    "Cruz Azul",
-   0.544
+   0.5441
   ],
   [
    "Chivas",
-   0.456
+   0.4559
   ],
   [
    "América",
@@ -80,7 +132,7 @@
   ]
  ],
  "liguilla_en_curso": true,
- "pendientes": 0,
+ "pendientes": 2,
  "desempeno": {
   "n_calificados": 22,
   "acumulado": {
@@ -123,9 +175,8 @@
    }
   }
  },
- "huella": "72c03fd13009fa21e3fbec5281d7dd7c",
- "publicar": false,
+ "huella": "e8fda5d1145c984ce9e72aba3a381fde",
+ "publicar": true,
  "huella_publicada": "72c03fd13009fa21e3fbec5281d7dd7c",
- "segundos": 85.1,
- "publicado_utc": "2026-12-07T07:22:31Z"
+ "segundos": 54.9
 }
