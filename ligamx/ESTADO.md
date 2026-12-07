@@ -48,17 +48,8 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Cierre de la vuelta de semifinal Chivas–Monterrey (terminó 07-dic 04:11 UTC: **Chivas 1-1 Monterrey, avanza Chivas** por
-mejor lugar en la tabla, global 1-1). Final: **Cruz Azul–Chivas** (Chivas 1.º cierra en el Akron).
-- [x] Vivo relevado hasta el final (vivo/actual v244).
-- [ ] Esperar a que `observar` termine (exit 3 del relevo) y hacer el cierre (§6.5): `pipeline.py auto`, set final de vivo,
-      pruebas de la página (Chromium y WebKit con timeout ≥ 560 s), pytest (cambia la fase), publicar, `pipeline.py
-      publicado`, borrar la tarea de cierre `trig_01TrT51oEJWRgSCe487kFFpv`, bitácora, commit.
-- [ ] Workflow 16 (`notas/workflows/16_final_horarios_y_bajas.js`, `wf_a8c621ae-1cb`): horarios de la final según la prensa
-      y bajas de Cruz Azul y Chivas. Con su resultado: `config/torneo.json → liguilla.horarios_final` (+ `_estado`) y
-      `config/actualidad.json`; re-exportar, probar y publicar; si ESPN no lista la final, dejar revisión programada.
-- [ ] Avisar al usuario: quién avanzó en S1 (sello vs resultado, combinadas), la final (días, horas, quién cierra en casa)
-      y el campeón.
+Nada pendiente. La revisión «Liga MX: calendario de la final» (`trig_01XkhJRz29DrD4oeRjipyd7a`, 7-dic 23:00 UTC) carga los
+horarios oficiales de la final y programa los despertares en vivo; la corrida diaria sigue.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
@@ -244,6 +235,13 @@ en la base quedaron aceptadas.
   `trig_012nduTVucw7M4fSUBdyH8wt` (02:07) y `trig_01WTdsPsLDzkjiQPBT5LGmjA` (04:00), cierre `trig_01QDPVn8SjDjykn4iYmSU5VD`
   (05:30; avisa los cruces de semifinales y deja la revisión del calendario de semis).
 
+- Vivo de las semifinales: las tareas de cierre del sábado y del domingo (`trig_01TrT51oEJWRgSCe487kFFpv`) se borraron
+  porque los cierres se hicieron a mano al terminar cada partido.
+- «Liga MX: calendario de la final» (`trig_01XkhJRz29DrD4oeRjipyd7a`, una vez, 7-dic 23:00 UTC): `pipeline.py auto`; si ESPN
+  ya lista la final, publica y programa los despertares en vivo (con tiempos extra y penales: vigilar también a +2 h y cierre
+  a +3 h); si no, carga los horarios oficiales de la prensa en `config/torneo.json → liguilla.horarios_final` o se reprograma
+  4 h después. Recuerda repasar las bajas de los finalistas el miércoles 9-dic.
+
 ## Bitácora
 - 2026-11-10 02:50 UTC · Reconocimiento: ESPN da resultados y estadísticas por partido; 143/153 jugados.
 - 2026-11-10 03:00 UTC · Fase 1 lanzada en tres workflows paralelos.
@@ -421,3 +419,18 @@ en la base quedaron aceptadas.
   terminó 05:06. Cierre: pytest 224 ok + 1 omitida (cambió la fase), página 748/748 en Chromium y WebKit (WebKit tarda
   5 min 26 s: el `timeout 280` lo cortó la primera vez; usar ≥ 560 s), V51, `publicado`; tarea de cierre del sábado
   borrada. Sin Toluca en la final, la prensa la daba para 10 y 13-dic (confirmar tras la S1 del domingo).
+- 2026-12-07 05:25 UTC · Vuelta de semifinal S1: Chivas 1-1 Monterrey (Stefan Medina 17'; José Castillo 45'+5'; Fidel
+  Ambríz de Monterrey expulsado al 6'). Avanza Chivas por su mejor lugar en la tabla, global 1-1 (el modelo le daba 75.9 %
+  de avanzar). Sello: pick Chivas (49.7 %) fallado (empate 26.2 %), marcador 1-1 ACERTADO (12.5 %); combinadas segura 2/4,
+  equilibrada 2/4, atrevida 1/4. Acumulado (22 sellados): 10 aciertos 1X2 (45.5 %), 3 marcadores exactos, log-loss 1.062
+  (tercios 1.099); seguras completas 8/22, equilibradas 9/22, atrevidas 6/22; contra el mercado (21) 1.072 vs 1.048
+  (pocos partidos). **Final Cruz Azul–Chivas**: ida jue 10-dic en el Estadio Banorte, vuelta dom 13-dic en el Akron (Chivas,
+  1.º, cierra en casa; horarios por confirmar: la liga los anuncia el lunes 7). Campeón: Cruz Azul 54.4 %, Chivas 45.6 %;
+  ida pick Cruz Azul 48.8 % (1-1), vuelta pick Chivas 41.6 % (1-1). Vivo: armado 01:48, vivo/actual v235→v245, observar
+  terminó 04:22. Workflow 16 (`wf_a8c621ae-1cb`, 6 agentes, 0.62 M): horarios (sólo prensa sin hora oficial) y bajas de los
+  finalistas (Cruz Azul: Amaury García duda, Morales, Levy y Jiménez fuera, Rotondi con posible sanción de oficio; Chivas:
+  Ledezma duda tras lesionarse al 25', Cotorro duda, Tapias fuera; Romo y Miguel Gómez disponibles). Página: con las dos
+  piernas de la final sin calendario de ESPN, las tarjetas compactas quedaban una por renglón (falló «renglones parejos» en
+  Chromium y WebKit) → van juntas en «Final · ida y vuelta», y la nota ya no promete «combinada de la ronda» (dice que en la
+  final no la hay); variante de prueba nueva «final definida». Pruebas 829/829 en Chromium y WebKit, pytest 223 ok + 2
+  omitidas; V53, `publicado`; cierre del domingo borrado; revisión del calendario de la final programada.
