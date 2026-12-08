@@ -1,19 +1,19 @@
 {
- "corrida_utc": "2026-12-07T23:00:32Z",
+ "corrida_utc": "2026-12-08T07:20:35Z",
  "pasos": {
   "datos": {
    "ok": true,
    "codigo": 0,
    "nuevos_jugados": 0,
    "reprogramados": 0,
-   "nuevos_en_calendario": 2,
-   "momios_actualizados": 0,
+   "nuevos_en_calendario": 0,
+   "momios_actualizados": 1,
    "tabla_coincide_con_espn": true,
-   "segundos": 4.6
+   "segundos": 4.3
   },
   "variables": {
    "ok": true,
-   "segundos": 4.2
+   "segundos": 4.4
   },
   "mejora": {
    "ok": true,
@@ -23,10 +23,10 @@
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  132 KB  modelo=ensamble  pendientes=2  sellos nuevos=2  41.5 s",
+    "/home/user/SA/ligamx/salidas/actual.json  131 KB  modelo=ensamble  pendientes=2  sellos nuevos=1  45.3 s",
     "campeón: Cruz Azul 0.544, Chivas 0.456, América 0.000, Atlas 0.000, Monterrey 0.000"
    ],
-   "segundos": 43.0
+   "segundos": 46.7
   },
   "vivo": {
    "ok": true,
@@ -52,28 +52,7 @@
  "errores": [],
  "nuevos_jugados": [],
  "reprogramados": [],
- "nuevos_en_calendario": [
-  {
-   "id": "401938871",
-   "fecha_local": "2026-12-10",
-   "torneo": "Apertura 2026",
-   "fase": "final",
-   "local": "Cruz Azul",
-   "visitante": "Chivas",
-   "estado": "programado",
-   "fecha_utc": "2026-12-11T02:00Z"
-  },
-  {
-   "id": "401938872",
-   "fecha_local": "2026-12-13",
-   "torneo": "Apertura 2026",
-   "fase": "final",
-   "local": "Chivas",
-   "visitante": "Cruz Azul",
-   "estado": "programado",
-   "fecha_utc": "2026-12-14T02:07Z"
-  }
- ],
+ "nuevos_en_calendario": [],
  "proximo_partido": {
   "id": "401938871",
   "fecha_utc": "2026-12-11T02:00Z",
@@ -87,11 +66,11 @@
   "estadio": "Estadio Banorte",
   "ciudad": "Mexico City",
   "momios": {
-   "ml_l": 2.45,
-   "ml_e": 2.9,
-   "ml_v": 3.0,
+   "ml_l": 2.15,
+   "ml_e": 3.35,
+   "ml_v": 3.3,
    "total_linea": 2.5,
-   "over": 2.0,
+   "over": 2.05,
    "under": 1.69,
    "proveedor": "DraftKings"
   }
@@ -108,7 +87,7 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-07 17:00",
+ "corte_local": "2026-12-08 01:20",
  "campeon_top": [
   [
    "Cruz Azul",
@@ -175,9 +154,9 @@
    }
   }
  },
- "huella": "e8fda5d1145c984ce9e72aba3a381fde",
+ "huella": "6492462e1cd582005ea735a5f931741e",
  "publicar": false,
- "huella_publicada": "e8fda5d1145c984ce9e72aba3a381fde",
- "segundos": 54.9,
- "publicado_utc": "2026-12-07T23:13:14Z"
+ "huella_publicada": "6492462e1cd582005ea735a5f931741e",
+ "segundos": 58.5,
+ "publicado_utc": "2026-12-08T07:21:50Z"
 }

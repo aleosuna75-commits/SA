@@ -456,3 +456,7 @@ en la base quedaron aceptadas.
   (la captura de «datos de hoy» mostraba 19 días de cuenta regresiva por el reloj fijo que deja instalado una variante
   anterior en el mismo contexto; sin reloj fijo la página da 3 días 2 h, correcto); V55, `publicado`, vivo/actual v247.
   Despertares en vivo de las dos piernas y revisiones de bajas (9 y 12-dic) programados; continuidad desactivada.
+- 2026-12-08 07:25 UTC · Corrida diaria: `auto` ok (0 jugados; 1 sello nuevo: la ida de la final se volvió a sellar porque
+  cambiaron los momios de DraftKings, que ahora dan Cruz Azul 44.1 / 27.7 / 28.2 % (Shin) contra 48.8 / 26.0 / 25.2 % del
+  modelo; el 1X2 del modelo no cambió). V56, vivo/actual v248. Despertares de la final ya programados; bajas del 7-dic
+  (frescas; repaso programado el 9-dic). Sin pendiente de mejora hoy.

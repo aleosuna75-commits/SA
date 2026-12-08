@@ -1,6 +1,6 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-12-07T23:00:36Z",
+ "generado_utc": "2026-12-08T07:20:39Z",
  "fuente": "ESPN scoreboard mex.1",
  "partidos": [
   {
@@ -16,11 +16,11 @@
    "estadio": "Estadio Banorte",
    "ciudad": "Mexico City",
    "momios": {
-    "ml_l": 2.45,
-    "ml_e": 2.9,
-    "ml_v": 3.0,
+    "ml_l": 2.15,
+    "ml_e": 3.35,
+    "ml_v": 3.3,
     "total_linea": 2.5,
-    "over": 2.0,
+    "over": 2.05,
     "under": 1.69,
     "proveedor": "DraftKings"
    }
