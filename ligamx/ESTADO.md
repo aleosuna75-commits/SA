@@ -460,3 +460,6 @@ en la base quedaron aceptadas.
   cambiaron los momios de DraftKings, que ahora dan Cruz Azul 44.1 / 27.7 / 28.2 % (Shin) contra 48.8 / 26.0 / 25.2 % del
   modelo; el 1X2 del modelo no cambió). V56, vivo/actual v248. Despertares de la final ya programados; bajas del 7-dic
   (frescas; repaso programado el 9-dic). Sin pendiente de mejora hoy.
+- 2026-12-09 07:25 UTC · Corrida diaria: `auto` ok (0 jugados; momios de la ida actualizados y re-sellada: DraftKings
+  2.20 / 3.25 / 3.25, mercado Cruz Azul 42.5 %; el 1X2 del modelo igual). V57, vivo/actual v249. Repaso de bajas para la
+  ida programado hoy 21:00 UTC; despertares de la final programados. Sin pendiente de mejora hoy.
