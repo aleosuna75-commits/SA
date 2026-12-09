@@ -48,10 +48,7 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Repaso de bajas para la ida de la final (9-dic 21:00 UTC): [x] workflow 17 (`notas/workflows/17_bajas_final_ida.js`),
-[x] `config/actualidad.json` fusionada, [x] `pipeline.py auto`; [ ] pruebas de la página (Chromium y WebKit), [ ] publicar
-con capabilities + `publicado`, [ ] vivo/actual (if_version 249), [ ] bitácora, commit y push, [ ] avisar al usuario
-(Ledezma fuera), [ ] desactivar continuidad.
+Nada pendiente. La final ya está programada (despertares en vivo y revisión de bajas para la vuelta en «Tareas programadas»).
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
@@ -466,3 +463,12 @@ en la base quedaron aceptadas.
 - 2026-12-09 07:25 UTC · Corrida diaria: `auto` ok (0 jugados; momios de la ida actualizados y re-sellada: DraftKings
   2.20 / 3.25 / 3.25, mercado Cruz Azul 42.5 %; el 1X2 del modelo igual). V57, vivo/actual v249. Repaso de bajas para la
   ida programado hoy 21:00 UTC; despertares de la final programados. Sin pendiente de mejora hoy.
+- 2026-12-09 21:25 UTC · Repaso de bajas para la ida de la final (workflow 17, `notas/workflows/17_bajas_final_ida.js`:
+  un investigador y un verificador por equipo, 4 agentes). Chivas: Richard Ledezma y Bryan «Cotorro» González viajaron pero
+  quedan fuera de la ida (Excélsior e Informador, 9-dic; a Ledezma lo dan prácticamente fuera de toda la final), José
+  Castillo duda (molestias musculares, Telemundo 8-dic); Miguel Tapias sale de la lista (viajó como reservista, sin reporte
+  de lesión reciente). Cruz Azul: Amaury García sigue en duda (evaluación médica del 9-dic sin resultado publicado),
+  Morales, Levy y Jiménez fuera; Rotondi ya no es duda (la Comisión resolvió el 8-dic sólo contra Ambríz y Arteaga, de
+  Monterrey). `auto` ok (momios de la ida 2.20 / 3.20 / 3.30, re-sellada; el 1X2 del modelo igual: Cruz Azul 48.8 / 26.0 /
+  25.2 %). Pruebas 816/816 en Chromium y en WebKit (correrlas a la vez choca al reconstruir `web/documento.html`: siempre
+  una tras otra). V58, `publicado`, vivo/actual v250. Usuario avisado (Ledezma, titular, fuera); continuidad desactivada.
