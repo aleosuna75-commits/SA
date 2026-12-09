@@ -1,5 +1,5 @@
 {
- "corrida_utc": "2026-12-09T07:20:37Z",
+ "corrida_utc": "2026-12-09T21:09:45Z",
  "pasos": {
   "datos": {
    "ok": true,
@@ -9,11 +9,11 @@
    "nuevos_en_calendario": 0,
    "momios_actualizados": 1,
    "tabla_coincide_con_espn": true,
-   "segundos": 4.2
+   "segundos": 5.1
   },
   "variables": {
    "ok": true,
-   "segundos": 4.8
+   "segundos": 5.8
   },
   "mejora": {
    "ok": true,
@@ -23,10 +23,10 @@
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  131 KB  modelo=ensamble  pendientes=2  sellos nuevos=1  38.7 s",
+    "/home/user/SA/ligamx/salidas/actual.json  132 KB  modelo=ensamble  pendientes=2  sellos nuevos=1  50.2 s",
     "campeón: Cruz Azul 0.544, Chivas 0.456, América 0.000, Atlas 0.000, Monterrey 0.000"
    ],
-   "segundos": 40.2
+   "segundos": 52.1
   },
   "vivo": {
    "ok": true,
@@ -39,14 +39,14 @@
     "visitante": "Chivas"
    },
    "incrustado": true,
-   "segundos": 2.8
+   "segundos": 3.0
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.01 s"
+    "listo en 0.02 s"
    ],
-   "segundos": 0.0
+   "segundos": 0.1
   }
  },
  "errores": [],
@@ -67,11 +67,11 @@
   "ciudad": "Mexico City",
   "momios": {
    "ml_l": 2.2,
-   "ml_e": 3.25,
-   "ml_v": 3.25,
+   "ml_e": 3.2,
+   "ml_v": 3.3,
    "total_linea": 2.5,
-   "over": 2.05,
-   "under": 1.69,
+   "over": 2.2,
+   "under": 1.606,
    "proveedor": "DraftKings"
   }
  },
@@ -87,15 +87,15 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-09 01:20",
+ "corte_local": "2026-12-09 15:09",
  "campeon_top": [
   [
    "Cruz Azul",
-   0.5441
+   0.5442
   ],
   [
    "Chivas",
-   0.4559
+   0.4558
   ],
   [
    "América",
@@ -154,9 +154,8 @@
    }
   }
  },
- "huella": "cbc1aa65fd8c625ea5fa6009f797c8b5",
- "publicar": false,
+ "huella": "88620456fd7527bbd3a4ac84a506db41",
+ "publicar": true,
  "huella_publicada": "cbc1aa65fd8c625ea5fa6009f797c8b5",
- "segundos": 52.0,
- "publicado_utc": "2026-12-09T07:21:34Z"
+ "segundos": 66.0
 }

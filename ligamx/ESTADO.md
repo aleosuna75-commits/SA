@@ -48,7 +48,10 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Nada pendiente. La final ya está programada (despertares en vivo y revisiones de bajas en «Tareas programadas»).
+Repaso de bajas para la ida de la final (9-dic 21:00 UTC): [x] workflow 17 (`notas/workflows/17_bajas_final_ida.js`),
+[x] `config/actualidad.json` fusionada, [x] `pipeline.py auto`; [ ] pruebas de la página (Chromium y WebKit), [ ] publicar
+con capabilities + `publicado`, [ ] vivo/actual (if_version 249), [ ] bitácora, commit y push, [ ] avisar al usuario
+(Ledezma fuera), [ ] desactivar continuidad.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
