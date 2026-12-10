@@ -472,3 +472,6 @@ en la base quedaron aceptadas.
   Monterrey). `auto` ok (momios de la ida 2.20 / 3.20 / 3.30, re-sellada; el 1X2 del modelo igual: Cruz Azul 48.8 / 26.0 /
   25.2 %). Pruebas 816/816 en Chromium y en WebKit (correrlas a la vez choca al reconstruir `web/documento.html`: siempre
   una tras otra). V58, `publicado`, vivo/actual v250. Usuario avisado (Ledezma, titular, fuera); continuidad desactivada.
+- 2026-12-10 07:25 UTC · Corrida diaria: `auto` ok (0 jugados; momios de la ida 2.20 / 3.30 / 3.30, re-sellada; el 1X2 del
+  modelo igual; campeón Cruz Azul 54.4 %). V59, `publicado`, vivo/actual v251. Despertares de la ida (armar 01:40, vigilar
+  03:00, cierre 04:30 UTC) ya programados; bajas del 9-dic (frescas). Sin pendiente de mejora hoy (día de final).

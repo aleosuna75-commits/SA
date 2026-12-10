@@ -1,5 +1,5 @@
 {
- "corrida_utc": "2026-12-09T21:09:45Z",
+ "corrida_utc": "2026-12-10T07:20:38Z",
  "pasos": {
   "datos": {
    "ok": true,
@@ -9,11 +9,11 @@
    "nuevos_en_calendario": 0,
    "momios_actualizados": 1,
    "tabla_coincide_con_espn": true,
-   "segundos": 5.1
+   "segundos": 5.5
   },
   "variables": {
    "ok": true,
-   "segundos": 5.8
+   "segundos": 13.2
   },
   "mejora": {
    "ok": true,
@@ -26,7 +26,7 @@
     "/home/user/SA/ligamx/salidas/actual.json  132 KB  modelo=ensamble  pendientes=2  sellos nuevos=1  50.2 s",
     "campeón: Cruz Azul 0.544, Chivas 0.456, América 0.000, Atlas 0.000, Monterrey 0.000"
    ],
-   "segundos": 52.1
+   "segundos": 56.6
   },
   "vivo": {
    "ok": true,
@@ -39,14 +39,14 @@
     "visitante": "Chivas"
    },
    "incrustado": true,
-   "segundos": 3.0
+   "segundos": 3.5
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.02 s"
+    "listo en 0.37 s"
    ],
-   "segundos": 0.1
+   "segundos": 0.4
   }
  },
  "errores": [],
@@ -67,11 +67,11 @@
   "ciudad": "Mexico City",
   "momios": {
    "ml_l": 2.2,
-   "ml_e": 3.2,
+   "ml_e": 3.3,
    "ml_v": 3.3,
    "total_linea": 2.5,
-   "over": 2.2,
-   "under": 1.606,
+   "over": 2.1,
+   "under": 1.69,
    "proveedor": "DraftKings"
   }
  },
@@ -87,15 +87,15 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-09 15:09",
+ "corte_local": "2026-12-10 01:21",
  "campeon_top": [
   [
    "Cruz Azul",
-   0.5442
+   0.5437
   ],
   [
    "Chivas",
-   0.4558
+   0.4563
   ],
   [
    "América",
@@ -154,9 +154,9 @@
    }
   }
  },
- "huella": "88620456fd7527bbd3a4ac84a506db41",
+ "huella": "86125a2a31073392db10747ab8b776fd",
  "publicar": false,
- "huella_publicada": "88620456fd7527bbd3a4ac84a506db41",
- "segundos": 66.0,
- "publicado_utc": "2026-12-09T21:22:10Z"
+ "huella_publicada": "86125a2a31073392db10747ab8b776fd",
+ "segundos": 79.2,
+ "publicado_utc": "2026-12-10T07:22:05Z"
 }

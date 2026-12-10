@@ -1,6 +1,6 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-12-09T21:09:50Z",
+ "generado_utc": "2026-12-10T07:20:42Z",
  "fuente": "ESPN scoreboard mex.1",
  "partidos": [
   {
@@ -17,11 +17,11 @@
    "ciudad": "Mexico City",
    "momios": {
     "ml_l": 2.2,
-    "ml_e": 3.2,
+    "ml_e": 3.3,
     "ml_v": 3.3,
     "total_linea": 2.5,
-    "over": 2.2,
-    "under": 1.606,
+    "over": 2.1,
+    "under": 1.69,
     "proveedor": "DraftKings"
    }
   },
