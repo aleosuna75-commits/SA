@@ -1,32 +1,32 @@
 {
- "corrida_utc": "2026-12-11T04:19:59Z",
+ "corrida_utc": "2026-12-11T07:21:00Z",
  "pasos": {
   "datos": {
    "ok": true,
    "codigo": 0,
-   "nuevos_jugados": 1,
+   "nuevos_jugados": 0,
    "reprogramados": 0,
    "nuevos_en_calendario": 0,
    "momios_actualizados": 0,
    "tabla_coincide_con_espn": true,
-   "segundos": 5.0
+   "segundos": 4.8
   },
   "variables": {
    "ok": true,
-   "segundos": 7.1
+   "segundos": 4.6
   },
   "mejora": {
    "ok": true,
-   "adoptado": null,
-   "segundos": 27.6
+   "omitido": "sin partidos nuevos",
+   "segundos": 0.0
   },
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  116 KB  modelo=ensamble  pendientes=1  sellos nuevos=1  42.9 s",
+    "/home/user/SA/ligamx/salidas/actual.json  116 KB  modelo=ensamble  pendientes=1  sellos nuevos=0  39.0 s",
     "campeón: Cruz Azul 0.711, Chivas 0.289, América 0.000, Atlas 0.000, Monterrey 0.000"
    ],
-   "segundos": 44.0
+   "segundos": 40.7
   },
   "vivo": {
    "ok": true,
@@ -39,31 +39,18 @@
     "visitante": "Cruz Azul"
    },
    "incrustado": true,
-   "segundos": 16.2
+   "segundos": 17.8
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.07 s"
+    "listo en 0.19 s"
    ],
-   "segundos": 0.1
+   "segundos": 0.2
   }
  },
  "errores": [],
- "nuevos_jugados": [
-  {
-   "id": "401938871",
-   "fecha_local": "2026-12-10",
-   "torneo": "Apertura 2026",
-   "fase": "final",
-   "local": "Cruz Azul",
-   "visitante": "Chivas",
-   "gl": 2,
-   "gv": 1,
-   "tiene_stats": true,
-   "tiene_eventos": true
-  }
- ],
+ "nuevos_jugados": [],
  "reprogramados": [],
  "nuevos_en_calendario": [],
  "proximo_partido": {
@@ -80,79 +67,6 @@
   "ciudad": "Guadalajara",
   "momios": null
  },
- "mejora": {
-  "produccion": "ensamble",
-  "adoptado": null,
-  "tabla": [
-   {
-    "modelo": "ensamble",
-    "rol": "producción",
-    "n": 3484,
-    "logloss": 1.0251,
-    "logv_marcador": -2.883
-   },
-   {
-    "modelo": "ajuste",
-    "rol": "retador",
-    "n": 3484,
-    "logloss": 1.0233,
-    "logv_marcador": -2.889,
-    "d_logloss_vs_produccion": -0.0019,
-    "ee": 0.001,
-    "z": -1.93,
-    "d_ultimos_bloques": -0.0043,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "elo",
-    "rol": "retador",
-    "n": 3484,
-    "logloss": 1.0305,
-    "logv_marcador": -2.8914,
-    "d_logloss_vs_produccion": 0.0053,
-    "ee": 0.001,
-    "z": 5.43,
-    "d_ultimos_bloques": 0.0095,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "dc2",
-    "rol": "retador",
-    "n": 3484,
-    "logloss": 1.0286,
-    "logv_marcador": -2.8932,
-    "d_logloss_vs_produccion": 0.0034,
-    "ee": 0.001,
-    "z": 3.34,
-    "d_ultimos_bloques": -0.0019,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "dc",
-    "rol": "retador",
-    "n": 3484,
-    "logloss": 1.0294,
-    "logv_marcador": -2.8938,
-    "d_logloss_vs_produccion": 0.0043,
-    "ee": 0.0009,
-    "z": 4.71,
-    "d_ultimos_bloques": 0.0043,
-    "cumple_regla": false
-   },
-   {
-    "modelo": "tiros",
-    "rol": "retador",
-    "n": 3484,
-    "logloss": 1.0314,
-    "logv_marcador": -2.8924,
-    "d_logloss_vs_produccion": 0.0062,
-    "ee": 0.0013,
-    "z": 4.84,
-    "d_ultimos_bloques": 0.0024,
-    "cumple_regla": false
-   }
-  ]
- },
  "vivo": {
   "estado": "terminado_hoy",
   "partidos": 1,
@@ -165,7 +79,7 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-10 22:20",
+ "corte_local": "2026-12-11 01:21",
  "campeon_top": [
   [
    "Cruz Azul",
@@ -232,9 +146,9 @@
    }
   }
  },
- "huella": "47dc6dce2e9e3f9069d56bf95397e830",
+ "huella": "a3c76b37e7c5b0a0132da6c75696f94a",
  "publicar": false,
- "huella_publicada": "47dc6dce2e9e3f9069d56bf95397e830",
- "segundos": 100.1,
- "publicado_utc": "2026-12-11T04:35:42Z"
+ "huella_publicada": "a3c76b37e7c5b0a0132da6c75696f94a",
+ "segundos": 68.1,
+ "publicado_utc": "2026-12-11T07:22:16Z"
 }

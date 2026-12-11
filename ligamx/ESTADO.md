@@ -483,3 +483,6 @@ en la base quedaron aceptadas.
   equilibradas 10/23, atrevidas 7/23. Contra mercado (22): modelo 1.056 vs mercado 1.038. Vuelta: Chivas 38.5 / 27.3 / 34.2 %,
   1-1; campeón Cruz Azul 71.1 % (serie 71.5 %, 1 000 000 simulaciones). `auto` ok, pruebas 816/816 en Chromium y en WebKit
   (una tras otra), pytest 224 ok + 1 omitida; V60, `publicado`. Usuario avisado; continuidad desactivada.
+- 2026-12-11 07:25 UTC · Corrida diaria: `auto` ok (0 jugados nuevos; campeón igual: Cruz Azul 71.1 %; la vuelta todavía sin
+  momios en ESPN). V61, `publicado`, vivo/actual v263. Despertares de la vuelta ya programados; bajas del 9-dic (repaso
+  programado el 12-dic 21:00 UTC). Sin pendiente de mejora hoy.
