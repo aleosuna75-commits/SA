@@ -48,7 +48,10 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Nada pendiente. La final ya está programada (despertares en vivo y revisión de bajas para la vuelta en «Tareas programadas»).
+En vivo: ida de la final Cruz Azul–Chivas (11-dic 02:00 UTC). Armado 01:41 UTC (contenedor recién reiniciado; paquetes,
+`modelo/pred` y WebKit ok): `observar` corriendo, vivo/actual v252 (previo), `vivo_relevo.sh` esperando desde el evento 104.
+Pendiente: relevo en cada evento; al salir con 3, cierre (VIVO.md §6.5: `auto`, vivo final, pruebas Chromium y luego WebKit,
+pytest, publicar, `publicado`, bitácora, commit) y desactivar continuidad.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
