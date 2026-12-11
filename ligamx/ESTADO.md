@@ -48,10 +48,7 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-En vivo: ida de la final Cruz Azul–Chivas (11-dic 02:00 UTC). Armado 01:41 UTC (contenedor recién reiniciado; paquetes,
-`modelo/pred` y WebKit ok): `observar` corriendo, vivo/actual v252 (previo), `vivo_relevo.sh` esperando desde el evento 104.
-Pendiente: relevo en cada evento; al salir con 3, cierre (VIVO.md §6.5: `auto`, vivo final, pruebas Chromium y luego WebKit,
-pytest, publicar, `publicado`, bitácora, commit) y desactivar continuidad.
+Nada pendiente. Vuelta de la final programada (bajas 12-dic 21:00 UTC; armar 14-dic 01:47, vigilar 03:07 y 04:07, cierre 05:07).
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
@@ -478,3 +475,11 @@ en la base quedaron aceptadas.
 - 2026-12-10 07:25 UTC · Corrida diaria: `auto` ok (0 jugados; momios de la ida 2.20 / 3.30 / 3.30, re-sellada; el 1X2 del
   modelo igual; campeón Cruz Azul 54.4 %). V59, `publicado`, vivo/actual v251. Despertares de la ida (armar 01:40, vigilar
   03:00, cierre 04:30 UTC) ya programados; bajas del 9-dic (frescas). Sin pendiente de mejora hoy (día de final).
+- 2026-12-11 04:40 UTC · Ida de la final: Cruz Azul 2-1 Chivas (Chivas 0-1 al descanso; Fernández e Ibáñez al 81'; roja a Omar
+  Govea al 90'+10', el sistema ya lo da suspendido para la vuelta). Vivo completo (eventos 105-113, vivo/actual hasta v262); el
+  contenedor se reinició dos veces (al armar y tras el final) sin perder nada: el cierre se hizo a mano y se borró la tarea de
+  cierre (`trig_01RyWHsUb7ie7hrKAzhgPwzs`, ya había disparado). Sello: pick Cruz Azul acertado, 1-1 fallado; las tres
+  combinadas 4/4. Acumulado (23 calificados): 11 aciertos 1X2, 3 marcadores exactos, log-loss 1.047; seguras 9/23,
+  equilibradas 10/23, atrevidas 7/23. Contra mercado (22): modelo 1.056 vs mercado 1.038. Vuelta: Chivas 38.5 / 27.3 / 34.2 %,
+  1-1; campeón Cruz Azul 71.1 % (serie 71.5 %, 1 000 000 simulaciones). `auto` ok, pruebas 816/816 en Chromium y en WebKit
+  (una tras otra), pytest 224 ok + 1 omitida; V60, `publicado`. Usuario avisado; continuidad desactivada.
