@@ -1,84 +1,84 @@
 {
- "generado_utc": "2026-12-10T07:21:15.158111+00:00",
- "n_sellos": 150,
+ "generado_utc": "2026-12-11T04:20:48.313239+00:00",
+ "n_sellos": 151,
  "n_partidos_sellados": 24,
- "n_calificados": 22,
+ "n_calificados": 23,
  "primer_sello_utc": "2026-11-10T09:57:18.747707+00:00",
  "acumulado": {
-  "n": 22,
-  "aciertos_1x2": 10,
-  "acierto_1x2": 0.45454545454545453,
+  "n": 23,
+  "aciertos_1x2": 11,
+  "acierto_1x2": 0.4782608695652174,
   "marcadores_exactos": 3,
-  "marcador_exacto": 0.13636363636363635,
-  "logloss": 1.0617489489053116,
-  "ee_logloss": 0.07358365790644407,
-  "brier": 0.6414229243215065,
-  "rps": 0.19908013727513305,
-  "prob_media_del_pick": 0.4655563013216418,
+  "marcador_exacto": 0.13043478260869565,
+  "logloss": 1.046743098703268,
+  "ee_logloss": 0.07189505829160525,
+  "brier": 0.6306059075970062,
+  "rps": 0.1974910603513881,
+  "prob_media_del_pick": 0.4665496360467878,
   "logloss_referencia_tercios": 1.0986122886681098,
   "combinadas": {
    "segura": {
-    "n": 22,
-    "completas": 8,
-    "frecuencia": 0.36363636363636365,
-    "prob_anunciada": 0.4867279545454546,
-    "picks_acertados_media": 3.1363636363636362,
+    "n": 23,
+    "completas": 9,
+    "frecuencia": 0.391304347826087,
+    "prob_anunciada": 0.4860376521739131,
+    "picks_acertados_media": 3.1739130434782608,
     "picks_por_combinada": 4
    },
    "equilibrada": {
-    "n": 22,
-    "completas": 9,
-    "frecuencia": 0.4090909090909091,
-    "prob_anunciada": 0.31845009090909093,
-    "picks_acertados_media": 2.5454545454545454,
+    "n": 23,
+    "completas": 10,
+    "frecuencia": 0.43478260869565216,
+    "prob_anunciada": 0.3184705217391305,
+    "picks_acertados_media": 2.608695652173913,
     "picks_por_combinada": 4
    },
    "atrevida": {
-    "n": 22,
-    "completas": 6,
-    "frecuencia": 0.2727272727272727,
-    "prob_anunciada": 0.22169504545454546,
-    "picks_acertados_media": 2.090909090909091,
+    "n": 23,
+    "completas": 7,
+    "frecuencia": 0.30434782608695654,
+    "prob_anunciada": 0.21954517391304348,
+    "picks_acertados_media": 2.1739130434782608,
     "picks_por_combinada": 4
    }
   }
  },
  "por_modelo": {
   "ensamble": {
-   "n": 22,
-   "aciertos_1x2": 10,
-   "acierto_1x2": 0.45454545454545453,
+   "n": 23,
+   "aciertos_1x2": 11,
+   "acierto_1x2": 0.4782608695652174,
    "marcadores_exactos": 3,
-   "marcador_exacto": 0.13636363636363635,
-   "logloss": 1.0617489489053116,
-   "ee_logloss": 0.07358365790644407,
-   "brier": 0.6414229243215065,
-   "rps": 0.19908013727513305,
-   "prob_media_del_pick": 0.4655563013216418,
+   "marcador_exacto": 0.13043478260869565,
+   "logloss": 1.046743098703268,
+   "ee_logloss": 0.07189505829160525,
+   "brier": 0.6306059075970062,
+   "rps": 0.1974910603513881,
+   "prob_media_del_pick": 0.4665496360467878,
    "logloss_referencia_tercios": 1.0986122886681098,
    "combinadas": {
     "segura": {
-     "n": 22,
-     "completas": 8,
-     "frecuencia": 0.36363636363636365,
-     "prob_anunciada": 0.4867279545454546,
-     "picks_acertados_media": 3.1363636363636362,
+     "n": 23,
+     "completas": 9,
+     "frecuencia": 0.391304347826087,
+     "prob_anunciada": 0.4860376521739131,
+     "picks_acertados_media": 3.1739130434782608,
      "picks_por_combinada": 4
     },
     "equilibrada": {
-     "n": 22,
-     "completas": 9,
-     "frecuencia": 0.4090909090909091,
-     "prob_anunciada": 0.31845009090909093,
-     "picks_acertados_media": 2.5454545454545454,
+     "n": 23,
+     "completas": 10,
+     "frecuencia": 0.43478260869565216,
+     "prob_anunciada": 0.3184705217391305,
+     "picks_acertados_media": 2.608695652173913,
      "picks_por_combinada": 4
     },
     "atrevida": {
-     "n": 22,
-     "completas": 6,
-     "frecuencia": 0.2727272727272727,
-     "prob_anunciada": 0.22169504545454546,
-     "picks_acertados_media": 2.090909090909091,
+     "n": 23,
+     "completas": 7,
+     "frecuencia": 0.30434782608695654,
+     "prob_anunciada": 0.21954517391304348,
+     "picks_acertados_media": 2.1739130434782608,
      "picks_por_combinada": 4
     }
    }
@@ -86,47 +86,47 @@
  },
  "por_torneo": {
   "Apertura 2026": {
-   "n": 22,
-   "aciertos_1x2": 10,
-   "acierto_1x2": 0.45454545454545453,
+   "n": 23,
+   "aciertos_1x2": 11,
+   "acierto_1x2": 0.4782608695652174,
    "marcadores_exactos": 3,
-   "marcador_exacto": 0.13636363636363635,
-   "logloss": 1.0617489489053116,
-   "ee_logloss": 0.07358365790644407,
-   "brier": 0.6414229243215065,
-   "rps": 0.19908013727513305,
-   "prob_media_del_pick": 0.4655563013216418,
+   "marcador_exacto": 0.13043478260869565,
+   "logloss": 1.046743098703268,
+   "ee_logloss": 0.07189505829160525,
+   "brier": 0.6306059075970062,
+   "rps": 0.1974910603513881,
+   "prob_media_del_pick": 0.4665496360467878,
    "logloss_referencia_tercios": 1.0986122886681098,
    "combinadas": {
     "segura": {
-     "n": 22,
-     "completas": 8,
-     "frecuencia": 0.36363636363636365,
-     "prob_anunciada": 0.4867279545454546,
-     "picks_acertados_media": 3.1363636363636362,
+     "n": 23,
+     "completas": 9,
+     "frecuencia": 0.391304347826087,
+     "prob_anunciada": 0.4860376521739131,
+     "picks_acertados_media": 3.1739130434782608,
      "picks_por_combinada": 4
     },
     "equilibrada": {
-     "n": 22,
-     "completas": 9,
-     "frecuencia": 0.4090909090909091,
-     "prob_anunciada": 0.31845009090909093,
-     "picks_acertados_media": 2.5454545454545454,
+     "n": 23,
+     "completas": 10,
+     "frecuencia": 0.43478260869565216,
+     "prob_anunciada": 0.3184705217391305,
+     "picks_acertados_media": 2.608695652173913,
      "picks_por_combinada": 4
     },
     "atrevida": {
-     "n": 22,
-     "completas": 6,
-     "frecuencia": 0.2727272727272727,
-     "prob_anunciada": 0.22169504545454546,
-     "picks_acertados_media": 2.090909090909091,
+     "n": 23,
+     "completas": 7,
+     "frecuencia": 0.30434782608695654,
+     "prob_anunciada": 0.21954517391304348,
+     "picks_acertados_media": 2.1739130434782608,
      "picks_por_combinada": 4
     }
    }
   }
  },
  "contra_mercado": {
-  "n": 21,
+  "n": 22,
   "n_sin_mercado": 1,
   "n_sellados_con_mercado": 22,
   "primer_sello_con_mercado_utc": "2026-11-16T07:45:52.665105+00:00",
@@ -134,25 +134,25 @@
   "metodo": "shin",
   "n_minimo": 30,
   "mercado": {
-   "n": 21,
-   "logloss": 1.0478136914114617,
-   "ee_logloss": 0.07429407241793011,
-   "brier": 0.6288926515849872,
-   "rps": 0.1906209612061298,
-   "aciertos_favorito": 7,
-   "acierto_favorito": 0.3333333333333333
+   "n": 22,
+   "logloss": 1.0382481582632732,
+   "ee_logloss": 0.0714795492894846,
+   "brier": 0.6222381912667818,
+   "rps": 0.19109452593510248,
+   "aciertos_favorito": 8,
+   "acierto_favorito": 0.36363636363636365
   },
   "modelo": {
-   "n": 21,
-   "logloss": 1.0719610801042667,
-   "ee_logloss": 0.07642835727656794,
-   "brier": 0.6486126746174831,
-   "rps": 0.19859002732228226,
-   "aciertos_1x2": 9,
-   "acierto_1x2": 0.42857142857142855
+   "n": 22,
+   "logloss": 1.0558089580203598,
+   "ee_logloss": 0.07464019115115769,
+   "brier": 0.636977168482961,
+   "rps": 0.1969509973544058,
+   "aciertos_1x2": 10,
+   "acierto_1x2": 0.45454545454545453
   },
-  "dif_logloss": 0.02414738869280487,
-  "ee_dif_logloss": 0.026040467215527344,
+  "dif_logloss": 0.017560799757086406,
+  "ee_dif_logloss": 0.025687411172010028,
   "lectura": "pocos_partidos",
   "nota": "Sólo partidos cuyo sello oficial guardó momios: los del momento de sellar, no los de cierre. Probabilidades del mercado sin margen (Shin). dif_logloss = modelo − mercado: positiva favorece al mercado. Con menos de 30 partidos no se puede concluir nada."
  },
@@ -3395,6 +3395,154 @@
     "brier": 0.836055549704,
     "rps": 0.14967492965,
     "dif_logloss": 0.02206783611484986
+   }
+  },
+  {
+   "id": 401938871,
+   "fecha_utc": "2026-12-11T02:00:00+00:00",
+   "torneo": "Apertura 2026",
+   "fase": "final",
+   "local": "Cruz Azul",
+   "visitante": "Chivas",
+   "gl": 2,
+   "gv": 1,
+   "gl_ht": 0,
+   "gv_ht": 1,
+   "resultado": "L",
+   "modelo": "ensamble",
+   "sellado_utc": "2026-12-10T07:21:14.384048+00:00",
+   "lam_l": 1.618885,
+   "lam_v": 1.097974,
+   "p_l": 0.488403,
+   "p_e": 0.25994,
+   "p_v": 0.251657,
+   "pick": "L",
+   "prob_pick": 0.488403,
+   "acierto_1x2": 1,
+   "marcador_pronosticado": {
+    "gl": 1,
+    "gv": 1,
+    "prob": 0.123791
+   },
+   "marcador_exacto": 0,
+   "logloss": 0.7166143942583101,
+   "brier": 0.3926315396580001,
+   "rps": 0.16253136802900003,
+   "combinadas": {
+    "segura": {
+     "prob_conjunta": 0.470851,
+     "n_picks": 4,
+     "aciertos": 4,
+     "completa": true,
+     "picks": [
+      {
+       "clave": "L_ANOTA",
+       "etiqueta": "Cruz Azul anota",
+       "prob": 0.80188,
+       "acerto": true
+      },
+      {
+       "clave": "G2T_SI",
+       "etiqueta": "Hay gol en el segundo tiempo",
+       "prob": 0.771946,
+       "acerto": true
+      },
+      {
+       "clave": "O15",
+       "etiqueta": "Más de 1.5 goles",
+       "prob": 0.760713,
+       "acerto": true
+      },
+      {
+       "clave": "12",
+       "etiqueta": "No hay empate",
+       "prob": 0.74006,
+       "acerto": true
+      }
+     ]
+    },
+    "equilibrada": {
+     "prob_conjunta": 0.31892,
+     "n_picks": 4,
+     "aciertos": 4,
+     "completa": true,
+     "picks": [
+      {
+       "clave": "G1T_SI",
+       "etiqueta": "Hay gol en el primer tiempo",
+       "prob": 0.706507,
+       "acerto": true
+      },
+      {
+       "clave": "GM_L",
+       "etiqueta": "Cruz Azul gana alguna mitad",
+       "prob": 0.619684,
+       "acerto": true
+      },
+      {
+       "clave": "O25",
+       "etiqueta": "Más de 2.5 goles",
+       "prob": 0.510496,
+       "acerto": true
+      },
+      {
+       "clave": "L_2MAS",
+       "etiqueta": "Cruz Azul anota 2 o más",
+       "prob": 0.481147,
+       "acerto": true
+      }
+     ]
+    },
+    "atrevida": {
+     "prob_conjunta": 0.172248,
+     "n_picks": 4,
+     "aciertos": 4,
+     "completa": true,
+     "picks": [
+      {
+       "clave": "D_12",
+       "etiqueta": "No hay empate al descanso",
+       "prob": 0.588817,
+       "acerto": true
+      },
+      {
+       "clave": "AA_SI",
+       "etiqueta": "Ambos anotan",
+       "prob": 0.540747,
+       "acerto": true
+      },
+      {
+       "clave": "O25",
+       "etiqueta": "Más de 2.5 goles",
+       "prob": 0.510496,
+       "acerto": true
+      },
+      {
+       "clave": "GM_V",
+       "etiqueta": "Chivas gana alguna mitad",
+       "prob": 0.40107,
+       "acerto": true
+      }
+     ]
+    }
+   },
+   "mercado": {
+    "proveedor": "DraftKings",
+    "ml_l": 2.2,
+    "ml_e": 3.3,
+    "ml_v": 3.3,
+    "margen": 0.060606,
+    "metodo": "shin",
+    "p_l": 0.43284656715343284,
+    "p_e": 0.28357671642328364,
+    "p_v": 0.28357671642328364,
+    "pick": "L",
+    "acierto_1x2": 1,
+    "prob_resultado": 0.43284656715343284,
+    "logloss": 0.8373719621513115,
+    "brier": 0.4824945245844684,
+    "rps": 0.20103938524352846,
+    "dif_logloss": -0.1207575678930014
    }
   }
  ]
