@@ -1,5 +1,5 @@
 {
- "corrida_utc": "2026-12-12T07:20:51Z",
+ "corrida_utc": "2026-12-12T21:10:48Z",
  "pasos": {
   "datos": {
    "ok": true,
@@ -7,13 +7,13 @@
    "nuevos_jugados": 0,
    "reprogramados": 0,
    "nuevos_en_calendario": 0,
-   "momios_actualizados": 0,
+   "momios_actualizados": 1,
    "tabla_coincide_con_espn": true,
-   "segundos": 5.5
+   "segundos": 4.7
   },
   "variables": {
    "ok": true,
-   "segundos": 14.4
+   "segundos": 6.3
   },
   "mejora": {
    "ok": true,
@@ -23,10 +23,10 @@
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  116 KB  modelo=ensamble  pendientes=1  sellos nuevos=0  45.3 s",
+    "/home/user/SA/ligamx/salidas/actual.json  115 KB  modelo=ensamble  pendientes=1  sellos nuevos=1  44.5 s",
     "campeón: Cruz Azul 0.710, Chivas 0.290, América 0.000, Atlas 0.000, Monterrey 0.000"
    ],
-   "segundos": 52.3
+   "segundos": 46.5
   },
   "vivo": {
    "ok": true,
@@ -39,14 +39,14 @@
     "visitante": "Cruz Azul"
    },
    "incrustado": true,
-   "segundos": 2.2
+   "segundos": 3.1
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.02 s"
+    "listo en 0.35 s"
    ],
-   "segundos": 0.1
+   "segundos": 0.4
   }
  },
  "errores": [],
@@ -65,7 +65,15 @@
   "visitante": "Cruz Azul",
   "estadio": "Estadio Akron",
   "ciudad": "Guadalajara",
-  "momios": null
+  "momios": {
+   "ml_l": 2.15,
+   "ml_e": 3.3,
+   "ml_v": 3.4,
+   "total_linea": 2.5,
+   "over": 1.87,
+   "under": 1.8,
+   "proveedor": "DraftKings"
+  }
  },
  "vivo": {
   "estado": "sin_partidos",
@@ -79,15 +87,15 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-12 01:21",
+ "corte_local": "2026-12-12 15:11",
  "campeon_top": [
   [
    "Cruz Azul",
-   0.7104
+   0.7103
   ],
   [
    "Chivas",
-   0.2896
+   0.2897
   ],
   [
    "América",
@@ -146,9 +154,8 @@
    }
   }
  },
- "huella": "283cc7b2c5b16228b68c7d46606739f1",
- "publicar": false,
+ "huella": "03a1c418d4827b59249ec4f16205d434",
+ "publicar": true,
  "huella_publicada": "283cc7b2c5b16228b68c7d46606739f1",
- "segundos": 74.4,
- "publicado_utc": "2026-12-12T07:22:12Z"
+ "segundos": 60.9
 }
