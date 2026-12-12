@@ -486,3 +486,6 @@ en la base quedaron aceptadas.
 - 2026-12-11 07:25 UTC · Corrida diaria: `auto` ok (0 jugados nuevos; campeón igual: Cruz Azul 71.1 %; la vuelta todavía sin
   momios en ESPN). V61, `publicado`, vivo/actual v263. Despertares de la vuelta ya programados; bajas del 9-dic (repaso
   programado el 12-dic 21:00 UTC). Sin pendiente de mejora hoy.
+- 2026-12-12 07:25 UTC · Corrida diaria: `auto` ok (0 jugados; campeón Cruz Azul 71.0 %; la vuelta todavía sin momios en
+  ESPN). V62, `publicado`, vivo/actual v264. Despertares de la vuelta y repaso de bajas (hoy 21:00 UTC) confirmados en
+  list_triggers. Sin pendiente de mejora hoy.

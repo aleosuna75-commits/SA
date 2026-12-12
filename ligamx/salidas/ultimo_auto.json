@@ -1,5 +1,5 @@
 {
- "corrida_utc": "2026-12-11T07:21:00Z",
+ "corrida_utc": "2026-12-12T07:20:51Z",
  "pasos": {
   "datos": {
    "ok": true,
@@ -9,11 +9,11 @@
    "nuevos_en_calendario": 0,
    "momios_actualizados": 0,
    "tabla_coincide_con_espn": true,
-   "segundos": 4.8
+   "segundos": 5.5
   },
   "variables": {
    "ok": true,
-   "segundos": 4.6
+   "segundos": 14.4
   },
   "mejora": {
    "ok": true,
@@ -23,15 +23,15 @@
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  116 KB  modelo=ensamble  pendientes=1  sellos nuevos=0  39.0 s",
-    "campeón: Cruz Azul 0.711, Chivas 0.289, América 0.000, Atlas 0.000, Monterrey 0.000"
+    "/home/user/SA/ligamx/salidas/actual.json  116 KB  modelo=ensamble  pendientes=1  sellos nuevos=0  45.3 s",
+    "campeón: Cruz Azul 0.710, Chivas 0.290, América 0.000, Atlas 0.000, Monterrey 0.000"
    ],
-   "segundos": 40.7
+   "segundos": 52.3
   },
   "vivo": {
    "ok": true,
-   "estado": "terminado_hoy",
-   "partidos": 1,
+   "estado": "sin_partidos",
+   "partidos": 0,
    "siguiente": {
     "id": 401938872,
     "inicio_utc": "2026-12-14T02:07:00Z",
@@ -39,14 +39,14 @@
     "visitante": "Cruz Azul"
    },
    "incrustado": true,
-   "segundos": 17.8
+   "segundos": 2.2
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.19 s"
+    "listo en 0.02 s"
    ],
-   "segundos": 0.2
+   "segundos": 0.1
   }
  },
  "errores": [],
@@ -68,8 +68,8 @@
   "momios": null
  },
  "vivo": {
-  "estado": "terminado_hoy",
-  "partidos": 1,
+  "estado": "sin_partidos",
+  "partidos": 0,
   "siguiente": {
    "id": 401938872,
    "inicio_utc": "2026-12-14T02:07:00Z",
@@ -79,15 +79,15 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-11 01:21",
+ "corte_local": "2026-12-12 01:21",
  "campeon_top": [
   [
    "Cruz Azul",
-   0.7107
+   0.7104
   ],
   [
    "Chivas",
-   0.2893
+   0.2896
   ],
   [
    "América",
@@ -146,9 +146,9 @@
    }
   }
  },
- "huella": "a3c76b37e7c5b0a0132da6c75696f94a",
+ "huella": "283cc7b2c5b16228b68c7d46606739f1",
  "publicar": false,
- "huella_publicada": "a3c76b37e7c5b0a0132da6c75696f94a",
- "segundos": 68.1,
- "publicado_utc": "2026-12-11T07:22:16Z"
+ "huella_publicada": "283cc7b2c5b16228b68c7d46606739f1",
+ "segundos": 74.4,
+ "publicado_utc": "2026-12-12T07:22:12Z"
 }
