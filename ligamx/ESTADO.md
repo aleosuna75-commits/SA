@@ -48,10 +48,7 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Repaso de bajas para la vuelta de la final (12-dic 21:00 UTC): [ ] workflow 18 (`notas/workflows/18_bajas_final_vuelta.js`,
-run `wf_923cfbea-01e`; args = bajas de `config/actualidad.json`), [ ] fusionar en `config/actualidad.json`, [ ] `pipeline.py auto`,
-[ ] pruebas de página (Chromium y luego WebKit, nunca a la vez), [ ] publicar + `publicado`, [ ] vivo/actual (if_version en
-`salidas/vivo_version.txt`), [ ] bitácora, commit y push, [ ] avisar sólo si hay baja importante nueva, [ ] desactivar continuidad.
+Nada pendiente. Vuelta de la final programada (armar 14-dic 01:47 UTC, vigilar 03:07 y 04:07, cierre 05:07 con resumen del campeón).
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
@@ -492,3 +489,11 @@ en la base quedaron aceptadas.
 - 2026-12-12 07:25 UTC · Corrida diaria: `auto` ok (0 jugados; campeón Cruz Azul 71.0 %; la vuelta todavía sin momios en
   ESPN). V62, `publicado`, vivo/actual v264. Despertares de la vuelta y repaso de bajas (hoy 21:00 UTC) confirmados en
   list_triggers. Sin pendiente de mejora hoy.
+- 2026-12-12 21:25 UTC · Repaso de bajas para la vuelta (workflow 18, `notas/workflows/18_bajas_final_vuelta.js`; un primer
+  lanzamiento salió con args de relleno y se detuvo al instante). Chivas: Omar Govea suspendido (doble amarilla en la
+  compensación de la ida; el sistema ya lo deduce, va en la nota), Hugo Camberos fuera por conmoción cerebral en la ida
+  (protocolo), Ledezma fuera, Cotorro González duda, Tapias fuera por lesión (suplente); Castillo ya no es duda. Cruz Azul:
+  sólo Morales, Levy y Jiménez; Amaury García ya jugó la ida; Piovi duda leve. `auto`: ESPN ya trae momios de la vuelta
+  (DraftKings 2.15 / 3.30 / 3.40, el mercado da a Chivas como favorito) y la vuelta se re-selló; el modelo sigue en Chivas 38.5
+  / 27.3 / 34.2 %, campeón Cruz Azul 71.0 %. Pruebas 816/816 en Chromium y en WebKit; V63, `publicado`, vivo/actual v265.
+  Usuario avisado (Govea y Camberos); continuidad desactivada.
