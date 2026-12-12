@@ -48,7 +48,10 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Nada pendiente. Vuelta de la final programada (bajas 12-dic 21:00 UTC; armar 14-dic 01:47, vigilar 03:07 y 04:07, cierre 05:07).
+Repaso de bajas para la vuelta de la final (12-dic 21:00 UTC): [ ] workflow 18 (`notas/workflows/18_bajas_final_vuelta.js`,
+run `wf_923cfbea-01e`; args = bajas de `config/actualidad.json`), [ ] fusionar en `config/actualidad.json`, [ ] `pipeline.py auto`,
+[ ] pruebas de página (Chromium y luego WebKit, nunca a la vez), [ ] publicar + `publicado`, [ ] vivo/actual (if_version en
+`salidas/vivo_version.txt`), [ ] bitácora, commit y push, [ ] avisar sólo si hay baja importante nueva, [ ] desactivar continuidad.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
