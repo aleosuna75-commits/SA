@@ -497,3 +497,7 @@ en la base quedaron aceptadas.
   (DraftKings 2.15 / 3.30 / 3.40, el mercado da a Chivas como favorito) y la vuelta se re-selló; el modelo sigue en Chivas 38.5
   / 27.3 / 34.2 %, campeón Cruz Azul 71.0 %. Pruebas 816/816 en Chromium y en WebKit; V63, `publicado`, vivo/actual v265.
   Usuario avisado (Govea y Camberos); continuidad desactivada.
+- 2026-12-13 07:25 UTC · Corrida diaria: `auto` ok (0 jugados; momios de la vuelta 2.15 / 3.35 / 3.40, re-sellada; el 1X2 del
+  modelo igual: Chivas 38.5 / 27.3 / 34.2 %; campeón Cruz Azul 71.0 %). La ida ya está jugada en `liguilla.torneo` (F: 2-1).
+  V64, `publicado`, vivo/actual v266. Despertares de la vuelta programados (armar 14-dic 01:47 UTC). Bajas del 12-dic (frescas).
+  Sin pendiente de mejora hoy (día de final).

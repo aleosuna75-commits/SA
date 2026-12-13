@@ -1,5 +1,5 @@
 {
- "corrida_utc": "2026-12-12T21:10:48Z",
+ "corrida_utc": "2026-12-13T07:20:47Z",
  "pasos": {
   "datos": {
    "ok": true,
@@ -9,11 +9,11 @@
    "nuevos_en_calendario": 0,
    "momios_actualizados": 1,
    "tabla_coincide_con_espn": true,
-   "segundos": 4.7
+   "segundos": 4.4
   },
   "variables": {
    "ok": true,
-   "segundos": 6.3
+   "segundos": 12.4
   },
   "mejora": {
    "ok": true,
@@ -23,10 +23,10 @@
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  115 KB  modelo=ensamble  pendientes=1  sellos nuevos=1  44.5 s",
+    "/home/user/SA/ligamx/salidas/actual.json  115 KB  modelo=ensamble  pendientes=1  sellos nuevos=1  50.2 s",
     "campeón: Cruz Azul 0.710, Chivas 0.290, América 0.000, Atlas 0.000, Monterrey 0.000"
    ],
-   "segundos": 46.5
+   "segundos": 56.2
   },
   "vivo": {
    "ok": true,
@@ -39,12 +39,12 @@
     "visitante": "Cruz Azul"
    },
    "incrustado": true,
-   "segundos": 3.1
+   "segundos": 3.7
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.35 s"
+    "listo en 0.33 s"
    ],
    "segundos": 0.4
   }
@@ -67,11 +67,11 @@
   "ciudad": "Guadalajara",
   "momios": {
    "ml_l": 2.15,
-   "ml_e": 3.3,
+   "ml_e": 3.35,
    "ml_v": 3.4,
    "total_linea": 2.5,
    "over": 1.87,
-   "under": 1.8,
+   "under": 1.833,
    "proveedor": "DraftKings"
   }
  },
@@ -87,15 +87,15 @@
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-12 15:11",
+ "corte_local": "2026-12-13 01:21",
  "campeon_top": [
   [
    "Cruz Azul",
-   0.7103
+   0.7102
   ],
   [
    "Chivas",
-   0.2897
+   0.2898
   ],
   [
    "América",
@@ -154,9 +154,9 @@
    }
   }
  },
- "huella": "03a1c418d4827b59249ec4f16205d434",
+ "huella": "67d9661a9d563177bdefa0eb67007558",
  "publicar": false,
- "huella_publicada": "03a1c418d4827b59249ec4f16205d434",
- "segundos": 60.9,
- "publicado_utc": "2026-12-12T21:21:57Z"
+ "huella_publicada": "67d9661a9d563177bdefa0eb67007558",
+ "segundos": 77.2,
+ "publicado_utc": "2026-12-13T07:22:10Z"
 }

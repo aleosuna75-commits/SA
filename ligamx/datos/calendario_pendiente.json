@@ -1,6 +1,6 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-12-12T21:10:53Z",
+ "generado_utc": "2026-12-13T07:20:51Z",
  "fuente": "ESPN scoreboard mex.1",
  "partidos": [
   {
@@ -17,11 +17,11 @@
    "ciudad": "Guadalajara",
    "momios": {
     "ml_l": 2.15,
-    "ml_e": 3.3,
+    "ml_e": 3.35,
     "ml_v": 3.4,
     "total_linea": 2.5,
     "over": 1.87,
-    "under": 1.8,
+    "under": 1.833,
     "proveedor": "DraftKings"
    }
   }
