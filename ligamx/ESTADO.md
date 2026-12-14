@@ -48,13 +48,18 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-Vuelta de la final terminada según ESPN: Chivas 1-0 Cruz Azul (global 2-2), STATUS_FULL_TIME a las 04:10 UTC SIN tiempos extra
-ni tanda; `winner` de ESPN = Chivas por «away goals» (regla que ya no existe; en la semi Chivas–Monterrey ESPN dijo «MTY win on
-away goals» y avanzó Chivas). El sistema no decide (texto «falta que ESPN confirme quién ganó»; campeón 51/49). vivo/actual v274.
-[ ] workflow «ligamx-campeon-apertura-2026» (run `wf_9a8557e6-9dd`) confirma con la prensa quién ganó y cómo; [ ] volver a
-consultar ESPN (summary 401938872); [ ] si ESPN no publica tiempo extra ni tanda, decidir cómo cargar el resultado (sin inventar);
-[ ] cierre (§6.5: `auto`, vivo final, pruebas Chromium y luego WebKit, pytest, publicar, `publicado`), resumen final del campeón
-al usuario, desactivar la diaria y la continuidad.
+La vuelta de la final SE ESTÁ JUGANDO EN TIEMPO EXTRA. El encabezado de ESPN se quedó en STATUS_FULL_TIME a los 90'
+(04:10 UTC, Chivas 1-0, «GDL win on away goals», regla inexistente) pero su jugada a jugada narra el alargue: «First Half
+Extra Time begins» y gol de Cruz Azul al 93' (José Paradela, global Cruz Azul 3-2). La prensa (workflow `wf_9a8557e6-9dd`:
+TUDN, Récord, El Financiero, Claro Sports…) confirma que hubo tiempo extra; aún no da el desenlace.
+Respaldo temporal: `observar` original terminó a las 04:21; corre `scratchpad/observar_te.py` (mismo `vivo.observar`, con
+un `pedir` que, sólo mientras ESPN diga STATUS_FULL_TIME y su jugada a jugada diga «Extra Time begins», reconstruye
+estado, periodo, reloj y marcador del evento 401938872 desde la jugada a jugada y los `details` de ESPN; si ESPN corrige,
+no toca nada). Evento 121 = gol 93'. vivo/actual v275. Vigía de la jugada a jugada: `scratchpad/vigia_te.py` (Monitor).
+[ ] seguir el alargue (y la tanda, si hay) hasta «Match ends»/«Penalty Shootout ends»; [ ] revisar qué guarda
+`datos/espn_descarga.py` si ESPN deja el encabezado mal (marcador a 90' 1-0 está bien; el ganador sale del tiempo extra);
+[ ] cierre (§6.5: `auto`, vivo final, pruebas Chromium y luego WebKit, pytest, publicar, `publicado`), resumen final del
+campeón al usuario, desactivar la diaria y la continuidad; [ ] llevar la corrección del encabezado a `vivo.py` con prueba.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
