@@ -48,11 +48,13 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-En vivo: vuelta de la final Chivas–Cruz Azul (14-dic 02:07 UTC; ida 2-1 Cruz Azul). Armado 01:48 UTC (contenedor recién
-reiniciado; paquetes, `modelo/pred` y WebKit ok; ida jugada en `liguilla.torneo`): `observar` corriendo, vivo/actual v267
-(previo), `vivo_relevo.sh` esperando desde el evento 113. Pendiente: relevo en cada evento; al terminar, cierre (VIVO.md §6.5:
-`auto`, vivo final, pruebas Chromium y luego WebKit, pytest, publicar, `publicado`, bitácora, commit), resumen final del
-campeón al usuario y desactivar la diaria (`trig_0195ELWvAUmne2MKmr1ih8zi`) y la continuidad.
+Vuelta de la final terminada según ESPN: Chivas 1-0 Cruz Azul (global 2-2), STATUS_FULL_TIME a las 04:10 UTC SIN tiempos extra
+ni tanda; `winner` de ESPN = Chivas por «away goals» (regla que ya no existe; en la semi Chivas–Monterrey ESPN dijo «MTY win on
+away goals» y avanzó Chivas). El sistema no decide (texto «falta que ESPN confirme quién ganó»; campeón 51/49). vivo/actual v274.
+[ ] workflow «ligamx-campeon-apertura-2026» (run `wf_9a8557e6-9dd`) confirma con la prensa quién ganó y cómo; [ ] volver a
+consultar ESPN (summary 401938872); [ ] si ESPN no publica tiempo extra ni tanda, decidir cómo cargar el resultado (sin inventar);
+[ ] cierre (§6.5: `auto`, vivo final, pruebas Chromium y luego WebKit, pytest, publicar, `publicado`), resumen final del campeón
+al usuario, desactivar la diaria y la continuidad.
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
