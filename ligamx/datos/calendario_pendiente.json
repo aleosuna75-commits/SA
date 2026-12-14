@@ -1,29 +1,6 @@
 {
  "torneo": "Apertura 2026",
- "generado_utc": "2026-12-13T07:20:51Z",
+ "generado_utc": "2026-12-14T05:19:31Z",
  "fuente": "ESPN scoreboard mex.1",
- "partidos": [
-  {
-   "id": "401938872",
-   "fecha_utc": "2026-12-14T02:07Z",
-   "fecha_local": "2026-12-13",
-   "hora_local": "20:07",
-   "fase": "final",
-   "pierna": "2",
-   "estado": "programado",
-   "local": "Chivas",
-   "visitante": "Cruz Azul",
-   "estadio": "Estadio Akron",
-   "ciudad": "Guadalajara",
-   "momios": {
-    "ml_l": 2.15,
-    "ml_e": 3.35,
-    "ml_v": 3.4,
-    "total_linea": 2.5,
-    "over": 1.87,
-    "under": 1.833,
-    "proveedor": "DraftKings"
-   }
-  }
- ]
+ "partidos": []
 }

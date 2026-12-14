@@ -48,18 +48,19 @@
 - [x] 8. Automatización: `pipeline.py auto` + `modelo/mejora.py ciclo` + tarea programada diaria (runbook abajo).
 
 ## En curso
-La vuelta de la final SE ESTÁ JUGANDO EN TIEMPO EXTRA. El encabezado de ESPN se quedó en STATUS_FULL_TIME a los 90'
-(04:10 UTC, Chivas 1-0, «GDL win on away goals», regla inexistente) pero su jugada a jugada narra el alargue: «First Half
-Extra Time begins» y gol de Cruz Azul al 93' (José Paradela, global Cruz Azul 3-2). La prensa (workflow `wf_9a8557e6-9dd`:
-TUDN, Récord, El Financiero, Claro Sports…) confirma que hubo tiempo extra; aún no da el desenlace.
-Respaldo temporal: `observar` original terminó a las 04:21; corre `scratchpad/observar_te.py` (mismo `vivo.observar`, con
-un `pedir` que, sólo mientras ESPN diga STATUS_FULL_TIME y su jugada a jugada diga «Extra Time begins», reconstruye
-estado, periodo, reloj y marcador del evento 401938872 desde la jugada a jugada y los `details` de ESPN; si ESPN corrige,
-no toca nada). Evento 121 = gol 93'. vivo/actual v275. Vigía de la jugada a jugada: `scratchpad/vigia_te.py` (Monitor).
-[ ] seguir el alargue (y la tanda, si hay) hasta «Match ends»/«Penalty Shootout ends»; [ ] revisar qué guarda
-`datos/espn_descarga.py` si ESPN deja el encabezado mal (marcador a 90' 1-0 está bien; el ganador sale del tiempo extra);
-[ ] cierre (§6.5: `auto`, vivo final, pruebas Chromium y luego WebKit, pytest, publicar, `publicado`), resumen final del
-campeón al usuario, desactivar la diaria y la continuidad; [ ] llevar la corrección del encabezado a `vivo.py` con prueba.
+Nada pendiente. **Apertura 2026 terminado: Cruz Azul campeón** (vuelta Chivas 2-1 tras 120', 1-0 a los 90'; global 3-3;
+penales 5-4). Cierre del 14-dic hecho a mano (ver bitácora); la diaria y la continuidad quedan desactivadas hasta el
+próximo torneo (Clausura 2027: reactivar la diaria cuando ESPN publique el calendario).
+
+### Último cierre (14-dic): final con tiempo extra y encabezado de ESPN congelado
+ESPN dejó `status` en STATUS_FULL_TIME a los 90' (y `winner` = Chivas por «away goals») mientras se jugaba el alargue; su
+jugada a jugada sí lo narraba. `observar` terminó a las 04:21 creyendo el partido acabado; se relanzó con
+`notas/vivo_respaldo_tiempo_extra.py` (reconstruye estado, periodo, reloj y marcador desde `commentary` y `details` sólo
+mientras ESPN diga FULL_TIME y su jugada a jugada diga «Extra Time begins»). ESPN corrigió el encabezado al 109'. En vivo:
+eventos 121 (gol de Paradela 93'), 122-125 (gol de Alvarado 108', penales, final). `datos/` guardó 1-0 (90'), 2-1 (120') y
+tanda 4-5; el simulador decidió por la tanda (no por `winner`). Cambios en `vivo.py` con prueba: STATUS_END_ET es la pausa
+antes de los penales, y una pierna que terminó hoy manda sobre la «jugada» de actual.json (el texto final decía «2-2» sin
+tanda; ahora «Cruz Azul es campeón en penales (5-4) tras empatar 3-3 el global»).
 
 ### Último cierre (24-nov): horarios de cuartos sin ESPN
 Workflow `notas/workflows/11_horarios_cuartos_prensa.js` (corrida `wf_3c93cecd-d99`, 4 agentes, 1.2 M de tokens). Mientras
@@ -129,6 +130,11 @@ en la base quedaron aceptadas.
   terminado); (d) un corte retrospectivo de una final decidida en tiempo extra o penales para ejercitar ese camino del
   simulador; (e) en cortes retrospectivos ESPN ya lista las rondas siguientes con sus equipos reales (V2-9): quitarlas
   para ensayos realistas; (f) la regla de doble amarilla en `config/torneo.json` es ambigua (V3-7, no cambia la tabla).
+- [ ] **Final del Apertura 2026 (14-dic):** (a) llevar a `vivo.py` (con prueba) la corrección de
+  `notas/vivo_respaldo_tiempo_extra.py`: si ESPN dice STATUS_FULL_TIME con el global empatado en la vuelta de la final y su
+  jugada a jugada narra el tiempo extra, seguir observando (hoy `observar` termina a los 10 minutos); (b) `exportar` guarde
+  `gl_et`/`gv_et`/`pen_l`/`pen_v` en las piernas de `liguilla` de actual.json, para que la página y `vivo` digan el global
+  real de una final con tiempo extra en días posteriores (hoy sólo el día del partido).
 - [ ] Fotos de campeón (`web/medios_parts/campeon.json`, unido a `web/medios.json`): sólo hay festejos libres de Toluca (Cl. 2025) y Pumas (Cl. 2011). Si aparecen fotos libres de otros equipos con el trofeo, agregarlas; la portada las toma sola cuando ese equipo es el favorito. (avanzar uno por corrida diaria si alcanza el presupuesto; marcar al cerrar)
 - [ ] Lesionados y técnicos (`config/actualidad.json`, formato en `produccion/MERCADOS.md` §7): antes de la Jornada
   17 (20-22 nov) y de cada ronda de liguilla. Guion: parte "Actualidad" de `notas/workflows/01_reglas_actualidad.js`.
@@ -230,6 +236,9 @@ en la base quedaron aceptadas.
 ## Tareas programadas
 - "Cerebro Liga MX diario" (`trig_0195ELWvAUmne2MKmr1ih8zi`): todos los días a la 01:20 (Ciudad de México), en esta
   sesión. Sigue el runbook de arriba (prompt actualizado el 11-nov con el paso «en vivo»).
+- **14-dic-2026: torneo terminado.** La diaria (`trig_0195ELWvAUmne2MKmr1ih8zi`) y la continuidad quedan desactivadas;
+  el cierre de la final (`trig_017qZAB3j6t8FRvdUgndyMpy`) ya se disparó (se cerró a mano). Para el Clausura 2027: reactivar
+  la diaria (`update_trigger enabled=true`) cuando ESPN publique el calendario.
 - "Continuar Cerebro Liga MX" (`trig_011daxVc81g1dWPVNtuVKMCi`, cada hora): **desactivada el 24-nov-2026 05:00 UTC**
   (se cerraron los horarios de cuartos sin ESPN). **Activarla antes de cada trabajo largo** (regla del usuario sobre los
   límites) y desactivarla al dejar «En curso» en «Nada pendiente».
@@ -512,3 +521,12 @@ en la base quedaron aceptadas.
   modelo igual: Chivas 38.5 / 27.3 / 34.2 %; campeón Cruz Azul 71.0 %). La ida ya está jugada en `liguilla.torneo` (F: 2-1).
   V64, `publicado`, vivo/actual v266. Despertares de la vuelta programados (armar 14-dic 01:47 UTC). Bajas del 12-dic (frescas).
   Sin pendiente de mejora hoy (día de final).
+- 2026-12-14 05:45 UTC · **FINAL, Cruz Azul campeón.** Vuelta Chivas 1-0 a los 90' (Castillo 50'), tiempo extra 1-1
+  (Paradela 93', Alvarado 108'), global 3-3, penales 5-4 Cruz Azul (falló Alvarado). ESPN congeló el encabezado en
+  FULL_TIME a los 90': respaldo `notas/vivo_respaldo_tiempo_extra.py` (eventos 121-125); prensa: workflow `wf_9a8557e6-9dd`.
+  Cierre: `auto` ×2 (24 calificados; mejora sin partidos para adoptar), vivo/actual v282, `vivo.py` (STATUS_END_ET y texto
+  final con el global real) + 1 prueba, página 798/798 en Chromium y en WebKit, pytest 224 + 2 saltadas, **V65 publicada**,
+  `publicado`. Sellos del torneo (24): 1X2 12/24, exactos 3, log-loss 1.043 (tercios 1.099); contra el mercado (23)
+  1.051 vs 1.028 (dif 0.023 ± 0.025); combinadas 10/11/7 de 24; series 6 de 7 favoritos avanzaron (falló América–Monterrey);
+  Cruz Azul era el favorito al título antes de cuartos (26.4 %), de semis (34.7 %) y de la final (54.4 %). Diaria y
+  continuidad desactivadas; usuario avisado.

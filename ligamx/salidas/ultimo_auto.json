@@ -1,5 +1,5 @@
 {
- "corrida_utc": "2026-12-13T07:20:47Z",
+ "corrida_utc": "2026-12-14T05:22:58Z",
  "pasos": {
   "datos": {
    "ok": true,
@@ -7,13 +7,13 @@
    "nuevos_jugados": 0,
    "reprogramados": 0,
    "nuevos_en_calendario": 0,
-   "momios_actualizados": 1,
+   "momios_actualizados": 0,
    "tabla_coincide_con_espn": true,
-   "segundos": 4.4
+   "segundos": 3.4
   },
   "variables": {
    "ok": true,
-   "segundos": 12.4
+   "segundos": 1.8
   },
   "mejora": {
    "ok": true,
@@ -23,79 +23,48 @@
   "pronostico": {
    "ok": true,
    "salida": [
-    "/home/user/SA/ligamx/salidas/actual.json  115 KB  modelo=ensamble  pendientes=1  sellos nuevos=1  50.2 s",
-    "campeón: Cruz Azul 0.710, Chivas 0.290, América 0.000, Atlas 0.000, Monterrey 0.000"
+    "/home/user/SA/ligamx/salidas/actual.json  96 KB  modelo=ensamble  pendientes=0  sellos nuevos=0  43.9 s",
+    "campeón: Cruz Azul 1.000, Chivas 0.000, América 0.000, Atlas 0.000, Monterrey 0.000"
    ],
-   "segundos": 56.2
+   "segundos": 45.0
   },
   "vivo": {
    "ok": true,
-   "estado": "sin_partidos",
-   "partidos": 0,
-   "siguiente": {
-    "id": 401938872,
-    "inicio_utc": "2026-12-14T02:07:00Z",
-    "local": "Chivas",
-    "visitante": "Cruz Azul"
-   },
+   "estado": "terminado_hoy",
+   "partidos": 1,
+   "siguiente": null,
    "incrustado": true,
-   "segundos": 3.7
+   "segundos": 17.1
   },
   "pagina": {
    "ok": true,
    "salida": [
-    "listo en 0.33 s"
+    "listo en 0.01 s"
    ],
-   "segundos": 0.4
+   "segundos": 0.1
   }
  },
  "errores": [],
  "nuevos_jugados": [],
  "reprogramados": [],
  "nuevos_en_calendario": [],
- "proximo_partido": {
-  "id": "401938872",
-  "fecha_utc": "2026-12-14T02:07Z",
-  "fecha_local": "2026-12-13",
-  "hora_local": "20:07",
-  "fase": "final",
-  "pierna": "2",
-  "estado": "programado",
-  "local": "Chivas",
-  "visitante": "Cruz Azul",
-  "estadio": "Estadio Akron",
-  "ciudad": "Guadalajara",
-  "momios": {
-   "ml_l": 2.15,
-   "ml_e": 3.35,
-   "ml_v": 3.4,
-   "total_linea": 2.5,
-   "over": 1.87,
-   "under": 1.833,
-   "proveedor": "DraftKings"
-  }
- },
+ "proximo_partido": null,
  "vivo": {
-  "estado": "sin_partidos",
-  "partidos": 0,
-  "siguiente": {
-   "id": 401938872,
-   "inicio_utc": "2026-12-14T02:07:00Z",
-   "local": "Chivas",
-   "visitante": "Cruz Azul"
-  },
+  "estado": "terminado_hoy",
+  "partidos": 1,
+  "siguiente": null,
   "incrustado": true
  },
  "modelo": "ensamble",
- "corte_local": "2026-12-13 01:21",
+ "corte_local": "2026-12-13 23:23",
  "campeon_top": [
   [
    "Cruz Azul",
-   0.7102
+   1.0
   ],
   [
    "Chivas",
-   0.2898
+   0.0
   ],
   [
    "América",
@@ -111,52 +80,52 @@
   ]
  ],
  "liguilla_en_curso": true,
- "pendientes": 1,
+ "pendientes": 0,
  "desempeno": {
-  "n_calificados": 23,
+  "n_calificados": 24,
   "acumulado": {
-   "n": 23,
-   "aciertos_1x2": 11,
-   "acierto_1x2": 0.4783,
+   "n": 24,
+   "aciertos_1x2": 12,
+   "acierto_1x2": 0.5,
    "marcadores_exactos": 3,
-   "marcador_exacto": 0.1304,
-   "logloss": 1.0467,
-   "ee_logloss": 0.0719,
-   "brier": 0.6306,
-   "rps": 0.1975,
-   "prob_media_del_pick": 0.4665,
+   "marcador_exacto": 0.125,
+   "logloss": 1.0429,
+   "ee_logloss": 0.0689,
+   "brier": 0.6281,
+   "rps": 0.1996,
+   "prob_media_del_pick": 0.4631,
    "logloss_referencia_tercios": 1.0986,
    "combinadas": {
     "segura": {
-     "n": 23,
-     "completas": 9,
-     "frecuencia": 0.3913,
-     "prob_anunciada": 0.486,
-     "picks_acertados_media": 3.1739,
+     "n": 24,
+     "completas": 10,
+     "frecuencia": 0.4167,
+     "prob_anunciada": 0.4852,
+     "picks_acertados_media": 3.2083,
      "picks_por_combinada": 4
     },
     "equilibrada": {
-     "n": 23,
-     "completas": 10,
-     "frecuencia": 0.4348,
-     "prob_anunciada": 0.3185,
-     "picks_acertados_media": 2.6087,
+     "n": 24,
+     "completas": 11,
+     "frecuencia": 0.4583,
+     "prob_anunciada": 0.3178,
+     "picks_acertados_media": 2.6667,
      "picks_por_combinada": 4
     },
     "atrevida": {
-     "n": 23,
+     "n": 24,
      "completas": 7,
-     "frecuencia": 0.3043,
+     "frecuencia": 0.2917,
      "prob_anunciada": 0.2195,
-     "picks_acertados_media": 2.1739,
+     "picks_acertados_media": 2.125,
      "picks_por_combinada": 4
     }
    }
   }
  },
- "huella": "67d9661a9d563177bdefa0eb67007558",
+ "huella": "63c5c59c3f09bf79c493a22c75ec8092",
  "publicar": false,
- "huella_publicada": "67d9661a9d563177bdefa0eb67007558",
- "segundos": 77.2,
- "publicado_utc": "2026-12-13T07:22:10Z"
+ "huella_publicada": "63c5c59c3f09bf79c493a22c75ec8092",
+ "segundos": 67.3,
+ "publicado_utc": "2026-12-14T05:39:23Z"
 }

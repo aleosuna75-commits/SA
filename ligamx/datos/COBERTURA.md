@@ -3,9 +3,9 @@
 Generado automáticamente por `espn_descarga.py` el 2026-12-13 (no editar a mano: se reescribe en cada `tablas` / `actualizar`; los veredictos de la conciliación viven en `conciliacion_veredictos.json`).
 
 - Fuente: API pública de ESPN, liga `mex.1` (scoreboard por año + summary por partido).
-- Partidos en `partidos.csv`: **8781** (8707 jugados) de 2001-07-21 a 2026-12-13; 51 torneos.
+- Partidos en `partidos.csv`: **8781** (8708 jugados) de 2001-07-21 a 2026-12-13; 51 torneos.
 - ESPN no tiene eventos de Liga MX anteriores al Invierno 2001 (probado 1996-2000: vacío).
-- Partidos jugados con algún bloque de detalle (stats, eventos o alineaciones): 8691 (100%).
+- Partidos jugados con algún bloque de detalle (stats, eventos o alineaciones): 8692 (100%).
 
 ## 1. Cobertura por torneo
 
@@ -63,7 +63,7 @@ Porcentajes sobre partidos **jugados**. `stats` = boxscore real; `eventos` = gol
 | Clausura 2025 | 170 | 170 | 153 | 17 | 98% | 100% | 96% | 100% | 100% | 100% | 98% | 100% | 100% |
 | Apertura 2025 | 170 | 170 | 153 | 17 | 100% | 100% | 99% | 100% | 98% | 100% | 100% | 99% | 100% |
 | Clausura 2026 | 167 | 167 | 153 | 14 | 100% | 100% | 99% | 100% | 100% | 100% | 100% | 92% | 100% |
-| Apertura 2026 | 167 | 166 | 153 | 13 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 1% | 52% |
+| Apertura 2026 | 167 | 167 | 153 | 14 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 1% | 51% |
 
 ## 2. Desde qué torneo es confiable cada bloque
 
@@ -71,19 +71,19 @@ Regla: primer torneo a partir del cual TODOS los torneos siguientes (con partido
 
 | Bloque | ≥ 95% desde | ≥ 80% desde | Cobertura en ese tramo (≥95%) |
 |---|---|---|---|
-| Estadísticas (tiros, córners, faltas, tarjetas...) | Clausura 2025 | Clausura 2020 | 670 de 673 (100%) |
-| Posesión | Clausura 2025 | Clausura 2020 | 669 de 673 (99%) |
-| Goles con minuto | Apertura 2001 | Apertura 2001 | 8682 de 8707 (100%) |
-| Marcador de medio tiempo | Apertura 2001 | Apertura 2001 | 8687 de 8707 (100%) |
-| Tarjetas con minuto | Clausura 2025 | Clausura 2020 | 665 de 673 (99%) |
-| Alineaciones (11 titulares) | Apertura 2012 | Apertura 2012 | 4803 de 4822 (100%) |
-| Momios 1X2 | Clausura 2025 | Clausura 2021 | 669 de 673 (99%) |
+| Estadísticas (tiros, córners, faltas, tarjetas...) | Clausura 2025 | Clausura 2020 | 671 de 674 (100%) |
+| Posesión | Clausura 2025 | Clausura 2020 | 670 de 674 (99%) |
+| Goles con minuto | Apertura 2001 | Apertura 2001 | 8683 de 8708 (100%) |
+| Marcador de medio tiempo | Apertura 2001 | Apertura 2001 | 8688 de 8708 (100%) |
+| Tarjetas con minuto | Clausura 2025 | Clausura 2020 | 666 de 674 (99%) |
+| Alineaciones (11 titulares) | Apertura 2012 | Apertura 2012 | 4804 de 4823 (100%) |
+| Momios 1X2 | Clausura 2025 | Clausura 2021 | 670 de 674 (99%) |
 | Asistencia | nunca | nunca |  |
 | Árbitro | nunca | nunca |  |
 
 ## 3. Notas de calidad de los datos
 
-- **Marcador de 90 minutos**: `gl`/`gv` nunca incluyen tiempos extra. Hay 15 partidos con tiempos extra (`gl_et`/`gv_et`) y 20 con tanda de penales (`pen_l`/`pen_v`). El campo `score` de ESPN SÍ incluye los goles del tiempo extra; aquí se separan con el marcador por periodos y los goles con minuto.
+- **Marcador de 90 minutos**: `gl`/`gv` nunca incluyen tiempos extra. Hay 16 partidos con tiempos extra (`gl_et`/`gv_et`) y 21 con tanda de penales (`pen_l`/`pen_v`). El campo `score` de ESPN SÍ incluye los goles del tiempo extra; aquí se separan con el marcador por periodos y los goles con minuto.
 - **Jugadas duplicadas**: ESPN ingirió dos veces algunos partidos (sobre todo 2016-2018): los goles y tarjetas salen repetidos con un minuto de diferencia. Se depuran (se conserva la versión reprocesada) y sólo se marca `tiene_eventos`=1 si los goles suman el marcador.
 - **Estadísticas en ceros**: en partidos viejos ESPN manda 0 en lo que no midió. Se dejan VACÍAS (no cero) cuando el boxscore no tiene tiros y faltas; la posesión sólo cuando ambos lados suman 100.
 - **Estadios**: ESPN usa el nombre actual del inmueble (p. ej. el Azteca aparece como Estadio Banorte en todos los años); `estadio_id` es estable.

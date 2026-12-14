@@ -1051,6 +1051,8 @@ def test_estados_de_espn_de_tiempos_extra_y_penales():
              ("STATUS_SECOND_HALF_EXTRA_TIME", "in", 2, "112'", ("en_juego", 4)),    # ESPN no movió el periodo
              ("STATUS_END_OF_EXTRATIME", "in", 4, "120'+2'", ("descanso", 4)),
              ("STATUS_END_OF_EXTRATIME", "in", 2, "120'", ("descanso", 4)),
+             ("STATUS_END_ET", "in", 4, "120'+1'", ("descanso", 4)),          # el nombre que usó ESPN en la final 2026
+             ("STATUS_END_ET", "in", 2, "120'", ("descanso", 4)),
              ("STATUS_SHOOTOUT", "in", 5, "120'", ("en_juego", 5)),
              ("STATUS_SHOOTOUT", "in", 4, "120'", ("en_juego", 5)),
              ("STATUS_FINAL_AET", "post", 2, "120'", ("final", 4)),
@@ -1148,6 +1150,43 @@ def test_final_con_tiempos_extra_y_penales_de_principio_a_fin(par):
     assert s["texto"] == "Pumas es campeón en penales (4-3) tras empatar 3-3 el global."
     assert vivo.detectar_eventos({ID_PUMAS_AMERICA: d_pen["partidos"][0]}, d_fin["partidos"])[-1]["texto"] == \
         "Final: Pumas 2-2 América (penales 4-3). Pumas es campeón en penales (4-3) tras empatar 3-3 el global."
+
+
+def test_final_ya_jugada_en_actual_json_y_terminada_hoy_dice_el_global_real(par):
+    """Tras `pipeline.py auto` actual.json trae la vuelta como jugada con el marcador de 90'; si ESPN aún la lista hoy,
+    el texto de la serie sale del partido de hoy: global con el tiempo extra y la tanda (final del Apertura 2026)."""
+    ev = evento("20261107", ID_PUMAS_AMERICA)                    # Pumas 2-2 América a los 90'; ida América 1-1 Pumas
+    am = next(x["team"]["id"] for x in ev["competitions"][0]["competitors"] if x["homeAway"] == "away")
+    ahora = dt.datetime(2026, 11, 8, 5, 30, tzinfo=UTC)
+
+    def jugada(ganador):
+        s = _serie_final_pumas_america()
+        s["piernas"][1].update({"jugado": True, "gl": 2, "gv": 2})   # sólo el marcador de 90'
+        s.update({"decidida": True, "ganador": ganador, "p_avanza_mejor": 1.0 if ganador == "Pumas" else 0.0})
+        return s
+
+    # final tras el tiempo extra: América anotó al 105' (2-3 a los 120')
+    e = _estado_espn(ev, "STATUS_FINAL_AET", "post", 4, "120'+2'", 7200.0)
+    comp = e["competitions"][0]
+    comp["details"].append({"type": {"id": "70", "text": "Goal"}, "clock": {"value": 6300.0, "displayValue": "105'"}, "team": {"id": am},
+                            "scoringPlay": True, "redCard": False, "yellowCard": False, "penaltyKick": False, "ownGoal": False,
+                            "shootout": False, "athletesInvolved": [{"id": "1", "displayName": "Henry Martín"}]})
+    next(x for x in comp["competitors"] if x["homeAway"] == "away")["score"] = "3"
+    m = vivo.Motor(actual=_actual_liguilla([jugada("América")]), sellos={}, parametros=par, proyectar=False)
+    s = m.documento([vivo.normalizar_evento(e)], ahora)["series"][0]
+    assert (s["global_mejor"], s["global_peor"], s["decidida"], s["ganador"]) == (3, 4, True, "América")
+    assert s["texto"] == "América es campeón en tiempos extra: global América 4-3 Pumas."
+    # o bien penales: 2-2 tras 120' y tanda 4-3 para Pumas: el texto lleva la tanda
+    pen = _estado_espn(ev, "STATUS_FINAL_PEN", "post", 5, "120'", 7200.0)
+    for x in pen["competitions"][0]["competitors"]:
+        x["shootoutScore"] = 4 if x["homeAway"] == "home" else 3
+    m2 = vivo.Motor(actual=_actual_liguilla([jugada("Pumas")]), sellos={}, parametros=par, proyectar=False)
+    s = m2.documento([vivo.normalizar_evento(pen)], ahora)["series"][0]
+    assert (s["decidida"], s["ganador"]) == (True, "Pumas")
+    assert s["texto"] == "Pumas es campeón en penales (4-3) tras empatar 3-3 el global."
+    # sin la pierna en el scoreboard de hoy, manda actual.json (marcador de 90')
+    s = m2.documento([], ahora)["series"][0]
+    assert (s["global_mejor"], s["global_peor"], s["ganador"]) == (3, 3, "Pumas")
 
 
 def test_el_winner_de_espn_no_decide_la_serie(par):

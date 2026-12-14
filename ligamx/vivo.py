@@ -258,7 +258,7 @@ def normalizar_evento(e: dict) -> dict | None:
         elif fase_espn == "post":
             estado = "pospuesto" if nombre in ("STATUS_SUSPENDED", "STATUS_DELAYED") else "final"
         elif fase_espn == "in":
-            pausa = ("HALFTIME" in nombre or nombre in ("STATUS_END_OF_REGULATION", "STATUS_END_OF_EXTRATIME",
+            pausa = ("HALFTIME" in nombre or nombre in ("STATUS_END_OF_REGULATION", "STATUS_END_OF_EXTRATIME", "STATUS_END_ET",
                                                         "STATUS_END_PERIOD", "STATUS_DELAYED", "STATUS_SUSPENDED", "STATUS_RAIN_DELAY"))
             estado = "descanso" if pausa else "en_juego"
         else:
@@ -266,7 +266,8 @@ def normalizar_evento(e: dict) -> dict | None:
         if fase_espn == "in":                                      # por si ESPN no mueve `period` en tiempos extra o penales
             if "SHOOTOUT" in nombre:
                 periodo = 5
-            elif (nombre == "STATUS_END_OF_EXTRATIME" or ("SECOND_HALF" in nombre and ("EXTRA" in nombre or "OVERTIME" in nombre))) \
+            elif (nombre in ("STATUS_END_OF_EXTRATIME", "STATUS_END_ET")
+                  or ("SECOND_HALF" in nombre and ("EXTRA" in nombre or "OVERTIME" in nombre))) \
                     and periodo < 4:
                 periodo = 4                                        # segundo tiempo extra o la pausa antes de los penales
             elif ("OVERTIME" in nombre or "EXTRA" in nombre or nombre == "STATUS_HALFTIME_ET") and periodo < 3:
@@ -1041,7 +1042,10 @@ class Motor:
                 rho = float((info.get("previo") or {}).get("rho", 0.0))
                 if num == 2 and not pi.get("jugado"):
                     lam2 = (pi.get("lam_l"), pi.get("lam_v"))
-                if pi.get("jugado"):
+                # una pierna que terminó hoy manda aunque actual.json ya la traiga como jugada: su marcador incluye el
+                # tiempo extra y la tanda (actual.json sólo guarda el de 90'), y así el texto final dice el global real
+                hoy_fin = p is not None and p["estado"] == "final"
+                if pi.get("jugado") and not hoy_fin:
                     Ms[num] = S.matriz_fija(pi["gl"], pi["gv"])
                     a, b = pi["gl"], pi["gv"]
                 elif p is not None and p["estado"] in ("en_juego", "descanso", "final"):
