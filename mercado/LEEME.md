@@ -30,6 +30,15 @@
   variable, nacionalidad, fechas de debut en selección (la fuente no las trae). El techo lo ponen
   los datos públicos.
 
+## Qué muestra el producto (decisión de diciembre de 2026)
+El error a tres años no baja de ~65% ni con más datos, más variables u otros modelos (ver Metodología
+en el sitio). Por eso la página se enfoca en lo que tiene evidencia:
+
+- **A un año:** una cifra, con rango y nivel de fiabilidad (1 a 5; error medido de 22% a 54%).
+- **A dos años o más:** sólo el rango y el lugar en el ranking de revalorización dentro del grupo de
+  edad. No se muestra cifra central.
+- **Precio de traspaso estimado**, plantillas a un año y tableros de apuestas y alertas.
+
 ## Fuentes adicionales (rastreo de noviembre de 2026)
 Un rastreo con agentes revisó más de 60 conjuntos de datos abiertos; cada uno fue re-medido por un
 verificador independiente (cruce con ids de Transfermarkt, fechado, riesgo de fuga). Integrados:

@@ -74,21 +74,30 @@
     const j = { id: r[0], nombre: r[1], club: r[2], pos: r[3], subpos: r[4], edad: r[5], nac: r[6], valor: r[7], maxHist: r[8],
       pj: r[9], min: r[10], goles: r[11], asist: r[12], contrato: r[13], fecha: r[14], pie: r[15], altura: r[16], les24: r[17], cedido: r[18],
       pLo95: r[30], pLo: r[31], precio: r[32], pHi: r[33], pHi95: r[34], fiab: r[35],
+      lo1: nulo(r[36]), hi1: nulo(r[37]), lo3: nulo(r[38]), hi3: nulo(r[39]), lo5: nulo(r[40]), hi5: nulo(r[41]),
       V: [r[19], r[20], r[21], r[22], r[23]].map(nulo), s3: nulo(r[24]), pico: r[25], techo: r[26], edadPico: r[27] || null, cubierta: r[28], H: r[29] };
     const c = club.get(j.club);
     j.c = c; j.pais = c.pais; j.liga = c.liga; j.nivel = c.nivel;
     j.v1 = j.V[0]; j.v3 = j.V[2] ?? j.V[1] ?? j.V[0]; j.v5 = j.V[3] ?? j.v3;
     j.h3 = Math.min(3, j.H) || 1;
     j.prima = j.precio / j.valor - 1;                         // cuánto más (o menos) se paga que su valor de Transfermarkt
-    j.r3 = j.v3 != null ? j.v3 / j.valor - 1 : null;
-    j.d3 = j.v3 != null ? j.v3 - j.valor : null;
-    j.senal = j.r3 == null ? 1 : j.r3 > 0.15 ? 0 : j.r3 < -0.15 ? 2 : 1;
+    j.r3 = j.v3 != null ? j.v3 / j.valor - 1 : null;          // sólo como puntaje para ordenar: a 3 años no se muestra cifra central
+    j.r1 = j.v1 != null ? j.v1 / j.valor - 1 : null;
+    j.d1 = j.v1 != null ? j.v1 - j.valor : null;
+    j.senal = j.r1 == null ? 1 : j.r1 > 0.08 ? 0 : j.r1 < -0.08 ? 2 : 1;
+    j.grupo = j.edad <= 21 ? 0 : j.edad <= 25 ? 1 : j.edad <= 29 ? 2 : 3;
     j.etq = ETQ.findIndex((e) => j.pico >= e[1]);
     j.meses = j.contrato ? (+j.contrato.slice(0, 4) - Math.floor(corteYM / 100)) * 12 + (+j.contrato.slice(5, 7) - (corteYM % 100)) : null;
     j.clave = sinAcentos(j.nombre);
     return j;
   });
   const porId = new Map(jugadores.map((j) => [j.id, j]));
+  // Ranking de revalorización a 3 años dentro de su grupo de edad: es para lo que el modelo tiene evidencia a ese plazo.
+  const GRUPO = ["hasta 21 años", "22 a 25 años", "26 a 29 años", "30 años o más"];
+  d3.group(jugadores.filter((j) => j.r3 != null), (j) => j.grupo).forEach((g) => {
+    g.sort((a, b) => b.r3 - a.r3).forEach((j, i) => { j.top = Math.max(1, Math.ceil(100 * (i + 1) / g.length)); });
+  });
+  const topTxt = (j) => (j.top == null ? "—" : j.top <= 50 ? `Top ${j.top}%` : `Último ${101 - j.top}%`);
   const FIAB = ["Muy alta", "Alta", "Media", "Baja", "Muy baja"];
   const errFiab = (nivel, h) => (meta.retro.fiabilidad.tabla.find((r) => r.nivel === nivel && r.h === h) || {}).error;
   const RT = meta.retro, mediaDe = (arr, k) => d3.mean(arr, (x) => x[k]);
@@ -174,20 +183,19 @@
     liga: ["Liga", (j) => es(j.pais) + j.liga, (j) => `${esc(j.liga)}<span class="sub">${esc(es(j.pais)) || "—"}</span>`, "izq"],
     valor: ["Valor TM", (j) => j.valor, (j) => eur(j.valor)],
     precio: ["Precio est.", (j) => j.precio, (j) => `${eur(j.precio)}<span class="sub ${tono(j.prima)}">${pct(j.prima)} vs TM</span>`],
-    v1: ["1 año", (j) => j.v1 ?? -1, (j) => eur(j.v1)],
-    v3: ["3 años", (j) => j.v3 ?? -1, (j) => eur(j.v3)],
-    r3: ["Δ 3 años", (j) => j.r3 ?? -9, (j) => `<span class="${tono(j.r3)}">${pct(j.r3)}</span>`],
-    d3: ["Δ€ 3 años", (j) => j.d3 ?? 0, (j) => `<span class="${tono(j.r3)}">${eur(j.d3)}</span>`],
-    v5: ["5 años", (j) => j.v5 ?? -1, (j) => eur(j.v5)],
-    pico: ["Máx. carrera", (j) => j.pico, (j) => eur(j.pico)],
-    techo: ["Techo", (j) => j.techo, (j) => eur(j.techo)],
+    v1: ["Valor a 1 año", (j) => j.v1 ?? -1, (j) => eur(j.v1)],
+    r1: ["Δ 1 año", (j) => j.r1 ?? -9, (j) => `<span class="${tono(j.r1)}">${pct(j.r1)}</span>`],
+    d1: ["Δ€ 1 año", (j) => j.d1 ?? 0, (j) => `<span class="${tono(j.r1)}">${eur(j.d1)}</span>`],
+    rango1: ["Rango a 1 año (80%)", (j) => j.hi1 ?? -1, (j) => (j.lo1 == null ? "—" : `${eur(j.lo1)} – ${eur(j.hi1)}`)],
+    rango3: ["Rango a 3 años (80%)", (j) => j.hi3 ?? -1, (j) => (j.lo3 == null ? "—" : `${eur(j.lo3)} – ${eur(j.hi3)}`)],
+    rk: ["Ranking de alza a 3 años", (j) => 101 - (j.top ?? 101), (j) => `<span class="${j.top <= 20 ? "sube" : j.top > 80 ? "baja" : "plano"}">${topTxt(j)}</span>`],
     fiab: ["Fiabilidad", (j) => -j.fiab, (j) => `<span class="etq f${j.fiab}">${FIAB[j.fiab - 1]}</span>`],
     perfil: ["Perfil", (j) => -j.etq, (j) => `<span class="etq e${j.etq}">${ETQ[j.etq][0]}</span>`],
     contrato: ["Contrato", (j) => j.contrato || "9999", (j) => (j.contrato ? fechaYM(+j.contrato.replace("-", "")) : "—")],
     min: ["Min 12m", (j) => j.min, (j) => (j.min < 0 ? "—" : mil(j.min))],
   };
   const tablas = {};
-  function tabla(id, datos, cols, orden = "pico", porPag = 50) {
+  function tabla(id, datos, cols, orden = "valor", porPag = 50) {
     const t = tablas[id] = tablas[id] || { orden, asc: false, pag: 0 };
     t.datos = datos; t.cols = cols; t.porPag = porPag;
     return `<div data-tabla="${id}">${cuerpoTabla(id)}</div>`;
@@ -207,9 +215,9 @@
   }
   function csv(id) {
     const t = tablas[id];
-    const cab = ["id", "jugador", "club", "liga", "pais_liga", "division", "posicion", "edad", "valor_tm", "fecha_valor", "precio_estimado", "precio_bajo_95", "precio_alto_95", "mediana_1a", "mediana_3a", "mediana_5a",
-      "max_carrera", "techo_p90", "contrato", "minutos_12m"];
-    const fila = (j) => [j.id, j.nombre, j.c.nombre, j.liga, j.pais, j.nivel, POS[j.pos], j.edad, j.valor, j.fecha, j.precio, j.pLo95, j.pHi95, j.v1, j.v3, j.v5, j.pico, j.techo, j.contrato, j.min < 0 ? "" : j.min]
+    const cab = ["id", "jugador", "club", "liga", "pais_liga", "division", "posicion", "edad", "valor_tm", "fecha_valor", "precio_estimado", "precio_bajo_95", "precio_alto_95",
+      "valor_1a", "rango80_1a_bajo", "rango80_1a_alto", "fiabilidad_1a5", "rango80_3a_bajo", "rango80_3a_alto", "rango80_5a_bajo", "rango80_5a_alto", "ranking_3a_top_pct", "contrato", "minutos_12m"];
+    const fila = (j) => [j.id, j.nombre, j.c.nombre, j.liga, j.pais, j.nivel, POS[j.pos], j.edad, j.valor, j.fecha, j.precio, j.pLo95, j.pHi95, j.v1, j.lo1, j.hi1, j.fiab, j.lo3, j.hi3, j.lo5, j.hi5, j.top, j.contrato, j.min < 0 ? "" : j.min]
       .map((v) => (v == null ? "" : typeof v === "number" ? Math.round(v) : `"${String(v).replace(/"/g, '""')}"`)).join(",");
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob(["﻿" + cab.join(",") + "\n" + t.datos.map(fila).join("\n")], { type: "text/csv" }));
@@ -290,15 +298,15 @@
     svg.transition().duration(700).call(zoom.transform, d3.zoomIdentity.translate(width / 2, height / 2).scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
   }
   function lateralMundo() {
-    const porPais = d3.rollups(filtrados.filter((j) => j.pais), (x) => ({ n: x.length, v: d3.sum(x, (j) => j.valor), v3: d3.sum(x, (j) => j.v3 ?? j.valor) }), (j) => j.pais)
+    const porPais = d3.rollups(filtrados.filter((j) => j.pais), (x) => ({ n: x.length, v: d3.sum(x, (j) => j.valor), v3: d3.sum(x, (j) => j.v1 ?? j.valor) }), (j) => j.pais)
       .sort((a, b) => b[1].v - a[1].v);
-    const tv = d3.sum(filtrados, (j) => j.valor), t3 = d3.sum(filtrados, (j) => j.v3 ?? j.valor), mx = porPais.length ? porPais[0][1].v : 1;
+    const tv = d3.sum(filtrados, (j) => j.valor), t3 = d3.sum(filtrados, (j) => j.v1 ?? j.valor), mx = porPais.length ? porPais[0][1].v : 1;
     $("#lateral").innerHTML = `<h1>Mercado mundial</h1><p class="nota">Valor de mercado de los jugadores que pasan los filtros, por país de su liga. Toca un país en el mapa o en la lista.</p>
       <div class="kpis"><div class="kpi"><b>${mil(filtrados.length)}</b><span>jugadores</span></div><div class="kpi"><b>${eur(tv)}</b><span>valor actual</span></div>
-      <div class="kpi"><b class="${tono(t3 / tv - 1)}">${pct(t3 / tv - 1)}</b><span>mediana a 3 años</span></div></div>
+      <div class="kpi"><b class="${tono(t3 / tv - 1)}">${pct(t3 / tv - 1)}</b><span>esperado a 1 año</span></div></div>
       <h3>Países (${porPais.length})</h3>${porPais.map(([p, s]) => `<a class="fila" href="#/mapa/${encodeURIComponent(enMapa(p))}">
         <span class="n">${esc(es(p))}</span><span class="s">${mil(s.n)} jugadores</span>
-        <span class="v">${eur(s.v)}<small class="${tono(s.v3 / s.v - 1)}">${pct(s.v3 / s.v - 1)} 3a</small></span><i class="barrita" style="width:${Math.max(2, 100 * s.v / mx)}%"></i></a>`).join("")}`;
+        <span class="v">${eur(s.v)}<small class="${tono(s.v3 / s.v - 1)}">${pct(s.v3 / s.v - 1)} 1a</small></span><i class="barrita" style="width:${Math.max(2, 100 * s.v / mx)}%"></i></a>`).join("")}`;
   }
   function lateralPais() {
     const paises = paisesLiga.filter((p) => enMapa(p) === ruta.arg);
@@ -310,31 +318,31 @@
       <div class="kpis"><div class="kpi"><b>${mil(js.length)}</b><span>jugadores</span></div><div class="kpi"><b>${eur(d3.sum(js, (j) => j.valor))}</b><span>valor actual</span></div></div>
       <p><a class="chip" href="#/explorar" data-pais="${esc(paises[0] || "")}">Ver todos en el explorador →</a></p>`
       + (ligas.map((l) => {
-        const cl = d3.rollups(l.x, (x) => ({ n: x.length, v: d3.sum(x, (j) => j.valor), v3: d3.sum(x, (j) => j.v3 ?? j.valor) }), (j) => j.club).sort((a, b) => b[1].v - a[1].v);
+        const cl = d3.rollups(l.x, (x) => ({ n: x.length, v: d3.sum(x, (j) => j.valor), v3: d3.sum(x, (j) => j.v1 ?? j.valor) }), (j) => j.club).sort((a, b) => b[1].v - a[1].v);
         return `<h3>${esc(l.c.liga)}${paises.length > 1 ? " · " + esc(es(l.c.pais)) : ""} · ${NIVEL[Math.min(l.c.nivel, 9) > 5 && l.c.nivel < 9 ? 5 : l.c.nivel]} · ${eq(cl.length)}</h3>`
           + (l.c.nivel === 9 ? `<p class="nota">Clubes cuya liga no viene en los datos; el país se infirió por la nacionalidad dominante de la plantilla.</p>` : "")
           + cl.slice(0, l.c.nivel === 9 ? 15 : 40).map(([id, s]) => `<a class="fila" href="#/club/${id}"><span class="n">${esc(club.get(id).nombre)}</span>
-            <span class="s">${s.n} jugadores</span><span class="v">${eur(s.v)}<small class="${tono(s.v3 / s.v - 1)}">${pct(s.v3 / s.v - 1)} 3a</small></span></a>`).join("");
+            <span class="s">${s.n} jugadores</span><span class="v">${eur(s.v)}<small class="${tono(s.v3 / s.v - 1)}">${pct(s.v3 / s.v - 1)} 1a</small></span></a>`).join("");
       }).join("") || `<p class="nota">Ningún jugador de este país pasa los filtros.</p>`);
     if (innerWidth <= 900) $("#lateral").scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   // ================================================================ vista: radar
   const TABLEROS = [
-    { id: "apuestas", t: "Apuestas del modelo", d: `Hasta 23 años, €1–25M, en liga con datos completos: los de mayor alza esperada. En las pruebas retrospectivas, las 50 apuestas de cada año multiplicaron su valor por ${mediaDe(RT.picks, "sel_mult").toFixed(1)} en tres años (mediana), contra ${mediaDe(RT.picks, "pob_mult").toFixed(1)} del grupo.`,
-      f: (j) => j.edad <= 23 && j.valor >= 1e6 && j.valor <= 25e6 && j.cubierta && j.r3 != null, k: (j) => -j.r3, r: (j) => `${eur(j.valor)} → ${eur(j.v3)}<small class="sube">${pct(j.r3)} · techo ${eur(j.techo)}</small>`, o: "r3", fl: { emax: 23, vmin: 1, vmax: 25, nivel: 1 } },
-    { id: "alertas", t: "Alertas de devaluación", d: `27 años o más, desde €5M, en liga con datos completos: los de mayor caída esperada. En las pruebas, ${Math.round(100 * mediaDe(RT.picks, "al_cae"))}% de las 50 alertas de cada año perdió al menos 40% en tres años, contra ${Math.round(100 * mediaDe(RT.picks, "viej_cae"))}% del grupo.`,
-      f: (j) => j.edad >= 27 && j.valor >= 5e6 && j.cubierta && j.r3 != null, k: (j) => j.r3, r: (j) => `${eur(j.valor)} → ${eur(j.v3)}<small class="baja">${pct(j.r3)} · ${eur(j.d3)}</small>`, o: "r3", asc: true, fl: { emin: 27, vmin: 5, nivel: 1 } },
+    { id: "apuestas", t: "Apuestas del modelo", d: `Hasta 23 años, €1–25M, en liga con datos completos, ordenados por su ranking de revalorización a tres años. En las pruebas retrospectivas, las 50 apuestas de cada año multiplicaron su valor por ${mediaDe(RT.picks, "sel_mult").toFixed(1)} en tres años (mediana), contra ${mediaDe(RT.picks, "pob_mult").toFixed(1)} del grupo.`,
+      f: (j) => j.edad <= 23 && j.valor >= 1e6 && j.valor <= 25e6 && j.cubierta && j.r3 != null, k: (j) => -j.r3, r: (j) => `${eur(j.valor)}<small class="sube">${topTxt(j)} · a 3 años ${eur(j.lo3)}–${eur(j.hi3)}</small>`, o: "rk", fl: { emax: 23, vmin: 1, vmax: 25, nivel: 1 } },
+    { id: "alertas", t: "Alertas de devaluación", d: `27 años o más, desde €5M, en liga con datos completos: los peor colocados en el ranking a tres años. En las pruebas, ${Math.round(100 * mediaDe(RT.picks, "al_cae"))}% de las 50 alertas de cada año perdió al menos 40% en tres años, contra ${Math.round(100 * mediaDe(RT.picks, "viej_cae"))}% del grupo.`,
+      f: (j) => j.edad >= 27 && j.valor >= 5e6 && j.cubierta && j.r3 != null, k: (j) => j.r3, r: (j) => `${eur(j.valor)}<small class="baja">a 1 año ${eur(j.v1)} (${pct(j.r1)}) · a 3 años ${eur(j.lo3)}–${eur(j.hi3)}</small>`, o: "rk", asc: true, fl: { emin: 27, vmin: 5, nivel: 1 } },
     { id: "prima", t: "Se pagan por encima de su valor", d: "Desde €2M en liga con datos completos: mayor diferencia entre el precio de traspaso estimado y el valor de Transfermarkt.",
       f: (j) => j.valor >= 2e6 && j.cubierta, k: (j) => -j.prima, r: (j) => `${eur(j.valor)} TM → ${eur(j.precio)}<small class="sube">${pct(j.prima)} · hasta ${eur(j.pHi95)}</small>`, o: "precio", fl: { vmin: 2, nivel: 1 } },
-    { id: "alza", t: "Mayor revalorización esperada", d: "Ganancia mediana esperada a 3 años.", f: (j) => j.d3 > 0, k: (j) => -j.d3, r: (j) => `${eur(j.valor)} → ${eur(j.v3)}<small class="sube">${eur(j.d3)} · ${pct(j.r3)}</small>`, o: "d3" },
-    { id: "promesas", t: "Promesas sub-21 con mayor techo", d: "Valor máximo de carrera esperado (mediana) y escenario optimista.", f: (j) => j.edad <= 21, k: (j) => -j.pico, r: (j) => `${eur(j.valor)} → ${eur(j.pico)}<small>techo ${eur(j.techo)}</small>`, o: "pico", fl: { emax: 21 } },
-    { id: "gangas", t: "Fuera de primera división, al alza", d: "Divisiones inferiores con mayor crecimiento porcentual esperado (valor ≥ €300k).", f: (j) => j.nivel >= 2 && j.nivel <= 8 && j.valor >= 3e5 && j.r3 > 0, k: (j) => -j.r3, r: (j) => `${eur(j.valor)} → ${eur(j.v3)}<small class="sube">${pct(j.r3)} · ${esc(j.liga)}</small>`, o: "r3" },
-    { id: "baja", t: "Mayor devaluación esperada", d: "Pérdida mediana a 3 años: activos que conviene vender antes.", f: (j) => j.d3 < 0, k: (j) => j.d3, r: (j) => `${eur(j.valor)} → ${eur(j.v3)}<small class="baja">${eur(j.d3)} · ${pct(j.r3)}</small>`, o: "d3", asc: true },
+    { id: "alza", t: "Mayor revalorización a un año", d: "Ganancia esperada en 12 meses, con fiabilidad media o mejor.", f: (j) => j.d1 > 0 && j.fiab <= 3, k: (j) => -j.d1, r: (j) => `${eur(j.valor)} → ${eur(j.v1)}<small class="sube">${eur(j.d1)} · ${pct(j.r1)} · fiabilidad ${FIAB[j.fiab - 1].toLowerCase()}</small>`, o: "d1" },
+    { id: "promesas", t: "Promesas sub-21 mejor colocadas", d: "Los de mejor ranking de revalorización a tres años y su escenario optimista.", f: (j) => j.edad <= 21 && j.valor >= 3e5 && j.r3 != null, k: (j) => -j.r3, r: (j) => `${eur(j.valor)}<small class="sube">${topTxt(j)} · escenario optimista ${eur(j.techo)}</small>`, o: "rk", fl: { emax: 21 } },
+    { id: "gangas", t: "Fuera de primera división, al alza", d: "Divisiones inferiores mejor colocadas en el ranking a tres años (valor ≥ €300k).", f: (j) => j.nivel >= 2 && j.nivel <= 8 && j.valor >= 3e5 && j.r3 > 0, k: (j) => -j.r3, r: (j) => `${eur(j.valor)}<small class="sube">${topTxt(j)} · ${esc(j.liga)}</small>`, o: "rk" },
+    { id: "baja", t: "Mayor devaluación a un año", d: "Pérdida esperada en 12 meses, con fiabilidad media o mejor: activos que conviene vender antes.", f: (j) => j.d1 < 0 && j.fiab <= 3, k: (j) => j.d1, r: (j) => `${eur(j.valor)} → ${eur(j.v1)}<small class="baja">${eur(j.d1)} · ${pct(j.r1)}</small>`, o: "d1", asc: true },
     { id: "contratos", t: "Contratos que vencen en 12 meses", d: "Los más valiosos que pueden salir libres o negociar ya.", f: (j) => j.meses != null && j.meses <= 12 && j.meses >= 0 && j.nivel > 0, k: (j) => -j.valor, r: (j) => `${eur(j.valor)}<small>vence ${fechaYM(+j.contrato.replace("-", ""))}</small>`, o: "valor", fl: { contrato: 12 } },
     { id: "libres", t: "Agentes libres más valiosos", d: "Sin club en la última actualización de la fuente.", f: (j) => j.nivel === 0, k: (j) => -j.valor, r: (j) => `${eur(j.valor)}<small>máx. histórico ${eur(j.maxHist)}</small>`, o: "valor", fl: { nivel: 0 } },
-    { id: "veteranos", t: "Veteranos que más valor conservan", d: "33 años o más: valor mediano esperado dentro de 3 años.", f: (j) => j.edad >= 33 && j.v3 != null, k: (j) => -j.v3, r: (j) => `${eur(j.valor)} → ${eur(j.v3)}<small class="${tono(j.r3)}">${pct(j.r3)}</small>`, o: "v3", fl: { emin: 33 } },
-    { id: "rebote", t: "Lejos de su máximo y repuntando", d: "Valen menos de la mitad de su máximo histórico, pero el modelo espera subida.", f: (j) => j.valor < j.maxHist * 0.5 && j.r3 > 0.1 && j.valor >= 5e5, k: (j) => -j.d3, r: (j) => `${eur(j.valor)} → ${eur(j.v3)}<small>máx. ${eur(j.maxHist)}</small>`, o: "d3" },
+    { id: "veteranos", t: "Veteranos que más valor conservan", d: "33 años o más: valor esperado dentro de un año.", f: (j) => j.edad >= 33 && j.v1 != null, k: (j) => -j.v1, r: (j) => `${eur(j.valor)} → ${eur(j.v1)}<small class="${tono(j.r1)}">${pct(j.r1)}</small>`, o: "v1", fl: { emin: 33 } },
+    { id: "rebote", t: "Lejos de su máximo y repuntando", d: "Valen menos de la mitad de su máximo histórico, pero el modelo espera subida en un año.", f: (j) => j.valor < j.maxHist * 0.5 && j.r1 > 0.05 && j.valor >= 5e5, k: (j) => -j.d1, r: (j) => `${eur(j.valor)} → ${eur(j.v1)}<small>máx. ${eur(j.maxHist)}</small>`, o: "d1" },
   ];
   function vistaRadar() {
     $("#vista").innerHTML = `<div class="pagina"><div class="cabecera"><div><h1>Radar</h1><p class="tenue">Once lecturas del mercado sobre los ${mil(filtrados.length)} jugadores que pasan los filtros. Cámbialos arriba para acotar por liga, posición o edad.</p></div></div>
@@ -348,14 +356,14 @@
   // ================================================================ vista: explorador
   function vistaExplorar() {
     $("#vista").innerHTML = `<div class="pagina"><div class="cabecera"><div><h1>Explorador</h1><p class="tenue">Ordena por cualquier columna. Las proyecciones son medianas en euros corrientes.</p></div></div>
-      ${tabla("explorar", filtrados, ["nombre", "pos", "edad", "liga", "valor", "precio", "v1", "v3", "r3", "d3", "v5", "pico", "techo", "fiab", "perfil", "contrato", "min"])}</div>`;
+      ${tabla("explorar", filtrados, ["nombre", "pos", "edad", "liga", "valor", "precio", "v1", "r1", "rango1", "fiab", "rango3", "rk", "perfil", "contrato", "min"])}</div>`;
   }
 
   // ================================================================ vista: club
   function vistaClub() {
     const c = club.get(+ruta.arg);
     if (!c) return ($("#vista").innerHTML = `<div class="pagina"><p>Club no encontrado.</p></div>`);
-    const js = jugadores.filter((j) => j.club === c.id), v = d3.sum(js, (j) => j.valor), v3 = d3.sum(js, (j) => j.v3 ?? j.valor);
+    const js = jugadores.filter((j) => j.club === c.id), v = d3.sum(js, (j) => j.valor), v3 = d3.sum(js, (j) => j.v1 ?? j.valor);
     const vence = js.filter((j) => j.meses != null && j.meses <= 12 && j.meses >= 0);
     const edadPond = d3.sum(js, (j) => j.edad * j.valor) / (v || 1);
     $("#vista").innerHTML = `<div class="pagina">
@@ -363,15 +371,15 @@
       <div class="cabecera"><div><h1>${esc(c.nombre)}</h1><p class="tenue">${esc(c.liga)} · ${NIVEL[c.nivel > 5 && c.nivel < 9 ? 5 : c.nivel]}${c.estadio ? " · " + esc(c.estadio) : ""}${c.inf ? " · país inferido" : ""}</p></div></div>
       <div class="kpis">
         <div class="kpi"><b>${eur(v)}</b><span>valor de la plantilla</span></div>
-        <div class="kpi"><b class="${tono(v3 / v - 1)}">${eur(v3)}</b><span>mediana a 3 años (${pct(v3 / v - 1)}), sin altas ni bajas</span></div>
+        <div class="kpi"><b class="${tono(v3 / v - 1)}">${eur(v3)}</b><span>valor esperado a 1 año (${pct(v3 / v - 1)}), sin altas ni bajas · error típico de plantilla ${Math.round(100 * meta.experimentos.plantillas.filas[0].error)}%</span></div>
         <div class="kpi"><b>${js.length}</b><span>jugadores · edad media ${d3.mean(js, (j) => j.edad)?.toFixed(1) ?? "—"}</span></div>
         <div class="kpi"><b>${edadPond.toFixed(1)}</b><span>edad ponderada por valor</span></div>
         <div class="kpi"><b>${eur(d3.sum(vence, (j) => j.valor))}</b><span>valor con contrato que vence en 12 meses (${vence.length})</span></div>
-        <div class="kpi"><b class="baja">${eur(d3.sum(js, (j) => Math.min(0, j.d3 ?? 0)))}</b><span>devaluación esperada a 3 años de quienes bajan</span></div>
+        <div class="kpi"><b class="baja">${eur(d3.sum(js, (j) => Math.min(0, j.d1 ?? 0)))}</b><span>devaluación esperada a 1 año de quienes bajan</span></div>
         <div class="kpi"><b>${eur(d3.sum(js, (j) => j.precio))}</b><span>precio de venta estimado de la plantilla (${pct(d3.sum(js, (j) => j.precio) / v - 1)} vs TM)</span></div>
       </div>
-      <div class="tarjeta"><h2>Edad y valor de la plantilla</h2><p class="nota">Cada punto es un jugador; el color es la señal a 3 años. Arriba a la izquierda están los activos por revalorizar; abajo a la derecha, los que se deprecian.</p><svg class="grafica" id="dispersion"></svg></div>
-      <h3>Plantilla</h3>${tabla("club" + c.id, js, ["nombre", "pos", "edad", "valor", "v1", "v3", "r3", "d3", "pico", "perfil", "contrato", "min"], "valor", 60)}</div>`;
+      <div class="tarjeta"><h2>Edad y valor de la plantilla</h2><p class="nota">Cada punto es un jugador; el color es la señal a 1 año. Arriba a la izquierda están los activos por revalorizar; abajo a la derecha, los que se deprecian.</p><svg class="grafica" id="dispersion"></svg></div>
+      <h3>Plantilla</h3>${tabla("club" + c.id, js, ["nombre", "pos", "edad", "valor", "precio", "v1", "r1", "fiab", "rk", "perfil", "contrato", "min"], "valor", 60)}</div>`;
     const el = d3.select("#dispersion"), W = el.node().clientWidth, H = 280, m = { t: 10, r: 14, b: 26, l: 50 };
     el.attr("viewBox", `0 0 ${W} ${H}`).attr("height", H);
     if (!js.length) return;
@@ -383,7 +391,7 @@
     const col = ["#3ddc97", "#8b9bbb", "#f0707d"];
     el.selectAll("circle").data(js).join("circle").attr("cx", (j) => x(j.edad) + ((j.id % 7) - 3) * 1.6).attr("cy", (j) => y(j.valor)).attr("r", 5.5)
       .attr("fill", (j) => col[j.senal]).attr("fill-opacity", .8).attr("stroke", "#0f1626").style("cursor", "pointer")
-      .on("click", (e, j) => abrirJ(j.id)).append("title").text((j) => `${j.nombre} · ${j.edad} años · ${eur(j.valor)} → ${eur(j.v3)} a 3 años`);
+      .on("click", (e, j) => abrirJ(j.id)).append("title").text((j) => `${j.nombre} · ${j.edad} años · ${eur(j.valor)} → ${eur(j.v1)} a 1 año`);
   }
 
   // ================================================================ vista: mi lista
@@ -394,23 +402,23 @@
     comparar = new Set([...comparar].filter((id) => lista.has(id)));
     if (!comparar.size) js.slice(0, 4).forEach((j) => comparar.add(j.id));
     $("#vista").innerHTML = `<div class="pagina"><div class="cabecera"><div><h1>Mi lista</h1><p class="tenue">Jugadores que marcaste con ★. Se guarda sólo en este navegador.</p></div></div>
-      ${js.length ? `<div class="tarjeta"><h2>Comparar trayectorias</h2><p class="nota">Mediana proyectada a 8 años. Elige hasta 6.</p>
+      ${js.length ? `<div class="tarjeta"><h2>Comparar a un año</h2><p class="nota">Punto blanco = valor hoy; punto de color = valor esperado a un año; barra = rango con 80% de confianza. Elige hasta 6.</p>
         <div class="chips">${js.map((j) => `<span class="chip ${comparar.has(j.id) ? "on" : ""}" data-comparar="${j.id}">${esc(j.nombre)}</span>`).join("")}</div>
         <svg class="grafica" id="comparacion"></svg></div>
-        <h3>Seguimiento</h3>${tabla("lista", js, ["nombre", "pos", "edad", "liga", "valor", "precio", "v1", "v3", "r3", "v5", "pico", "techo", "perfil", "contrato"], "valor")}`
+        <h3>Seguimiento</h3>${tabla("lista", js, ["nombre", "pos", "edad", "liga", "valor", "precio", "v1", "r1", "rango1", "fiab", "rango3", "rk", "contrato"], "valor")}`
         : `<div class="tarjeta"><p>Tu lista está vacía. Marca jugadores con ★ desde el explorador, el radar o su ficha.</p></div>`}</div>`;
     if (!js.length) return;
     const sel = js.filter((j) => comparar.has(j.id)).slice(0, 6);
-    const el = d3.select("#comparacion"), W = el.node().clientWidth, H = 280, m = { t: 10, r: 110, b: 26, l: 50 };
+    const el = d3.select("#comparacion"), W = el.node().clientWidth, m = { t: 8, r: 16, b: 26, l: 130 }, H = m.t + m.b + 34 * sel.length;
     el.attr("viewBox", `0 0 ${W} ${H}`).attr("height", H);
-    const series = sel.map((j) => ({ j, pts: [[0, j.valor]].concat(d3.range(1, 9).map((h) => [h, med(j, h)]).filter((p) => p[1] != null)) }));
-    const x = d3.scaleLinear([0, 8], [m.l, W - m.r]), y = d3.scaleLinear([0, (d3.max(series, (s) => d3.max(s.pts, (p) => p[1])) || 1) * 1.08], [H - m.b, m.t]);
-    el.append("g").attr("class", "eje").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(8).tickFormat((d) => (d ? "+" + d + " a" : "hoy")));
-    el.append("g").attr("class", "eje").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(eur));
-    series.forEach((s, i) => {
-      el.append("path").attr("fill", "none").attr("stroke", PALETA[i]).attr("stroke-width", 2).attr("d", d3.line().x((p) => x(p[0])).y((p) => y(p[1]))(s.pts));
-      const u = s.pts[s.pts.length - 1];
-      el.append("text").attr("x", x(u[0]) + 6).attr("y", y(u[1]) + 3).attr("fill", PALETA[i]).attr("font-size", 11).text(s.j.nombre.split(" ").slice(-1)[0]);
+    const x = d3.scaleLinear([0, (d3.max(sel, (j) => Math.max(j.hi1 ?? 0, j.valor)) || 1) * 1.05], [m.l, W - m.r]);
+    el.append("g").attr("class", "eje").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6).tickFormat(eur));
+    sel.forEach((j, i) => {
+      const y = m.t + 17 + 34 * i;
+      el.append("text").attr("x", m.l - 8).attr("y", y + 4).attr("text-anchor", "end").attr("fill", "currentColor").attr("font-size", 12).text(j.nombre.length > 18 ? j.nombre.slice(0, 17) + "…" : j.nombre);
+      if (j.lo1 != null) el.append("line").attr("x1", x(j.lo1)).attr("x2", x(j.hi1)).attr("y1", y).attr("y2", y).attr("stroke", PALETA[i]).attr("stroke-width", 5).attr("stroke-opacity", .35).attr("stroke-linecap", "round");
+      if (j.v1 != null) el.append("circle").attr("cx", x(j.v1)).attr("cy", y).attr("r", 6).attr("fill", PALETA[i]);
+      el.append("circle").attr("cx", x(j.valor)).attr("cy", y).attr("r", 4).attr("fill", "#fff").attr("stroke", "#0f1626");
     });
   }
 
@@ -431,6 +439,13 @@
       <div class="tarjeta"><p><b>Confianza</b> es cuántas veces el valor real cae dentro del rango que da el modelo. Aquí es 95%, y está comprobado contra diez años de historia: no es una promesa, es una medición.</p>
         <p><b>Precisión</b> es qué tan angosto es ese rango. «Error típico de ${p100(ag(3, "liga").modelo)} a tres años» no significa acertar ${Math.round(10 - 10 * ag(3, "liga").modelo)} de cada 10: significa que la cifra central se desvía típicamente esa proporción del valor real (una proyección de €10M suele terminar entre €${(10 / (1 + ag(3, "liga").modelo)).toFixed(0)}M y €${(10 * (1 + ag(3, "liga").modelo)).toFixed(1)}M). El rango de 95% es mucho más ancho, porque incluye también los casos raros.</p>
         <p>Subir la confianza es cuestión de ensanchar el rango. Estrecharlo sin perder confianza sólo se logra con mejores datos.</p></div>
+
+      <h3>Qué muestra el producto y por qué</h3>
+      <div class="tarjeta"><ul>
+        <li><b>A un año: una cifra</b>, con su rango y su nivel de fiabilidad. Es el plazo con precisión comprobada.</li>
+        <li><b>A dos años o más: sólo el rango y el lugar en el ranking.</b> El modelo ordena bien a los jugadores a tres años, pero no acierta su valor exacto; dar un número sería prometer lo que no se puede cumplir.</li>
+        <li><b>Precio de traspaso estimado hoy</b>, distinto del valor de Transfermarkt.</li>
+        <li><b>Plantillas a un año</b> y <b>listas de apuestas y alertas</b>, cada una con su resultado en las pruebas.</li></ul></div>
 
       <h3>La respuesta corta</h3>
       <div class="tarjeta"><p><b>Nadie puede proyectar el valor de un futbolista «al centavo», y este modelo tampoco.</b> A tres años, la proyección central se desvía típicamente ${p100(ag(3, "liga").modelo)} del valor real (contra ${p100(ag(3, "liga").ingenuo)} de suponer que el valor no cambia). En 2018 Haaland valía €300 mil y ningún dato disponible ese día apuntaba a €200 millones.</p>
@@ -533,9 +548,10 @@
     const c = j.c, Q = d.q || [], Sv = d.s || [];
     const proy = (h, k = 2) => (Q[h - 1] ? j.valor * Q[h - 1][k] : null);     // k: 0-4 = 95% bajo, 80% bajo, mediana, 80% alto, 95% alto
     const viejo = j.fecha < corteYM - 100;
-    const horizontes = [1, 2, 3, 5, 8, 10, 15].filter((h) => h <= Q.length);
-    const fila = (h) => `<tr><td class="izq">${h} año${h > 1 ? "s" : ""} · ${j.edad + h} de edad</td><td><b>${eur(proy(h))}</b></td>
-      <td class="${tono(proy(h) / j.valor - 1)}">${pct(proy(h) / j.valor - 1)}</td><td>${eur(proy(h, 0))} – ${eur(proy(h, 4))}</td><td>${eur(proy(h, 1))} – ${eur(proy(h, 3))}</td>
+    const horizontes = [1, 2, 3, 5].filter((h) => h <= Q.length);
+    const fila = (h) => `<tr><td class="izq">${h} año${h > 1 ? "s" : ""} · ${j.edad + h} de edad</td>
+      <td>${h === 1 ? `<b>${eur(proy(1))}</b> <span class="${tono(j.r1)}">${pct(j.r1)}</span>` : '<span class="tenue">sólo rango</span>'}</td>
+      <td>${eur(proy(h, 1))} – ${eur(proy(h, 3))}</td><td>${eur(proy(h, 0))} – ${eur(proy(h, 4))}</td>
       <td>${Sv[h - 1] == null ? "—" : Math.round(Sv[h - 1] * 100) + "%"}</td></tr>`;
     // contribución de cada grupo de factores a la mediana a 3 años (descomposición exacta del modelo)
     const hf = 3, F_ = d.f || [];
@@ -550,9 +566,9 @@
       </div><div class="acciones">${estrella(j)}<button class="cerrar" data-cerrar aria-label="Cerrar">×</button></div></div>
       <div class="kpis">
         <div class="kpi"><b>${eur(j.valor)}</b><span>valor actual · ${fechaYM(j.fecha)}</span></div>
-        <div class="kpi"><b class="${tono(j.r3)}">${eur(j.v3)}</b><span>mediana a ${j.h3} año${j.h3 > 1 ? "s" : ""} (${pct(j.r3)})</span></div>
-        <div class="kpi"><b>${eur(j.pico)}</b><span>valor máximo esperado${j.edadPico ? " · hacia los " + j.edadPico : " · ya alcanzado"}</span></div>
-        <div class="kpi"><b>${eur(j.techo)}</b><span>techo optimista (1 de cada 10)</span></div>
+        <div class="kpi"><b class="${tono(j.r1)}">${eur(j.v1)}</b><span>valor esperado a 1 año (${pct(j.r1)})${j.lo1 != null ? ` · entre ${eur(j.lo1)} y ${eur(j.hi1)}` : ""}</span></div>
+        <div class="kpi"><b class="${j.top <= 20 ? "sube" : j.top > 80 ? "baja" : ""}">${topTxt(j)}</b><span>ranking de revalorización a 3 años entre jugadores de ${GRUPO[j.grupo]}</span></div>
+        <div class="kpi"><b>${eur(j.techo)}</b><span>escenario optimista a 8 años (1 de cada 10)</span></div>
       </div>
       <div class="precio"><div><span class="rot">Precio de traspaso estimado hoy</span><b>${eur(j.precio)}</b>
           <span class="${tono(j.prima)}">${pct(j.prima)} respecto a su valor de Transfermarkt</span></div>
@@ -565,12 +581,12 @@
       ${j.edad >= 38 ? `<div class="aviso">A esta edad hay muy pocos casos históricos; se muestra la devaluación típica de quienes siguieron activos.</div>` : ""}
       <h3>Historia y proyección</h3>
       <svg class="grafica" id="g-jugador"></svg>
-      ${horizontes.length ? `<div class="tabla-caja"><table class="plana"><thead><tr><th class="izq">Horizonte</th><th>Mediana</th><th>Cambio</th><th>Rango con 95% de confianza</th><th>Rango con 80%</th><th>Sigue valuado</th></tr></thead><tbody>${horizontes.map(fila).join("")}</tbody></table></div>
-        <p class="nota">El rango de 95% contiene el valor real 95 de cada 100 veces en las pruebas contra el pasado; el de 80%, 8 de cada 10. En la gráfica, la franja clara es el 95% y la oscura el 80%. «Sigue valuado» = probabilidad de seguir con valor publicado; los importes son para ese caso.</p>` : `<p class="nota">Sin proyección disponible.</p>`}
+      ${horizontes.length ? `<div class="tabla-caja"><table class="plana"><thead><tr><th class="izq">Horizonte</th><th>Valor esperado</th><th>Rango con 80% de confianza</th><th>Rango con 95%</th><th>Sigue valuado</th></tr></thead><tbody>${horizontes.map(fila).join("")}</tbody></table></div>
+        <p class="nota">Sólo a un año se da una cifra: es el plazo en que el modelo tiene precisión comprobada. A dos años o más se muestra el rango, no un número, porque el número daría una falsa certeza. El rango de 95% contuvo el valor real 95 de cada 100 veces en las pruebas; el de 80%, 8 de cada 10. En la gráfica, la franja clara es el 95% y la oscura el 80%. «Sigue valuado» = probabilidad de seguir con valor publicado; los importes son para ese caso.</p>` : `<p class="nota">Sin proyección disponible.</p>`}
       ${!j.cubierta ? `<div class="aviso">Juega fuera de las ligas con datos completos: el modelo no ve su club, sus minutos ni sus goles, sólo su edad, posición, lesiones y la trayectoria de su valor. La proyección es menos fina.</div>` : ""}
-      ${contrib.length ? `<h3>Por qué esta proyección (a ${hf} año${hf > 1 ? "s" : ""})</h3>${contrib.map(([t, x]) => `<div class="factor"><span>${t}</span>
+      ${contrib.length ? `<h3>Qué empuja su ranking a 3 años</h3>${contrib.map(([t, x]) => `<div class="factor"><span>${t}</span>
         <span class="pista"><i style="${x >= 0 ? "left:50%" : "right:50%"};width:${Math.min(50, 50 * Math.abs(x) / mxc)}%;background:${x >= 0 ? "var(--acento)" : "var(--malo)"}"></i></span><b class="${tono(Math.exp(x) - 1)}">${pct(Math.exp(x) - 1)}</b></div>`).join("")}
-        <p class="nota">Los efectos se multiplican y juntos dan la mediana a 3 años. Es la descomposición exacta de lo que calculó el modelo para este jugador, no una explicación causal.</p>` : ""}
+        <p class="nota">Los efectos se multiplican y juntos dan el puntaje con el que se le ordena frente a los demás. Es la descomposición exacta de lo que calculó el modelo para este jugador, no una explicación causal.</p>` : ""}
       ${pr ? `<h3>Precedentes: ${pr.n} jugadores parecidos a su edad</h3>
         <p>${pr.sube == null ? "" : `De los que siguieron valuados tres años después, <b>${Math.round(pr.sube * 100)}% valía más</b>; el caso mediano multiplicó su valor por <b>${pr.med}</b>. `}${Math.round((1 - pr.sigue) * 100)}% dejó de estar valuado en ese plazo.</p>
         <div class="tabla-caja"><table class="plana"><thead><tr><th class="izq">Jugador (año)</th><th>Valía entonces</th><th>3 años después</th><th>Máximo posterior</th></tr></thead>
@@ -599,7 +615,7 @@
     const el = d3.select("#g-jugador"), W = el.node().clientWidth, H = 250, m = { t: 12, r: 12, b: 24, l: 50 };
     el.attr("viewBox", `0 0 ${W} ${H}`).attr("height", H);
     const hist = d.h[0].map((ym, i) => [anioDec(ym), d.h[1][i] * 1e3]);
-    const Q = d.q || [], t0 = anioDec(j.fecha), n = Math.min(12, Q.length);
+    const Q = d.q || [], t0 = anioDec(j.fecha), n = Math.min(5, Q.length);
     const fut = [{ t: t0, q: [j.valor, j.valor, j.valor, j.valor, j.valor] }].concat(d3.range(1, n + 1).map((h) => ({ t: t0 + h, q: Q[h - 1].map((x) => j.valor * x) })));
     const x = d3.scaleLinear([hist.length ? Math.min(hist[0][0], t0 - 1) : t0 - 1, t0 + Math.max(n, 1)], [m.l, W - m.r]);
     const y = d3.scaleLinear([0, Math.max(d3.max(hist, (p) => p[1]) || 0, d3.max(fut, (p) => p.q[3]) * 1.35 || 0, j.valor) * 1.06], [H - m.b, m.t]);
@@ -608,7 +624,8 @@
     const tope = y.domain()[1];                               // el 95% alto puede salirse de escala: se recorta a la vista
     el.append("path").attr("class", "banda b95").attr("d", d3.area().x((p) => x(p.t)).y0((p) => y(p.q[0])).y1((p) => y(Math.min(p.q[4], tope)))(fut));
     el.append("path").attr("class", "banda").attr("d", d3.area().x((p) => x(p.t)).y0((p) => y(p.q[1])).y1((p) => y(p.q[3]))(fut));
-    el.append("path").attr("class", "mediana").attr("d", d3.line().x((p) => x(p.t)).y((p) => y(p.q[2]))(fut));
+    el.append("path").attr("class", "mediana").attr("d", d3.line().x((p) => x(p.t)).y((p) => y(p.q[2]))(fut.slice(0, 2)));   // cifra central sólo a un año
+    if (fut[1]) el.append("circle").attr("cx", x(fut[1].t)).attr("cy", y(fut[1].q[2])).attr("r", 3.5).attr("fill", "var(--acento)");
     el.append("path").attr("class", "historia").attr("d", d3.line().x((p) => x(p[0])).y((p) => y(p[1]))(hist));
     el.append("line").attr("class", "hoy").attr("x1", x(t0)).attr("x2", x(t0)).attr("y1", m.t).attr("y2", H - m.b);
     el.append("circle").attr("cx", x(t0)).attr("cy", y(j.valor)).attr("r", 4).attr("fill", "#fff");
@@ -627,7 +644,7 @@
     const pg = t.closest("[data-pag]"); if (pg) { const caja = pg.closest("[data-tabla]"); tablas[caja.dataset.tabla].pag += +pg.dataset.pag; caja.innerHTML = cuerpoTabla(caja.dataset.tabla); return; }
     const cm = t.closest("[data-comparar]"); if (cm) { const id = +cm.dataset.comparar; comparar.has(id) ? comparar.delete(id) : comparar.size < 6 && comparar.add(id); return vistaLista(); }
     const tb = t.closest("[data-tablero]");
-    if (tb) { const T = TABLEROS.find((x) => x.id === tb.dataset.tablero); if (T.fl) fijarFiltros({ ...F, ...T.fl }); tablas.explorar = { orden: T.o, asc: !!T.asc, pag: 0 }; return; }
+    if (tb) { const T = TABLEROS.find((x) => x.id === tb.dataset.tablero); fijarFiltros({ region: F.region, pais: F.pais, liga: F.liga, pos: F.pos, ...(T.fl || {}) }); tablas.explorar = { orden: T.o, asc: !!T.asc, pag: 0 }; return; }
     const ps = t.closest("[data-pais]"); if (ps) { fijarFiltros({ ...F, pais: ps.dataset.pais, liga: "" }); return; }
     const fj = t.closest("[data-j]"); if (fj) return abrirJ(+fj.dataset.j);
   });

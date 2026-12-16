@@ -412,6 +412,10 @@ def exportar(jug, val, clubes, les, apar, traspasos, panel, act, pr, precios, lo
     ea_ovr, ea_pot, ea_sal, ea_cl, ea_val, ea_con, ea_anio = (act[c].to_numpy(float) for c in ["ea_ovr", "ea_pot", "ea_lsal", "ea_clausula", "ea_lval", "ea_contrato", "anio"])
     cubierta = act.comp_t.notna().to_numpy()
 
+    def rangos(r):
+        i = fila_de[int(r.player_id)]
+        return [int(r.valor * R[i, h - 1, k]) if np.isfinite(R[i, h - 1, k]) else -1 for h in (1, 3, 5) for k in (1, 3)]
+
     def proyeccion(r):
         """Columnas de proyección de la fila: medianas a 1,2,3,5,8 años, supervivencia, pico, techo."""
         i = fila_de[int(r.player_id)]
@@ -442,7 +446,8 @@ def exportar(jug, val, clubes, les, apar, traspasos, panel, act, pr, precios, lo
         r.contrato if isinstance(r.contrato, str) else "", int(r.fecha_valor.strftime("%Y%m")),
         pies.index(r.pie) if r.pie in pies else -1, int(r.altura) if r.altura and r.altura > 100 else 0,
         int(r.les24), 1 if r.cedido_de else 0, *proyeccion(r),
-        *[int(r.valor * x) for x in precios[fila_de[int(r.player_id)]]], int(nivel_fiab[fila_de[int(r.player_id)]]),          # precio estimado: 95% bajo, 80% bajo, mediana, 80% alto, 95% alto
+        *[int(r.valor * x) for x in precios[fila_de[int(r.player_id)]]], int(nivel_fiab[fila_de[int(r.player_id)]]),
+        *rangos(r),                                           # rango de 80% a 1, 3 y 5 años (bajo, alto por horizonte; -1 si no hay)          # precio estimado: 95% bajo, 80% bajo, mediana, 80% alto, 95% alto
     ] for r in j.itertuples()]
 
     cl = clubes[clubes.index.isin(j.club_id)].copy()
