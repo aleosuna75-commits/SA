@@ -1,7 +1,7 @@
 /* Mercado: todo se calcula en el navegador a partir de datos/*.json (ver mercado/pipeline.py) */
 (async function () {
-  const [meta, crudos, clubes, mundo] = await Promise.all(
-    ["datos/meta.json", "datos/jugadores.json", "datos/clubes.json", "lib/countries-50m.json"]
+  const [meta, crudos, clubes, mundo, ESC] = await Promise.all(
+    ["datos/meta.json", "datos/jugadores.json", "datos/clubes.json", "lib/countries-50m.json", "lib/escudos.json"]
       .map((u) => fetch(u).then((r) => r.json())));
 
   // ================================================================ catálogos
@@ -62,6 +62,21 @@
 
   // ================================================================ jugadores (las proyecciones vienen calculadas del pipeline)
   const club = new Map(clubes.map((c) => [c.id, c]));
+  // Escudos: una sola imagen (atlas) con todos; cada escudo es un recorte por posición.
+  function escudo(id, px = 22) {
+    const i = ESC.idx[id];
+    if (i == null) return `<i class="esc vacio" style="width:${px}px;height:${px}px"></i>`;
+    return `<i class="esc" style="width:${px}px;height:${px}px;background-size:${ESC.cols * px}px ${ESC.filas * px}px;background-position:-${(i % ESC.cols) * px}px -${Math.floor(i / ESC.cols) * px}px"></i>`;
+  }
+  // Roles de la alineación (4-3-3) y qué posiciones de la fuente caen en cada uno.
+  const ROLES = { POR: "Portero", LD: "Lateral derecho", DFC: "Defensa central", LI: "Lateral izquierdo", MCD: "Mediocentro defensivo",
+    MC: "Mediocampista", ED: "Extremo derecho", DC: "Delantero centro", EI: "Extremo izquierdo" };
+  const ROL_DE = { Goalkeeper: "POR", "Right-Back": "LD", "Centre-Back": "DFC", Sweeper: "DFC", "Left-Back": "LI", "Defensive Midfield": "MCD",
+    "Central Midfield": "MC", "Attacking Midfield": "MC", "Left Midfield": "MC", "Right Midfield": "MC", "Right Winger": "ED",
+    "Centre-Forward": "DC", "Second Striker": "DC", "Left Winger": "EI" };
+  // [rol, índice dentro del rol, x%, y%] visto desde la portería propia (abajo)
+  const CANCHA = [["POR", 0, 50, 90], ["LI", 0, 14, 70], ["DFC", 0, 37, 75], ["DFC", 1, 63, 75], ["LD", 0, 86, 70], ["MCD", 0, 50, 61],
+    ["MC", 0, 28, 44], ["MC", 1, 72, 44], ["EI", 0, 15, 23], ["DC", 0, 50, 15], ["ED", 0, 85, 23]];
   const HK = [1, 2, 3, 5, 8];                               // horizontes con mediana en la fila; la curva completa va en el detalle
   const nulo = (v) => (v < 0 ? null : v);
   function med(j, h) {                                      // mediana a h años interpolando entre los horizontes de la fila
@@ -89,9 +104,11 @@
     j.etq = ETQ.findIndex((e) => j.pico >= e[1]);
     j.meses = j.contrato ? (+j.contrato.slice(0, 4) - Math.floor(corteYM / 100)) * 12 + (+j.contrato.slice(5, 7) - (corteYM % 100)) : null;
     j.clave = sinAcentos(j.nombre);
+    j.rol = ROL_DE[meta.subposiciones[j.subpos]] || ["POR", "DFC", "MC", "DC"][j.pos];
     return j;
   });
   const porId = new Map(jugadores.map((j) => [j.id, j]));
+  const PLANT = d3.rollup(jugadores, (x) => ({ v: d3.sum(x, (j) => j.valor), max: d3.max(x, (j) => j.valor), med: d3.median(x, (j) => j.valor), n: x.length }), (j) => j.club);
   // Ranking de revalorización a 3 años dentro de su grupo de edad: es para lo que el modelo tiene evidencia a ese plazo.
   const GRUPO = ["hasta 21 años", "22 a 25 años", "26 a 29 años", "30 años o más"];
   d3.group(jugadores.filter((j) => j.r3 != null), (j) => j.grupo).forEach((g) => {
@@ -321,7 +338,7 @@
         const cl = d3.rollups(l.x, (x) => ({ n: x.length, v: d3.sum(x, (j) => j.valor), v3: d3.sum(x, (j) => j.v1 ?? j.valor) }), (j) => j.club).sort((a, b) => b[1].v - a[1].v);
         return `<h3>${esc(l.c.liga)}${paises.length > 1 ? " · " + esc(es(l.c.pais)) : ""} · ${NIVEL[Math.min(l.c.nivel, 9) > 5 && l.c.nivel < 9 ? 5 : l.c.nivel]} · ${eq(cl.length)}</h3>`
           + (l.c.nivel === 9 ? `<p class="nota">Clubes cuya liga no viene en los datos; el país se infirió por la nacionalidad dominante de la plantilla.</p>` : "")
-          + cl.slice(0, l.c.nivel === 9 ? 15 : 40).map(([id, s]) => `<a class="fila" href="#/club/${id}"><span class="n">${esc(club.get(id).nombre)}</span>
+          + cl.slice(0, l.c.nivel === 9 ? 15 : 40).map(([id, s]) => `<a class="fila" href="#/club/${id}"><span class="n">${escudo(id)} ${esc(club.get(id).nombre)}</span>
             <span class="s">${s.n} jugadores</span><span class="v">${eur(s.v)}<small class="${tono(s.v3 / s.v - 1)}">${pct(s.v3 / s.v - 1)} 1a</small></span></a>`).join("");
       }).join("") || `<p class="nota">Ningún jugador de este país pasa los filtros.</p>`);
     if (innerWidth <= 900) $("#lateral").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -368,7 +385,7 @@
     const edadPond = d3.sum(js, (j) => j.edad * j.valor) / (v || 1);
     $("#vista").innerHTML = `<div class="pagina">
       <div class="migas"><a href="#/mapa">Mundo</a>${c.pais ? ` › <a href="#/mapa/${encodeURIComponent(enMapa(c.pais))}">${esc(es(c.pais))}</a>` : ""} › ${esc(c.nombre)}</div>
-      <div class="cabecera"><div><h1>${esc(c.nombre)}</h1><p class="tenue">${esc(c.liga)} · ${NIVEL[c.nivel > 5 && c.nivel < 9 ? 5 : c.nivel]}${c.estadio ? " · " + esc(c.estadio) : ""}${c.inf ? " · país inferido" : ""}</p></div></div>
+      <div class="cabecera"><div><h1 class="con-escudo">${escudo(c.id, 52)} ${esc(c.nombre)}</h1><p class="tenue">${esc(c.liga)} · ${NIVEL[c.nivel > 5 && c.nivel < 9 ? 5 : c.nivel]}${c.estadio ? " · " + esc(c.estadio) : ""}${c.inf ? " · país inferido" : ""}</p></div></div>
       <div class="kpis">
         <div class="kpi"><b>${eur(v)}</b><span>valor de la plantilla</span></div>
         <div class="kpi"><b class="${tono(v3 / v - 1)}">${eur(v3)}</b><span>valor esperado a 1 año (${pct(v3 / v - 1)}), sin altas ni bajas · error típico de plantilla ${Math.round(100 * meta.experimentos.plantillas.filas[0].error)}%</span></div>
@@ -378,8 +395,11 @@
         <div class="kpi"><b class="baja">${eur(d3.sum(js, (j) => Math.min(0, j.d1 ?? 0)))}</b><span>devaluación esperada a 1 año de quienes bajan</span></div>
         <div class="kpi"><b>${eur(d3.sum(js, (j) => j.precio))}</b><span>precio de venta estimado de la plantilla (${pct(d3.sum(js, (j) => j.precio) / v - 1)} vs TM)</span></div>
       </div>
+      ${js.length >= 11 && c.nivel > 0 ? `<h3>Alineación y mercado por posición</h3>
+      <div class="alineacion"><div class="cancha" id="cancha"></div><div class="tarjeta" id="posicion"></div></div>` : ""}
       <div class="tarjeta"><h2>Edad y valor de la plantilla</h2><p class="nota">Cada punto es un jugador; el color es la señal a 1 año. Arriba a la izquierda están los activos por revalorizar; abajo a la derecha, los que se deprecian.</p><svg class="grafica" id="dispersion"></svg></div>
       <h3>Plantilla</h3>${tabla("club" + c.id, js, ["nombre", "pos", "edad", "valor", "precio", "v1", "r1", "fiab", "rk", "perfil", "contrato", "min"], "valor", 60)}</div>`;
+    clubSel = c; pintarCancha();
     const el = d3.select("#dispersion"), W = el.node().clientWidth, H = 280, m = { t: 10, r: 14, b: 26, l: 50 };
     el.attr("viewBox", `0 0 ${W} ${H}`).attr("height", H);
     if (!js.length) return;
@@ -392,6 +412,55 @@
     el.selectAll("circle").data(js).join("circle").attr("cx", (j) => x(j.edad) + ((j.id % 7) - 3) * 1.6).attr("cy", (j) => y(j.valor)).attr("r", 5.5)
       .attr("fill", (j) => col[j.senal]).attr("fill-opacity", .8).attr("stroke", "#0f1626").style("cursor", "pointer")
       .on("click", (e, j) => abrirJ(j.id)).append("title").text((j) => `${j.nombre} · ${j.edad} años · ${eur(j.valor)} → ${eur(j.v1)} a 1 año`);
+  }
+
+  // ================================================================ alineación y fichajes recomendados
+  let rolSel = "DC", clubSel = null;
+  function pintarCancha() {
+    const c = clubSel, caja = $("#cancha");
+    if (!caja) return;
+    const porRol = d3.group(jugadores.filter((j) => j.club === c.id).sort((a, b) => b.valor - a.valor), (j) => j.rol);
+    const apellido = (n) => { const p = n.split(" "); return p.length > 1 ? p.slice(1).join(" ") : n; };
+    caja.innerHTML = `<svg viewBox="0 0 100 133" preserveAspectRatio="none" aria-hidden="true"><rect x="2" y="2" width="96" height="129" rx="1"/><line x1="2" y1="66.5" x2="98" y2="66.5"/>
+        <circle cx="50" cy="66.5" r="12"/><rect x="24" y="2" width="52" height="20"/><rect x="38" y="2" width="24" height="8"/><rect x="24" y="111" width="52" height="20"/><rect x="38" y="123" width="24" height="8"/></svg>
+      <span class="centro">${escudo(c.id, 58)}</span>`
+      + CANCHA.map(([rol, k, x, y]) => { const j = (porRol.get(rol) || [])[k];
+        return `<button class="puesto ${rol === rolSel ? "on" : ""}" data-rol="${rol}" style="left:${x}%;top:${y}%"><i>${rol}</i><b>${j ? esc(apellido(j.nombre)) : "—"}</b><small>${j ? eur(j.valor) : "sin jugador"}</small></button>`; }).join("");
+    pintarPosicion();
+  }
+  function fichajes(c, rol) {
+    const P = PLANT.get(c.id), propios = jugadores.filter((j) => j.club === c.id && j.rol === rol).sort((a, b) => b.valor - a.valor);
+    const titular = propios.length ? propios[0].valor : P.med;
+    const tope = Math.max(1.25 * (c.fmax || 0), 0.6 * P.max, 3e5);            // lo más que es razonable que pague este club
+    const base = jugadores.filter((j) => j.rol === rol && j.club !== c.id && j.fecha >= corteYM - 150 && j.edad <= (rol === "POR" ? 34 : 31)
+      && (j.nivel === 0 || j.precio <= tope) && j.valor <= 1.5 * P.max
+      && (j.nivel === 0 || (j.meses != null && j.meses >= 0 && j.meses <= 12) || (PLANT.get(j.club) || { v: 0 }).v <= 2.5 * P.v));   // no viene de un club muy superior
+    const usados = new Set(), sal = [];
+    const tomar = (lista, n, tipo, razon) => { for (const j of lista) { if (sal.filter((x) => x.tipo === tipo).length >= n) break; if (usados.has(j.id)) continue; usados.add(j.id); sal.push({ j, tipo, razon: razon(j) }); } };
+    const vs = (j) => `${pct(j.valor / titular - 1)} de valor frente al titular`;
+    tomar(base.filter((j) => j.nivel > 0 && j.pais && j.pais === c.pais && j.valor >= 0.8 * titular).sort((a, b) => b.valor - a.valor), 2, "Mercado local", (j) => `misma liga o país · ${vs(j)}`);
+    tomar(base.filter((j) => j.nivel > 0 && j.valor >= 0.9 * titular).sort((a, b) => b.valor - a.valor), 2, "Refuerzo inmediato", (j) => `${vs(j)} · fiabilidad ${FIAB[j.fiab - 1].toLowerCase()}`);
+    tomar(base.filter((j) => j.nivel > 0 && j.edad <= 23 && j.top != null && j.top <= 25 && j.valor >= 0.25 * titular).sort((a, b) => a.top - b.top || b.valor - a.valor), 2, "Apuesta de futuro", (j) => `${topTxt(j)} de revalorización a 3 años en su grupo de edad`);
+    tomar(base.filter((j) => (j.nivel === 0 || (j.meses != null && j.meses >= 0 && j.meses <= 12)) && j.valor >= 0.6 * titular).sort((a, b) => b.valor - a.valor), 2, "Oportunidad de contrato", (j) => (j.nivel === 0 ? "sin club: llega sin traspaso" : `contrato vence ${fechaYM(+j.contrato.replace("-", ""))}`));
+    tomar(base.filter((j) => j.nivel > 0 && j.valor >= 0.6 * titular).sort((a, b) => b.valor - a.valor), 2 + Math.max(0, 5 - sal.length), "Refuerzo inmediato", (j) => `${vs(j)} · fiabilidad ${FIAB[j.fiab - 1].toLowerCase()}`);
+    return { propios, sal, tope, titular };
+  }
+  function pintarPosicion() {
+    const c = clubSel, caja = $("#posicion");
+    if (!caja) return;
+    const { propios, sal, tope } = fichajes(c, rolSel);
+    const tarj = (x) => { const j = x.j; return `<div class="fichaje" data-j="${j.id}"><div class="quien">${escudo(j.club, 30)}<div><b>${esc(j.nombre)}</b>
+        <span class="sub">${j.edad} años · ${j.nivel === 0 ? "sin club" : esc(j.c.nombre)}${j.pais ? " · " + esc(es(j.pais)) : ""}</span></div></div>
+      <div class="cuanto"><b>${j.nivel === 0 ? "Libre" : `${eur(j.pLo)} – ${eur(j.pHi)}`}</b><span class="sub">${j.nivel === 0 ? "sin costo de traspaso" : `precio estimado ${eur(j.precio)}`} · valor TM ${eur(j.valor)}</span></div>
+      <div class="por"><span class="etq ${x.tipo === "Refuerzo inmediato" ? "e2" : x.tipo === "Apuesta de futuro" ? "e1" : x.tipo === "Mercado local" ? "e3" : "e0"}">${x.tipo}</span> ${x.razon}</div></div>`; };
+    caja.innerHTML = `<h2>${ROLES[rolSel]}</h2>
+      <h3>En la plantilla (${propios.length})</h3>
+      ${propios.map((j) => `<div class="fila" data-j="${j.id}"><span class="n">${esc(j.nombre)} <span class="etq f${j.fiab}">${FIAB[j.fiab - 1]}</span></span>
+        <span class="s">${j.edad} años${j.contrato ? " · contrato " + fechaYM(+j.contrato.replace("-", "")) : ""}${j.min >= 0 ? " · " + mil(j.min) + " min" : ""}</span>
+        <span class="v">${eur(j.valor)}<small class="${tono(j.r1)}">${pct(j.r1)} a 1 año</small></span></div>`).join("") || `<p class="nota">El club no tiene a nadie registrado en esta posición.</p>`}
+      <h3>Fichajes recomendados (${sal.length})</h3>
+      ${sal.map(tarj).join("") || `<p class="nota">No hay candidatos que cumplan los criterios de realismo para este club.</p>`}
+      <p class="nota">Cómo se eligen: misma posición, hasta ${rolSel === "POR" ? 34 : 31} años, precio estimado dentro de lo que este club ha pagado (tope ${eur(tope)}; su fichaje más caro en 5 años fue ${c.fmax ? eur(c.fmax) : "no consta"}), y que no venga de un club muy superior salvo que esté libre o termine contrato. El rango es el precio de traspaso con 80% de confianza. No considera salario, cupo de extranjeros ni voluntad del jugador.</p>`;
   }
 
   // ================================================================ vista: mi lista
@@ -559,7 +628,7 @@
     const mxc = Math.max(0.05, ...contrib.map((x) => Math.abs(x[1])));
     const pr = d.p;
     el.innerHTML = `<div class="ficha-top"><div>
-        <div class="migas">${c.pais ? `<a href="#/mapa/${encodeURIComponent(enMapa(c.pais))}">${esc(es(c.pais))}</a> › ` : ""}<a href="#/club/${c.id}">${esc(c.nombre)}</a></div>
+        <div class="migas">${c.pais ? `<a href="#/mapa/${encodeURIComponent(enMapa(c.pais))}">${esc(es(c.pais))}</a> › ` : ""}${escudo(c.id, 16)} <a href="#/club/${c.id}">${esc(c.nombre)}</a></div>
         <h1>${esc(j.nombre)}</h1>
         <p class="acciones"><span class="etq e${j.etq}">${ETQ[j.etq][0]}</span><span class="etq ${SENAL[j.senal][1]}">${SENAL[j.senal][0]}</span>
           <span class="tenue">${j.subpos >= 0 ? esc(SUBPOS[meta.subposiciones[j.subpos]] || POS[j.pos]) : POS[j.pos]} · ${j.edad} años${j.nac >= 0 ? " · " + esc(es(meta.paises[j.nac])) : ""}${j.altura ? " · " + j.altura + " cm" : ""}${j.pie >= 0 ? " · " + PIE[j.pie].toLowerCase() : ""}</span></p>
@@ -642,6 +711,7 @@
     const so = t.closest("th[data-sort]");
     if (so) { const caja = so.closest("[data-tabla]"), tb = tablas[caja.dataset.tabla]; tb.asc = tb.orden === so.dataset.sort ? !tb.asc : so.dataset.sort === "nombre"; tb.orden = so.dataset.sort; tb.pag = 0; caja.innerHTML = cuerpoTabla(caja.dataset.tabla); return; }
     const pg = t.closest("[data-pag]"); if (pg) { const caja = pg.closest("[data-tabla]"); tablas[caja.dataset.tabla].pag += +pg.dataset.pag; caja.innerHTML = cuerpoTabla(caja.dataset.tabla); return; }
+    const pu = t.closest("[data-rol]"); if (pu) { rolSel = pu.dataset.rol; pintarCancha(); if (innerWidth <= 900) $("#posicion").scrollIntoView({ behavior: "smooth", block: "start" }); return; }
     const cm = t.closest("[data-comparar]"); if (cm) { const id = +cm.dataset.comparar; comparar.has(id) ? comparar.delete(id) : comparar.size < 6 && comparar.add(id); return vistaLista(); }
     const tb = t.closest("[data-tablero]");
     if (tb) { const T = TABLEROS.find((x) => x.id === tb.dataset.tablero); fijarFiltros({ region: F.region, pais: F.pais, liga: F.liga, pos: F.pos, ...(T.fl || {}) }); tablas.explorar = { orden: T.o, asc: !!T.asc, pag: 0 }; return; }

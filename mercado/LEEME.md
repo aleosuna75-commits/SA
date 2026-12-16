@@ -39,6 +39,17 @@ en el sitio). Por eso la página se enfoca en lo que tiene evidencia:
   edad. No se muestra cifra central.
 - **Precio de traspaso estimado**, plantillas a un año y tableros de apuestas y alertas.
 
+## Club actual, escudos y alineación
+- **Club vigente:** el campo "club actual" de las fuentes se queda viejo; `pipeline.cargar` lo corrige con el
+  destino del último movimiento conocido (traspaso, cesión o regreso). Las fuentes no se actualizan desde
+  septiembre de 2026: lo ocurrido después no está.
+- **Escudos:** `python3 mercado/escudos.py` (después de `pipeline.py`) baja los escudos del servidor de imágenes
+  de Transfermarkt y arma `web/lib/escudos.webp` + `escudos.json`. Son marcas de cada club.
+- **Alineación:** la vista de club muestra un 4-3-3 con el jugador más valioso por puesto. Al tocar un puesto se
+  ven los jugadores actuales y fichajes recomendados: misma posición, precio estimado dentro de lo que el club
+  ha pagado (1.25 veces su fichaje más caro en 5 años), y que no vengan de un club muy superior salvo libres o
+  con contrato por vencer. Todo se calcula en el navegador (`fichajes` en `app.js`).
+
 ## Fuentes adicionales (rastreo de noviembre de 2026)
 Un rastreo con agentes revisó más de 60 conjuntos de datos abiertos; cada uno fue re-medido por un
 verificador independiente (cruce con ids de Transfermarkt, fechado, riesgo de fuga). Integrados:

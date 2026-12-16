@@ -121,6 +121,21 @@ def cargar():
     jug = pd.concat([a_fresco, resto_b, resto_a], ignore_index=True)
     jug = jug[jug.pos.isin(POSICIONES) & jug.nac.notna() & jug.nombre.notna() & ~jug.nombre.isin(["nan", ""])]
 
+    # El campo "club actual" de las fuentes se queda viejo; su tabla de traspasos no. El club vigente es el destino
+    # del último movimiento conocido (traspaso, cesión o regreso de cesión) hasta hoy.
+    ta = leer_a("transfers", parse_dates=["transfer_date"])   # de A entran todos los movimientos, no sólo los que traen cuota
+    ta = pd.DataFrame({"player_id": ta.player_id, "fecha": ta.transfer_date, "a_id": ta.to_club_id, "a": ta.to_club_name,
+                       "de": ta.from_club_name, "tipo": "Transfer"})
+    mov = pd.concat([PR.tabla_traspasos(CRUDOS)[["player_id", "fecha", "a_id", "a", "de", "tipo"]], ta])
+    mov = mov[(mov.fecha <= pd.Timestamp.now()) & (mov.fecha >= "2025-07-01") & mov.a_id.notna()].sort_values("fecha").groupby("player_id").tail(1)
+    mov = mov.set_index("player_id")
+    nuevo_id = jug.player_id.map(mov.a_id)
+    cambia = nuevo_id.notna() & (nuevo_id != jug.club_id)
+    jug.loc[cambia, "club_nombre"] = jug.player_id.map(mov.a)[cambia]
+    jug.loc[cambia, "club_id"] = nuevo_id[cambia]
+    jug.loc[cambia, "cedido_de"] = np.where(jug.player_id.map(mov.tipo)[cambia] == "Loan", jug.player_id.map(mov.de)[cambia], "")
+    print("club corregido con el último traspaso:", int(cambia.sum()), "jugadores")
+
     # La fuente A trae el club y la liga del jugador EN LA FECHA de cada valuación (club_t, comp_t).
     va = leer_a("player_valuations").rename(columns={"current_club_id": "club_t", "player_club_domestic_competition_id": "comp_t"})
     va = va[["player_id", "date", "market_value_in_eur", "club_t", "comp_t"]]
@@ -458,7 +473,11 @@ def exportar(jug, val, clubes, les, apar, traspasos, panel, act, pr, precios, lo
     cl["inferido"] = False
     cl.loc[nac.index[nac != ""], "inferido"] = True
     cl.loc[nac.index[nac != ""], "pais"] = nac[nac != ""]
+    # mayor cuota pagada por cada club en los últimos 5 años: ancla de lo que puede gastar en un fichaje
+    rec = traspasos[(traspasos.pagado > 0) & (traspasos.fecha >= corte - pd.Timedelta(days=5 * 365)) & (traspasos.fecha <= pd.Timestamp.now())]
+    fmax = rec.groupby("a_id").pagado.max()
     lista_clubes = [{"id": int(i), "nombre": r.nombre, "liga": r.liga, "pais": r.pais, "nivel": int(r.nivel), "estadio": r.estadio,
+                     **({"fmax": int(fmax[i])} if i in fmax.index else {}),
                      **({"inf": 1} if r.inferido else {})}
                     for i, r in cl.iterrows()]
 
