@@ -64,6 +64,8 @@ button.primario { background: var(--acento); color: #06281a; border-color: var(-
 .sube { color: var(--acento); } .baja { color: var(--malo); } .plano { color: var(--tenue); }
 .etq { display: inline-block; font-size: 10.5px; padding: 1px 7px; border-radius: 99px; border: 1px solid currentColor; white-space: nowrap; font-weight: 600; }
 .e0 { color: var(--oro); } .e1 { color: var(--lila); } .e2 { color: var(--acento); } .e3 { color: var(--azul); } .e4 { color: var(--tenue); }
+.f1 { color: var(--acento); } .f2 { color: #9be3c0; } .f3 { color: var(--azul); } .f4 { color: var(--oro); } .f5 { color: var(--malo); }
+.fiab { font-size: 13px; margin: 0 0 12px; }
 .aviso { border-left: 3px solid var(--oro); padding: 7px 10px; background: var(--sup2); font-size: 12px; margin: 10px 0; border-radius: 0 8px 8px 0; }
 .nota { font-size: 12px; color: var(--tenue); }
 .estrella { background: none; border: 0; padding: 2px 4px; font-size: 16px; color: var(--borde2); line-height: 1; }

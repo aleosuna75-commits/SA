@@ -272,7 +272,7 @@ def inflacion_supuesta(li, origen):
 
 
 def retro(f, li, nombres, origenes=range(2016, 2026), horizontes=(1, 3, 5)):
-    filas, picks, casos, zs = [], [], [], []
+    filas, picks, casos, zs, fb = [], [], [], [], []
     por_origen = {}
     for o, h in {(o, h) for _, o, h in CASOS}:
         por_origen.setdefault(o, set()).add(h)
@@ -302,6 +302,8 @@ def retro(f, li, nombres, origenes=range(2016, 2026), horizontes=(1, 3, 5)):
                               "p02": esc(c.p02), "p10": esc(c.p10), "p50": esc(c.p50), "p90": esc(c.p90), "p98": esc(c.p98), "real": real})
             if origen not in origenes or h not in horizontes:
                 continue
+            if h == 1:                                        # ancho de la banda a 1 año: la medida de fiabilidad del jugador
+                ancho1 = pd.Series((d.p90 - d.p10).to_numpy(), index=d.player_id.to_numpy())
             d = d[d[f"x{h}"].notna()]
             y_real = d[f"x{h}"] - d.x
             y = y_real + li[origen + h] - li[origen]
@@ -310,6 +312,8 @@ def retro(f, li, nombres, origenes=range(2016, 2026), horizontes=(1, 3, 5)):
             r = y_real - d.p50
             z = np.where(r >= 0, r / np.maximum(d.p90 - d.p50, 0.02), -r / np.maximum(d.p50 - d.p10, 0.02))
             zs.append(pd.DataFrame({"origen": origen, "h": h, "z": z}))
+            fb.append(pd.DataFrame({"h": h, "w": d.player_id.map(ancho1).to_numpy(), "err": np.abs(d.p50 + infl * h - y).to_numpy(),
+                                    "ing": np.abs(y).to_numpy()})[liga.to_numpy()])
             grupos = {"todos": ed > 0, "liga": liga, "sub23": liga & (ed < 23), "23a28": liga & ed.between(23, 28), "29mas": liga & (ed >= 29),
                       "10M": np.exp(d.x) >= 1e7}
             for g, m in grupos.items():
@@ -333,7 +337,22 @@ def retro(f, li, nombres, origenes=range(2016, 2026), horizontes=(1, 3, 5)):
                               "sel_cartera": float((sel.valor * mult(sel)).sum() / sel.valor.sum()), "pob_cartera": float((pob.valor * mult(pob)).sum() / pob.valor.sum()),
                               "n_viej": len(viej), "al_cae": float((mult(al) <= 0.6).mean()), "viej_cae": float((mult(viej) <= 0.6).mean()),
                               "al_mult": float(mult(al).median()), "viej_mult": float(mult(viej).median())})
-    return pd.DataFrame(filas), pd.DataFrame(picks), casos, pd.concat(zs)
+    return pd.DataFrame(filas), pd.DataFrame(picks), casos, pd.concat(zs), fiabilidad(pd.concat(fb))
+
+
+def fiabilidad(fb):
+    """Cinco niveles según el ancho de la banda a 1 año, y el error realmente observado en cada uno.
+
+    No todos los jugadores son igual de predecibles: el modelo lo sabe (da bandas más anchas a los inciertos)
+    y aquí se comprueba que acierta más donde dice estar más seguro.
+    """
+    fb = fb[fb.w.notna()]
+    umbrales = [float(x) for x in fb[fb.h == 1].w.quantile([0.2, 0.4, 0.6, 0.8])]
+    fb = fb.assign(nivel=np.digitize(fb.w, umbrales) + 1)
+    tabla = [{"h": int(h), "nivel": int(n), "n": int(len(g)), "error": round(float(np.exp(g.err.median()) - 1), 3),
+              "ingenuo": round(float(np.exp(g.ing.median()) - 1), 3), "dentro25": round(float((g.err <= np.log(1.25)).mean()), 3)}
+             for (h, n), g in fb.groupby(["h", "nivel"])]
+    return {"umbrales": umbrales, "tabla": tabla}
 
 
 def calibrar(zs):

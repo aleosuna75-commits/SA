@@ -73,7 +73,7 @@
   const jugadores = crudos.map((r) => {
     const j = { id: r[0], nombre: r[1], club: r[2], pos: r[3], subpos: r[4], edad: r[5], nac: r[6], valor: r[7], maxHist: r[8],
       pj: r[9], min: r[10], goles: r[11], asist: r[12], contrato: r[13], fecha: r[14], pie: r[15], altura: r[16], les24: r[17], cedido: r[18],
-      pLo95: r[30], pLo: r[31], precio: r[32], pHi: r[33], pHi95: r[34],
+      pLo95: r[30], pLo: r[31], precio: r[32], pHi: r[33], pHi95: r[34], fiab: r[35],
       V: [r[19], r[20], r[21], r[22], r[23]].map(nulo), s3: nulo(r[24]), pico: r[25], techo: r[26], edadPico: r[27] || null, cubierta: r[28], H: r[29] };
     const c = club.get(j.club);
     j.c = c; j.pais = c.pais; j.liga = c.liga; j.nivel = c.nivel;
@@ -89,6 +89,8 @@
     return j;
   });
   const porId = new Map(jugadores.map((j) => [j.id, j]));
+  const FIAB = ["Muy alta", "Alta", "Media", "Baja", "Muy baja"];
+  const errFiab = (nivel, h) => (meta.retro.fiabilidad.tabla.find((r) => r.nivel === nivel && r.h === h) || {}).error;
   const RT = meta.retro, mediaDe = (arr, k) => d3.mean(arr, (x) => x[k]);
 
   // ================================================================ lista de seguimiento
@@ -104,7 +106,7 @@
 
   // ================================================================ filtros
   const F0 = { region: "", pais: "", liga: "", nivel: "", pos: "", subpos: "", nac: "", pie: "", emin: 15, emax: 50, vmin: "", vmax: "",
-    contrato: "", perfil: "", senal: "" };
+    contrato: "", perfil: "", senal: "", fiab: "" };
   const F = { ...F0 };
   function opciones(id, lista_, vacio) {
     const sel = $(id), actual = sel.value;
@@ -124,6 +126,7 @@
   opciones("#f-contrato", [[6, "En 6 meses o menos"], [12, "En 12 meses o menos"], [24, "En 24 meses o menos"]], "Cualquiera");
   opciones("#f-perfil", ETQ.map((e, i) => [i, e[0]]), "Todos");
   opciones("#f-senal", SENAL.map((s, i) => [i, s[0]]), "Todas");
+  opciones("#f-fiab", [[1, "Sólo muy alta"], [2, "Alta o mejor"], [3, "Media o mejor"], [4, "Baja o mejor"]], "Cualquiera");
   function cascada() {
     F.pais = opciones("#f-pais", paisesLiga.filter((p) => !F.region || region(p) === F.region).map((p) => [p, es(p)]), "Todos");
     const ligas = new Map();
@@ -139,7 +142,7 @@
       && (F.pie === "" || j.pie === +F.pie) && j.edad >= F.emin && j.edad <= F.emax
       && (F.vmin === "" || j.valor >= F.vmin * 1e6) && (F.vmax === "" || j.valor <= F.vmax * 1e6)
       && (F.contrato === "" || (j.meses != null && j.meses <= +F.contrato && j.meses >= -2))
-      && (F.perfil === "" || j.etq === +F.perfil) && (F.senal === "" || j.senal === +F.senal);
+      && (F.perfil === "" || j.etq === +F.perfil) && (F.senal === "" || j.senal === +F.senal) && (F.fiab === "" || j.fiab <= +F.fiab);
   }
   let filtrados = jugadores;
   function aplicarFiltros() {
@@ -178,6 +181,7 @@
     v5: ["5 años", (j) => j.v5 ?? -1, (j) => eur(j.v5)],
     pico: ["Máx. carrera", (j) => j.pico, (j) => eur(j.pico)],
     techo: ["Techo", (j) => j.techo, (j) => eur(j.techo)],
+    fiab: ["Fiabilidad", (j) => -j.fiab, (j) => `<span class="etq f${j.fiab}">${FIAB[j.fiab - 1]}</span>`],
     perfil: ["Perfil", (j) => -j.etq, (j) => `<span class="etq e${j.etq}">${ETQ[j.etq][0]}</span>`],
     contrato: ["Contrato", (j) => j.contrato || "9999", (j) => (j.contrato ? fechaYM(+j.contrato.replace("-", "")) : "—")],
     min: ["Min 12m", (j) => j.min, (j) => (j.min < 0 ? "—" : mil(j.min))],
@@ -344,7 +348,7 @@
   // ================================================================ vista: explorador
   function vistaExplorar() {
     $("#vista").innerHTML = `<div class="pagina"><div class="cabecera"><div><h1>Explorador</h1><p class="tenue">Ordena por cualquier columna. Las proyecciones son medianas en euros corrientes.</p></div></div>
-      ${tabla("explorar", filtrados, ["nombre", "pos", "edad", "liga", "valor", "precio", "v1", "v3", "r3", "d3", "v5", "pico", "techo", "perfil", "contrato", "min"])}</div>`;
+      ${tabla("explorar", filtrados, ["nombre", "pos", "edad", "liga", "valor", "precio", "v1", "v3", "r3", "d3", "v5", "pico", "techo", "fiab", "perfil", "contrato", "min"])}</div>`;
   }
 
   // ================================================================ vista: club
@@ -454,6 +458,23 @@
       <tbody>${RT.precio.por_temporada.map((r) => `<tr><td class="izq">${r.temporada}/${String(r.temporada + 1).slice(2)}</td><td>${mil(r.n)}</td><td><b>${p100(r.modelo)}</b></td><td>${p100(r.tm)}</td><td><b>${p100(r.modelo_sub22)}</b></td><td>${p100(r.tm_sub22)}</td><td>${r.orden.toFixed(2)}</td></tr>`).join("")}</tbody></table></div>
       <p class="nota">El rango de precio de 95% contuvo ${p100(RT.precio.cobertura95)} de las cuotas reales fuera de muestra (el de 80%, ${p100(RT.precio.cobertura)}). <b>Límite importante:</b> sólo se observan traspasos con cuota divulgada; los libres, las cesiones y los jugadores que nadie compró no están. El precio estimado se lee como «si se vende con cuota, esto se paga por alguien así», no como el precio al que cualquiera lo conseguiría. No ve la duración del contrato ni cláusulas.</p>
 
+      <h3>No todos los jugadores son igual de predecibles</h3>
+      <p class="nota">Cada jugador recibe un nivel de fiabilidad según lo ancha que es su banda a un año. La tabla muestra el error realmente observado en cada nivel durante las pruebas (ligas con datos completos): el modelo acierta más donde dice estar más seguro. El explorador permite filtrar por fiabilidad mínima.</p>
+      <div class="tabla-caja"><table class="plana"><thead><tr><th class="izq">Nivel de fiabilidad</th>${[1, 3, 5].map((h) => `<th>Error a ${h} año${h > 1 ? "s" : ""}</th><th>Aciertos dentro de ±25%</th>`).join("")}<th>Jugadores hoy</th></tr></thead>
+      <tbody>${[1, 2, 3, 4, 5].map((n) => `<tr><td class="izq"><span class="etq f${n}">${FIAB[n - 1]}</span></td>${[1, 3, 5].map((h) => { const r = RT.fiabilidad.tabla.find((x) => x.nivel === n && x.h === h); return r ? `<td><b>${p100(r.error)}</b></td><td>${p100(r.dentro25)}</td>` : "<td>—</td><td>—</td>"; }).join("")}<td>${mil(jugadores.filter((j) => j.fiab === n).length)}</td></tr>`).join("")}</tbody></table></div>
+
+      <h3>¿Más datos lo arreglarían?</h3>
+      <p class="nota">Se entrenó el mismo modelo con fracciones crecientes del historial. Si el volumen de datos fuera el límite, el error seguiría bajando al añadir más; no lo hace.</p>
+      <div class="tabla-caja"><table class="plana"><thead><tr><th class="izq">Historial usado</th>${meta.experimentos.curva_aprendizaje.fracciones.map((x) => `<th>${x}%</th>`).join("")}</tr></thead>
+      <tbody><tr><td class="izq">Error a 1 año</td>${meta.experimentos.curva_aprendizaje.a_1_anio.error.map((e, i) => `<td>${i === 5 ? "<b>" : ""}${(e * 100).toFixed(1)}%${i === 5 ? "</b>" : ""}</td>`).join("")}</tr>
+        <tr><td class="izq">Error a 3 años</td>${meta.experimentos.curva_aprendizaje.a_3_anios.error.map((e, i) => `<td>${i === 5 ? "<b>" : ""}${(e * 100).toFixed(1)}%${i === 5 ? "</b>" : ""}</td>`).join("")}</tr></tbody></table></div>
+      <p class="nota">Con el 2% del historial (unas 5 mil observaciones) el error a un año ya es 32.3%; con el 100% (289 mil) es 31.0%. Lo que queda no es falta de datos: es lo que el futuro de un futbolista tiene de impredecible con información pública (lesiones, cambios de entrenador, un torneo bueno, un fichaje que sale mal).</p>
+
+      <h3>Plantillas completas: más precisas que jugadores sueltos, pero sólo a un año</h3>
+      <div class="tabla-caja"><table class="plana"><thead><tr><th class="izq">Valor total de la plantilla</th><th>Error típico</th><th>Suponer que no cambia</th><th>Dentro de ±20%</th></tr></thead>
+      <tbody>${meta.experimentos.plantillas.filas.map((r) => `<tr><td class="izq">a ${r.h} año${r.h > 1 ? "s" : ""}</td><td><b>${p100(r.error)}</b>${r.error_sin_2019 ? ` <span class="tenue">(${p100(r.error_sin_2019)} sin el año de la pandemia)</span>` : ""}</td><td>${p100(r.ingenuo)}</td><td>${p100(r.dentro20)}</td></tr>`).join("")}</tbody></table></div>
+      <p class="nota">Al sumar una plantilla, los aciertos y errores individuales se compensan y queda el movimiento general del mercado, que nadie anticipa: por eso a tres años o más el modelo no supera a suponer que el valor total no cambia.</p>
+
       <h3>¿Sirve para elegir?</h3>
       <p class="nota">Cada año, entre los sub-23 de €1–25M en ligas con datos completos, se tomaron las 50 mayores alzas previstas; y entre los de 27 años o más desde €5M, las 50 mayores caídas previstas. Resultado tres años después (sólo quienes seguían valuados).</p>
       <div class="tabla-caja"><table class="plana"><thead><tr><th class="izq">Año de la apuesta</th><th>Múltiplo mediano: 50 apuestas</th><th>Grupo completo</th><th>Duplicaron valor: apuestas</th><th>Grupo</th><th>Valor de la cartera: apuestas</th><th>Grupo</th><th>Alertas que cayeron ≥40%</th><th>Grupo</th></tr></thead>
@@ -538,6 +559,7 @@
         <div class="rango"><span>con 95% de confianza, entre <b>${eur(j.pLo95)}</b> y <b>${eur(j.pHi95)}</b></span>
           <span class="nota">Con 80%: ${eur(j.pLo)} – ${eur(j.pHi)}. Es lo que se paga en traspasos con cuota de jugadores así, no lo que Transfermarkt estima.</span></div>
       </div>
+      <p class="fiab"><span class="etq f${j.fiab}">Fiabilidad ${FIAB[j.fiab - 1].toLowerCase()}</span> Nivel ${j.fiab} de 5${j.cubierta ? "" : " (medido en ligas con datos completos; aquí es orientativo)"}. En jugadores de este nivel la cifra central se desvió típicamente <b>${Math.round(100 * errFiab(j.fiab, 1))}%</b> a un año, <b>${Math.round(100 * errFiab(j.fiab, 3))}%</b> a tres y <b>${Math.round(100 * errFiab(j.fiab, 5))}%</b> a cinco.</p>
       ${viejo ? `<div class="aviso">El último valor disponible es de ${fechaYM(j.fecha)}. La proyección parte de ahí y puede estar desfasada.</div>` : ""}
       ${j.valor >= 1e8 ? `<div class="aviso">Por encima de €100M casi no hay precedentes: el modelo extrapola.</div>` : ""}
       ${j.edad >= 38 ? `<div class="aviso">A esta edad hay muy pocos casos históricos; se muestra la devaluación típica de quienes siguieron activos.</div>` : ""}

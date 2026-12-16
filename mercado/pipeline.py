@@ -333,7 +333,9 @@ def proyectar(act, modelos, k, c_95, sim, c_pico):
         h_pico = np.nanargmax(np.where(np.isnan(R[:, :, 2]), -1, R[:, :, 2]), axis=1) + 1
     c = modelos[(3, 0.5)].predict(act[M.RASGOS], pred_contrib=True)
     contrib = np.column_stack([c[:, -1]] + [c[:, [M.RASGOS.index(r) for r in rs]].sum(axis=1) for rs in M.GRUPOS.values()])
-    return {"R": R, "SV": SV, "pico50": p50, "pico90": p90, "h_pico": h_pico, "contrib": contrib}
+    # nivel de fiabilidad 1 (más predecible) a 5: ancho de la banda a 1 año antes del ensanche, contra los umbrales de la prueba
+    ancho1 = lr[:, 0, 2] - lr[:, 0, 0]
+    return {"ancho1": ancho1, "R": R, "SV": SV, "pico50": p50, "pico90": p90, "h_pico": h_pico, "contrib": contrib}
 
 
 def resumen_retro(filas, picks, casos, cob, k, cob95, k95, li, corte):
@@ -406,6 +408,7 @@ def exportar(jug, val, clubes, les, apar, traspasos, panel, act, pr, precios, lo
     for c in ["mom", "x"]:
         j[c] = j.player_id.map(f[c]).fillna(0)
     R, SV = pr["R"], pr["SV"]
+    nivel_fiab = np.digitize(pr["ancho1"], retro["fiabilidad"]["umbrales"]) + 1
     ea_ovr, ea_pot, ea_sal, ea_cl, ea_val, ea_con, ea_anio = (act[c].to_numpy(float) for c in ["ea_ovr", "ea_pot", "ea_lsal", "ea_clausula", "ea_lval", "ea_contrato", "anio"])
     cubierta = act.comp_t.notna().to_numpy()
 
@@ -439,7 +442,7 @@ def exportar(jug, val, clubes, les, apar, traspasos, panel, act, pr, precios, lo
         r.contrato if isinstance(r.contrato, str) else "", int(r.fecha_valor.strftime("%Y%m")),
         pies.index(r.pie) if r.pie in pies else -1, int(r.altura) if r.altura and r.altura > 100 else 0,
         int(r.les24), 1 if r.cedido_de else 0, *proyeccion(r),
-        *[int(r.valor * x) for x in precios[fila_de[int(r.player_id)]]],          # precio estimado: 95% bajo, 80% bajo, mediana, 80% alto, 95% alto
+        *[int(r.valor * x) for x in precios[fila_de[int(r.player_id)]]], int(nivel_fiab[fila_de[int(r.player_id)]]),          # precio estimado: 95% bajo, 80% bajo, mediana, 80% alto, 95% alto
     ] for r in j.itertuples()]
 
     cl = clubes[clubes.index.isin(j.club_id)].copy()
@@ -506,7 +509,7 @@ def exportar(jug, val, clubes, les, apar, traspasos, panel, act, pr, precios, lo
         "edad_min": EDAD_MIN, "edad_max": EDAD_MAX, "trozos": N_TROZOS,
         "indice_mercado": {"anios": anios, "valor": [round(float(np.exp(log_idx[a_] - log_idx[anios[0]])), 3) for a_ in anios]},
         "inflacion_10a": round(float(np.exp((log_idx.iloc[-1] - log_idx.iloc[-11]) / 10) - 1), 4),
-        "grupos": list(M.GRUPOS), "retro": retro, **stats,
+        "grupos": list(M.GRUPOS), "retro": retro, "experimentos": json.loads((RAIZ / "derivados" / "experimentos.json").read_text()), **stats,
     }
     for nombre, obj in [("meta", meta), ("jugadores", filas), ("clubes", lista_clubes)]:
         volcar(SALIDA / f"{nombre}.json", obj)
@@ -538,9 +541,10 @@ def main():
     if args.sin_retro and previo.exists():
         retro = json.loads(previo.read_text())
     else:
-        filas, picks, casos, zs = M.retro(fm, li, jug.set_index("player_id").nombre)
+        filas, picks, casos, zs, fiab = M.retro(fm, li, jug.set_index("player_id").nombre)
         k, cob, k95, cob95 = M.calibrar(zs)
         retro = resumen_retro(filas, picks, casos, cob, k, cob95, k95, li, corte)
+        retro["fiabilidad"] = fiab
         previo.write_text(json.dumps(retro))
     global RECORD
     RECORD = float(val.market_value_in_eur.max())
